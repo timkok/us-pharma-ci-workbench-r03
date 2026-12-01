@@ -1,0 +1,36 @@
+{
+  "build": {
+    "phase": "建设阶段（本轮 AI 任务：阅读 R02 原包、研究、改代码、写测试、部署）",
+    "model": "未提供",
+    "effort": "未提供",
+    "calls": "未提供",
+    "input_tokens": "未提供",
+    "output_tokens": "未提供",
+    "note": "平台不提供本次 AI 任务的 token 统计。以下“程序额外调用模型 API 为 0”不能据此把整次 AI 任务写成 0 token。"
+  },
+  "update": {
+    "phase": "这一次更新（R03 实跑管道，截止 2026-12-01 14:45 ET）",
+    "model": "规则核验（未调用模型 API）",
+    "effort": "未提供 / 未调用",
+    "calls": 0,
+    "input_tokens": "未提供",
+    "output_tokens": "未提供",
+    "scope": "下载、索引扫描、哈希比对、打开原文定位条款、去重、日期计算、发布与回读",
+    "unchanged_file_example": {
+      "file": "CMS Maximum Fair Price data ZIP（selected-drug-list-mfp-data-file.zip）",
+      "sha256": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+      "bytes": 60269,
+      "step_skipped": "模型复读（skip_model=true）。仍检查了该 URL/索引仍指向同一文件，无新公告替代。随后人工/规则打开了 CSV 行复核 Eliquis 与 deselect 结束日，不计入模型 API。"
+    },
+    "note": "统计范围为管道程序。平台没有提供字段一律写未提供。"
+  },
+  "visitor": {
+    "phase": "访客操作（浏览、筛选、生成模板简报）",
+    "model": "无",
+    "effort": "无",
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "note": "全部在浏览器本地完成，0 模型 token。"
+  }
+}

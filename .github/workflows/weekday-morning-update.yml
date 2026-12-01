@@ -1,0 +1,95 @@
+# R03 weekday 07:00 ET morning update pipeline
+#
+# STATUS: DISABLED. The schedule trigger below is commented on purpose.
+# This candidate has no official enabled morning schedule.
+# Do not enable a long-term schedule unless the user designates this
+# candidate and turns it on themselves. This round does not add or enable
+# any long-term cloud task, does not pause other account reminders, and
+# does not re-run a production brief.
+#
+# Time zone: America/New_York, including DST.
+#   EST (UTC-5): 06:30 ET = 11:30 UTC
+#   EDT (UTC-4): 06:30 ET = 10:30 UTC
+# Two UTC crons both fire; the job's ET guard keeps only the weekday
+# morning window. Start at 06:30 so a brief can be ready by 07:00 ET.
+# Monday covers Friday's last full-check cutoff plus the weekend.
+#
+# To enable later: uncomment the `schedule` block, then in the repo's
+# Actions tab enable the workflow if GitHub still has it disabled.
+
+name: weekday-morning-update
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Skip the ET morning-window guard (for a manual trial)'
+        required: false
+        default: 'false'
+  # schedule:
+  #   - cron: '30 10 * * 1-5'   # 06:30 ET during US EDT
+  #   - cron: '30 11 * * 1-5'   # 06:30 ET during US EST
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: weekday-morning-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: ET weekday morning guard
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          ET_HOUR=$(TZ=America/New_York date +%H)
+          ET_DOW=$(TZ=America/New_York date +%u)
+          ET_NOW=$(TZ=America/New_York date '+%Y-%m-%d %H:%M:%S ET')
+          echo "now=$ET_NOW dow=$ET_DOW hour=$ET_HOUR event=$EVENT force=$FORCE"
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$FORCE" = "true" ]; then
+            echo "manual force, skip guard"
+            exit 0
+          fi
+          if [ "$ET_DOW" -gt 5 ]; then
+            echo "weekend in America/New_York, skip"
+            exit 0
+          fi
+          if [ "$ET_HOUR" -lt 5 ] || [ "$ET_HOUR" -gt 7 ]; then
+            echo "outside 05:00–07:59 ET morning window, skip (the other DST cron may be the valid one)"
+            exit 0
+          fi
+      - name: Watch sources (hash/diff; skip model when unchanged)
+        working-directory: source
+        run: node pipeline/cli.mjs watch
+      - name: Publish static site if export data is present
+        working-directory: source
+        run: |
+          set -euo pipefail
+          if [ -f data/store/store.json ]; then
+            node pipeline/cli.mjs export
+            cp -a app/index.html app/app.js app/logic.js app/data.js app/styles.css ../docs/
+          else
+            echo "No writable production store in this checkout; watch log only."
+          fi
+      - name: Record token usage
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          p = pathlib.Path('source/data/watch_cache/watch_log.json')
+          if p.exists():
+              w = json.loads(p.read_text())
+              print('watch counts', w.get('counts'))
+              print('token_usage', w.get('token_usage'))
+          else:
+              print('no watch log')
+          PY

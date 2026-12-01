@@ -1,0 +1,72 @@
+[
+  {
+    "test": "mobile-times",
+    "input": "open homepage 390px",
+    "expected": "shows 实际发布时间 / 资料截止 / 最近完整核查 / 仍有缺口",
+    "actual": "跳到主要内容\n美国制药商业情报工作台US Pharma Commercial Intelligence · Market access / Payer / Pricing\n首页判断\n筛选全部事件\n运行与修订\n来源与缺口\n我的简报\n实际发布 2026/12/01 12:57 ET\n资料截止 2026-12-01 11:30 ET（America/New_York）\n最近完整核查 2026-12-01 11:30 ET（R02 验收快照）\n仍有缺口 Commercial/PBM 与 Exchange 仍未覆盖…\n最近运行 2026/12/01 12:55 ET（成功）\n运行详情\n首页判断\n\n今天 = 2026-12-01 ET（截至 11:30）；近 7 天 = 2026-11-25 至 2026-12-01\n\n实际发布时间\n\n2026/12/01 12:57 ET\n\n资料截止时间\n\n2026",
+    "status": "PASS"
+  },
+  {
+    "test": "mobile-worth",
+    "input": "homepage lead",
+    "expected": "今天最值得看 + DEA 远程医疗",
+    "actual": "跳到主要内容\n美国制药商业情报工作台US Pharma Commercial Intelligence · Market access / Payer / Pricing\n首页判断\n筛选全部事件\n运行与修订\n来源与缺口\n我的简报\n实际发布 2026/12/01 12:57 ET\n资料截止 2026-12-01 11:30 ET（America/New_York）\n最近完整核查 2026-12-01 11:30 ET（R02 验收快照）\n仍有缺口 Commercial/PBM 与 Exchange 仍未覆盖…\n最近运行 2026/12/01 12:55 ET（成功）\n运行详情\n首页判断\n\n今天 = 2026-12-01 ET（截至 11:30）；近 7 天 = 2026-11-25 至 2026-12-01\n\n实际发布时间\n\n2026/12/01 12:57 ET\n\n资料截止时间\n\n2026-12-01 11:30 ET（America/New_York）\n\n最近完整核查\n\n2026-12-01 11:30 ET（R02 验收快照）\n\n仍有缺口的范围\n\nCommercial/PBM 与 Exchange 仍未覆盖；州 Medicaid 仍仅 6 州；UHC 12 月公告因无法证明 11:30 前已公开而排除；CMS press-releases 子页 404\n\n今天最值得看：DEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n\n与以前相比：这是相对 R01（12/1 07:00）快照新纳入的终版规则（事件日 11/30 16:15 ET 已公开，R01 未收入）。影响：远程开具管控药的执业者、药房和 schedule II–V 产品通道。为什么现在看：2027-01-01 生效，但",
+    "status": "PASS"
+  },
+  {
+    "test": "mobile-diff",
+    "input": "snapshot diff section",
+    "expected": "相对 R01 07:00 快照改了什么 and 新增 5",
+    "actual": "跳到主要内容\n美国制药商业情报工作台US Pharma Commercial Intelligence · Market access / Payer / Pricing\n首页判断\n筛选全部事件\n运行与修订\n来源与缺口\n我的简报\n实际发布 2026/12/01 12:57 ET\n资料截止 2026-12-01 11:30 ET（America/New_York）\n最近完整核查 2026-12-01 11:30 ET（R02 验收快照）\n仍有缺口 Commercial/PBM 与 Exchange 仍未覆盖…\n最近运行 2026/12/01 12:55 ET（成功）\n运行详情\n首页判断\n\n今天 = 2026-12-01 ET（截至 11:30）；近 7 天 = 2026-11-25 至 2026-12-01\n\n实际发布时间\n\n2026/12/01 12:57 ET\n\n资料截止时间\n\n2026-12-01 11:30 ET（America/New_York）\n\n最近完整核查\n\n2026-12-01 11:30 ET（R02 验收快照）\n\n仍有缺口的范围\n\nCommercial/PBM 与 Exchange 仍未覆盖；州 Medicaid 仍仅 6 州；UHC 12 月公告因无法证明 11:30 前已公开而排除；CMS press-releases 子页 404\n\n今天最值得看：DEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n\n与以前相比：这是相对 R01（12/1 07:00）快照新纳入的终版规则（事件日 11/30 16:15 ET 已公开，R01 未收入）。影响：远程开具管控药的执业者、药房和 schedule II–V 产品通道。为什么现在看：2027-01-01 生效，但临时开方权限只延续到 2027-08-15，申请要在那之前完成。\n\n相对 R01 07:00 快照改了什么新增 5 · 实质修订 0 · 删除 0 · 未改主事件 24\n新增 DEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n事件日 2026-11-30｜证据 A\n新增 FDA 发布血液捐献 HTLV-I/II 检测草案指南：一次检测加白细胞去除/病原体降低可作为每次捐献检测的替代（尚未定稿）\n事件日 2026-12-01｜证据 A\n新增 DEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CII）成品，仅用于分析检测与临床试验，不得商业销售\n事件日 2026-12-01｜证据 A\n新增 DEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 CI）的批量生产商，仅供内部使用和注册研究者\n事件日 2026-12-01｜证据 A\n新增 FDA 将“用于伺机性评估低骨密度的放射软件”分类为 II 类（特殊控制）；分类自 2024-04-09 起已适用，本次是正式写入法规\n事件日 2026-12-01｜证据 A\n① 今天先看什么4 条今日新发展\n新进展 DEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 CI）的批量生产商，仅供内部使用和注册研究者\n原事件日 2026-12-01\n新进展 DEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CII）成品，仅用于分析检测与临床试验，不得商业销售\n原事件日 2026-12-01\n新进展 FDA 将“用于伺机性评估低骨密度的放射软件”分类为 II 类（特殊控制）；分类自 2024-04-09 起已适用，本次是正式写入法规\n原事件日 2026-12-01\n新进展 FDA 发布血液捐献 HTLV-I/II 检测草案指南：一次检测加白细胞去除/病原体降低可作为每次捐献检测的替代（尚未定稿）\n原事件日 2026-12-01\n所以今天先读这 3 件（按优先级）\nCMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整后的 MFP；Farxiga、Januvia、Janumet、Ofev、Pomalyst 的 MFP 截至 2027-12-31\n分数 23：影响 5/5；紧迫 5/5；证据 A；近 7 天新进展；价格适用期开始 还有 31 天（2027-01-01）\nDEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n分数 23：影响 5/5；紧迫 5/5；证据 A；近 7 天新进展；生效日 还有 31 天（2027-01-01）\n第二轮（IPAY2027）15 个药的 MFP 将于 2027-01-01 生效（含 Ozempic/Rybelsus/Wegovy、Trelegy、Xtandi、Ibrance 等）\n分数 20：影响 5/5；紧迫 5/5；证据 A；生效日 还有 31 天（2027-01-01）\n② 过去 7 天改变了什么15 个主事件（同一事件的多篇报道只算 1 次）\n新进展（12）\nCMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整后的 MFP；Farxiga、Januvia、Janumet、Ofev、Pomalyst 的 MFP 截至 2027-12-31\n事件日 2026-11-25 在窗口内，证据 A\nDEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n事件日 2026-11-30 在窗口内，证据 A\nD. Utah 驳回 AbbVie、Novartis、PhRMA、AstraZeneca 对 Utah 340B contract pharmacy 法（Utah Code §31A-46-311）的挑战\n事件日 2026-11-30 在窗口内，证据 A｜窗口内另有 1 篇重复报道（已并入，不另计）\nDEA 拟上调 2026 年 d,l-amphetamine、d-amphetamine（for sale）与 hydromorphone 的总生产配额（APQ），评论截至 2026-12-28\n事件日 2026-11-25 在窗口内，证据 A\nFDA 正式撤销 Oxbryta（voxelotor）NDA 批准，2026-11-30 生效（该产品自 2024-09 起已全球撤市）\n事件日 2026-11-27 在窗口内，证据 A\nDEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CII）成品，仅用于分析检测与临床试验，不得商业销售\n事件日 2026-12-01 在窗口内，证据 A\nFDA 发布血液捐献 HTLV-I/II 检测草案指南：一次检测加白细胞去除/病原体降低可作为每次捐献检测的替代（尚未定稿）\n事件日 2026-12-01 在窗口内，证据 A\nFDA 将“Individualized Human Genome Editing Products”BLA 草案指南的评论期延长至 2026-12-28\n事件日 2026-11-27 在窗口内，证据 A\nFDA 发布 OTC Monograph Order Request（OMOR）格式与内容终版指南\n事件日 2026-11-25 在窗口内，证据 A\nUSPTO 批准 bitopertin 专利（US 7,319,099）第二次一年期临时延长；NDA 220707 仍在 FDA 审评中\n事件日 2026-11-30 在窗口内，证据 A\nDEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 CI）的批量生产商，仅供内部使用和注册研究者\n事件日 2026-12-01 在窗口内，证据 A\nFDA 将“用于伺机性评估低骨密度的放射软件”分类为 II 类（特殊控制）；分类自 2024-04-09 起已适用，本次是正式写入法规\n事件日 2026-12-01 在窗口内，证据 A\n实质更新（1）\nCMS 发布 CY2028 MA/Part D 第二份拟议规则（CMS-4214-P2）：Part D specialty tier 资格按 MFP 判定、MA 网络机构须注册 MTF DM、EA 计划 15% 价值门槛\n原事件日 2026-11-20；实质变化日 2026-11-25｜程序性更新，商业判断不变\n待核实（0）\n\n无：窗口内的线索都已有官方/公司原文核实，未核实的只记入“来源与缺口”。\n\n仅重复报道（2）\nTeva：FDA 批准 IGALMI（dexmedetomidine 舌下膜）居家使用，用于成人精神分裂症/双相障碍相关的急性激越\n窗口内只有对 2026-11-16 事件的重复报道｜窗口内另有 1 篇重复报道（已并入，不另计）\nFDA 批准 Welgemda（ribitol，BridgeBio/ML Bio），首个 LGMD2I/R9 疗法\n窗口内只有对 2026-11-23 事件的重复报道｜窗口内另有 1 篇重复报道（已并入，不另计）\n\n在筛选页查看近 7 天新进展 →\n\n③ 接下来哪些政策需要准备2026-12-01 至 2027-03-01（90 天）\n今日生效：0 项。已检查的事件中没有在 2026-12-01 生效的。\n未来 90 天关键日期\n日期\t类型\t事件\t状态\t剩余\n2026-12-18\t评论截止\tIndiana Medicaid 公告拟停止报销医院及其 contract pharmacy…\n公告期结束\n\t提案\t17 天\n2026-12-28\t评论截止\tDEA 拟上调 2026 年 d,l-amphetamine、d-amphetamine（f…\n评论截止 11:59 p.m. ET\n\t提案\t27 天\n2026-12-28\t评论截止\tFDA 将“Individualized Human Genome Editing Prod…\n新的评论截止日\n\t指南草案\t27 天\n2027-01-01\t生效日\t第二轮（IPAY2027）15 个药的 MFP 将于 2027-01-01 生效（含 Oze…\nMFP 生效\n\t已定案\t31 天\n2027-01-01\t价格适用期开始\t第二轮（IPAY2027）15 个药的 MFP 将于 2027-01-01 生效（含 Oze…\n价格适用年度 CY2027\n\t已定案\t31 天\n2027-01-01\t价格适用期开始\tCMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整…\nCY2027 通胀调整后 MFP 适用期起点\n\t已定案\t31 天\n2027-01-01\t生效日\tDEA 公布远程医疗 Special Registration 终版规则：2027-01-0…\n终版规则生效日\n\t已定案\t31 天\n2027-01-01\t生效日\tColorado Medicaid（Health First Colorado）公布 202…\nPDL 生效\n\t已定案\t31 天\n2027-01-01\t生效日\tKentucky Medicaid PDL 2027-01-01 变更：Cytokine &…\nPDL 变更生效\n\t已定案\t31 天\n2027-01-01\t生效日\tIndiana Medicaid 公告拟停止报销医院及其 contract pharmacy…\n拟生效日（提案）\n\t提案·日期为拟议/预计\t31 天\n2027-01-01\t生效日\tVirginia Medicaid PDL/CCF 2027-01-01 变更：oxcarb…\nPDL 变更生效\n\t已定案\t31 天\n2027-01-01\t生效日\tMedicare Part B 2027 年标准月保费 $209.40、年度免赔额 $292…\n费率生效\n\t已定案\t31 天\n2027-01-01\t生效日\tMississippi Medicaid Universal PDL（2027-01-01 …\nPDL 生效\n\t已定案\t31 天\n2027-01-04\t评论截止\tDEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CI…\n刊载日后 30 天（由 12/2 起算，日期为推算）\n\t提案·日期为拟议/预计\t34 天\n2027-01-19\t评论截止\tCMS 发布 CY2028 MA/Part D 第二份拟议规则（CMS-4214-P2）：P…\n评论截止 5 p.m. ET\n\t提案\t49 天\n2027-01-19\t评论截止\tCMS 发布 CRUSH 程序诚信拟议规则（Medicare/Medicaid/CHIP/M…\n评论截止\n\t提案\t49 天\n2027-01-19\t生效日\tHHS 发布 HIPAA Privacy Rule 修订终版规则，2027-01-19 生效…\n规则生效\n\t已定案\t49 天\n2027-02-01\t评论截止\tFDA 发布血液捐献 HTLV-I/II 检测草案指南：一次检测加白细胞去除/病原体降低可作…\n刊载日后 60 天的评论截止（由 12/2 刊载日起算，日期为推算）\n\t指南草案·日期为拟议/预计\t62 天\n2027-02-01\t评论截止\tDEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 …\n刊载日后 60 天（由 12/2 起算，日期为推算）\n\t提案·日期为拟议/预计\t62 天\n\n只有月份/年度精度的日期（不参与按天排序）：支付适用期 2027（年度精度）（EVT-20261119-CMS-PARTB-2027-PREMIUM）\n\n注意区分：公告日 ≠ 生效日 ≠ 价格/支付适用期 ≠ 合同年度（如 CY2028 规则 11/20 公布，评论截止 2027-01-19，但适用于 CY2028 合同年度）。\n\n④ 哪项不确定性最值得先查\n\nCMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整后的 MFP；Farxiga、Januvia、Janumet、Ofev、Pomalyst 的 MFP 截至 2027-12-31\n\n已知事实\n数据文件的列值与 Remarks 已逐行读取确认。\n缺什么证据\n5 个药被 deselect 的具体依据（例如是否认定仿制药/生物类似药已真实上市）及认定日期，文件没有写明；旧版文件无法对比。\n影响哪些决策\n2028 年 Part D 投标（通常在 6 月第一个星期一提交）、2028 年返利与层级谈判、2027 年 GTN 预测。\n下一步查\nCMS：Negotiation Program 的 deselection/removal 说明或 HPMS memo；FDA Orange Book：dapagliflozin、sitagliptin（含 /metformin）、nintedanib、pomalidomide 的仿制药批准与上市状态。\n其后\nCMS 发布 CY2028 MA/Part D 第二份拟议规则（CMS-4214-P2）：Part D specialty tier 资格按 MFP 判定、MA 网络机构须注册 MTF DM、EA 计划 15% 价值门槛\n缺：CY2028 specialty-tier 成本阈值尚未公布；2028 年 MFP effectuation 终版指南（FR 脚注 59 称预计 2026 年秋发布）本次没有找到。\nDEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15\n缺：正式刊载后的 FR 页码；Special Registration 与各州登记的最终收费表在文本中因“成本未知”仍有保留；系统上线细节（申请门户、药房报告接口）未附实施时间表。\n数据为截至 2026-12-01 11:30 ET 的真实公开来源快照（含相对 07:00 ET 快照的差异）；“推断”“待解问题”均已标注，非法律/投资意见。",
+    "status": "PASS"
+  },
+  {
+    "test": "find-event",
+    "input": "locate DEA telemedicine event from home",
+    "expected": "hash link to event",
+    "actual": "#/event/EVT-20261130-DEA-TELEMED-SPECIAL-REG?back=%23%2F",
+    "status": "PASS"
+  },
+  {
+    "test": "old-new-diff",
+    "input": "event detail prior/delta",
+    "expected": "shows 此前状态 and 本次差异",
+    "actual": "原始事实DEA 在 2026-11-30 16:15 ET 将终版规则提交公众查阅（201 页，Docket DEA-407）。规则设立两类 Special Registration：普通登记允许合格执业者通过远程医疗开具 schedule III–V；Advanced 登记允许符合条件的专科执业者（如精神科、安宁疗护）开具 schedule II–V。规则 2027-01-01 生效，但 21 CFR 1307.42 的临时视听远程开方权限延续到 2027-08-15 当日结束。全国 PDMP 联查的提案未被采纳。此前状态NPRM 于 2025-01-17 刊载（90 FR 6541）。疫情后的临时远程开方安排仍在运行。NPRM 曾提议全国范围 PDMP 核查，以及 Advanced 登记对 mid-level practitioner 的委员会认证要求。本次差异① 终版规则落地，2027-01-01 生效；② 临时权限明文延续至 2027-08-15；③ 未采纳全国 PDMP 联查，改为查患者所在州、执业者所在州、有互惠协议的州，以及有理由认为患者可能配药的州；④ 取消对 MLP 的委员会认证硬性要求，改设其他合格路径；⑤ 药房报告和处方额外要素的合规日为 2028-01-01。影响对象与机制对象：Prescriber；Specialty pharmacy；Trade / GTN；Payer（ADHD 类别）；Manufacturer（CII）；Behavioral health payer；Patient services渠道：Commercial、Medicare Part D、Medicaid、Exchange｜福利：pharmacy未先做面对面评估就通过远程医疗开具管控药，必须持有相应 Special Registration（已面对面评估过的患者不需要）。药店",
+    "status": "PASS"
+  },
+  {
+    "test": "open-source",
+    "input": "original official link present",
+    "expected": "federalregister or agency URL",
+    "actual": "{'href': 'https://www.federalregister.gov/public-inspection/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations', 'text': 'Federal Register / DEA（Public Inspection）｜Special Registrations for Telemedicine'}",
+    "status": "PASS"
+  },
+  {
+    "test": "add-brief",
+    "input": "click 加入简报",
+    "expected": "flag says 已加入",
+    "actual": "已加入，可在“我的简报”中汇总导出",
+    "status": "PASS"
+  },
+  {
+    "test": "back-to-list",
+    "input": "back from detail",
+    "expected": "homepage or explore list visible",
+    "actual": "#/",
+    "status": "PASS"
+  },
+  {
+    "test": "brief-has-item",
+    "input": "open 我的简报",
+    "expected": "contains the DEA event id or title",
+    "actual": "我的简报\n\n简报清单只存在于本机浏览器，不会写入站点资料。匿名访客无法修改已发布的数据。\n\n已选 1 件。\n\nDEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15 移出\nEVT-20261130-DEA-TELEMED-SPECIAL-REG\n汇总导出\n主管简报\nMBA 案例笔记\n复制到剪贴板",
+    "status": "PASS"
+  },
+  {
+    "test": "anon-no-write",
+    "input": "reload brief; network write methods",
+    "expected": "no POST/PUT/PATCH/DELETE to origin",
+    "actual": "[]",
+    "status": "PASS"
+  }
+]

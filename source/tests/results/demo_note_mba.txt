@@ -1,0 +1,49 @@
+【MBA 案例笔记】UHC 12 月医疗福利专科药公告：Filkri/Opdualag 将列为非首选并设步进，Vegzelma 列为首选；IFP 将扩 Site of Care
+研究截止：2026-12-01 14:45 ET（America/New_York，R03 实际截止）｜事件 ID：EVT-20261201-UHC-SDUB-DEC2026｜状态：已定案｜证据：A 官方原文已核
+
+一、背景与原始事实
+1. 自 2027-01-01 起，UHC Commercial 与 Individual & Family Plans 将 Filkri（filgrastim-laha，Q5172，Neupogen 生物类似药）加为非首选，成员须先使用 Nivestym 或 Zarxio 才能获保。（PDF 第 2 页表格行 Filkri™ (filgrastim-laha) Q5172 1/1/27，UHC Commercial 与 Individual & Family 列勾选；Summary: “Add as a non-preferred product; members must step through Nivestym® or Zarxio® prior to coverage for Filkri”。深链：https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2）
+2. 自 2027-01-01 起，同一计划将 Opdualag（nivolumab and relatlimab-rmbw，J9298）加为皮肤黑色素瘤的非首选，须先使用 Keytruda、Keytruda Qlex、Opdivo、Opdivo Qvantig 或 Opdivo 与 Yervoy。（同一表第 2 页 Opdualag™ 行，生效日 1/1/27，Commercial 与 IFP 勾选。）
+3. 自 2027-01-01 起，Vegzelma（bevacizumab-adcd，Q5129，Avastin 生物类似药）被加为所有肿瘤适应症的首选产品（Commercial 与 IFP）。（同一表第 2 页 Vegzelma® 行，1/1/27，“Add as a preferred product for all oncology indications”。）
+4. 自 2027-03-01 起，Provider-Administered Drugs Site of Care 政策扩展到 Individual & Family Plans；若不符合医院门诊输液的医学必要性标准，可在合格替代场所获保。Site of Care 审查将并入现有事先授权。（PDF 第 3–4 页标题 “Provider-Administered Drugs Site of Care Policy Expansion for Individual & Family Plans”，起句 “Effective March 1, 2027”。深链：…pdf#page=3）
+
+二、此前状态（baseline）
+公告文本以 “Add as a non-preferred product / Add as a preferred product / Add prior authorization / expand to include IFP” 描述本次新增要求；本工作台未检索到 2026 年 11 月同名公告原文，故不把“此前完全无限制”写成已核实事实。
+
+三、本次差异（what changed）
+2027-01-01 起 Commercial 与 IFP：Filkri、Opdualag 新增非首选+步进；Vegzelma 新增首选。2027-03-01 起：IFP 纳入 Site of Care 审查；部分 Community Plan（MD only）新增事先授权。已获批的授权有效至原截止或成员资格变动之较早者，续期时适用新政策。
+
+四、影响对象与机制
+对象：制造商（生物类似药与肿瘤/免疫注射剂）；专科药房；医院门诊输液；开方医师；UHC 计划成员
+渠道/福利：Commercial、Exchange、Medicaid、Medicare｜medical
+机制：通过医疗福利专科注射剂计划的事先授权/通知，以及首选与非首选产品分级和 Site of Care 医学必要性审查，引导使用首选生物类似药或替代输液场所。门诊医院须按 Medication Sourcing 协议从指定专科药房取得部分药品（Genglycos、Pasatru，2027-01-01，Commercial）。
+
+五、商业含义（推断，需标注）
+filgrastim、皮肤黑色素瘤免疫组合、bevacizumab 及其生物类似药的医疗福利通路和市场份额可能在 2027-01-01 后因步进和首选地位而重新分配。IFP 输液从 2027-03-01 起可能从医院门诊转向诊所、输液中心或家庭输液。这不能直接证明实际支付、销量或患者可及性变化。
+[推断] 2027 年起，filgrastim、皮肤黑色素瘤免疫治疗和 bevacizumab 类产品在 UHC 医疗福利中的份额可能随首选/步进规则重新分配；IFP 医院门诊输液量可能下降。此为推断，公告未给出支付或销量数据。
+[待解] 11 月或更早 SDUB 是否已包含部分相同产品？完整政策是否还有未在 4 页公告中出现的例外或州强制豁免？
+
+六、关键日期
+公告日：2026-12-01 — 公告日（官网新闻页标注 December 01, 2026）
+最早可证明的公开时间：2026-11-20 — 最早可证明的公开时间（该 PDF HTTP Last-Modified 2026-11-20 15:57:17 GMT = 10:57:17 ET）
+事件日：2026-12-01 — 事件日按公告标注的 12/01，不按入库时间
+生效日：2027-01-01 — Filkri、Opdualag、Vegzelma 及部分 Commercial/IFP 变更的生效日
+生效日：2027-03-01 — 部分 Community Plan（MD only）事先授权新增，以及 IFP Site of Care 扩展
+首次收录时间：2026-12-01 — 本工作台首次收录（R03，约 14:45 ET），晚于公告日与最早可证明公开时间
+
+七、讨论题
+1) 若该政策按现状定案/执行，对哪类患者、哪个处方或配药环节影响最大？
+2) 该结论能否外推到 Commercial/Medicaid/Exchange？需要什么证据？
+3) 最容易被误读的一点：不要把新闻页的 12/01 当作这些步进要求的生效日——表中 Filkri/Opdualag/Vegzelma 生效日是 2027-01-01。不要把 Community Plan 的事先授权扩展写成适用于全部州（表中多行仅为 MD only）。不要把 “Add as preferred” 写成已证明销量或净价变化。
+
+八、不确定性与下一步
+已知：计划线（Commercial、IFP、部分 Community Plan MD only、Medicare Advantage 未在 Filkri/Opdualag/Vegzelma 行勾选）、HCPCS、生效日和“Summary of Changes”原文。
+仍缺：11 月或更早一期 SDUB 原文，无法做逐期对照；未打开各药品完整 Medical Benefit Drug Policy 正文；未核验州保险强制法对个别 Commercial 成员的豁免范围。
+受影响的决策：制造商投标与账户策略、医院门诊准备 Site of Care、专科药房 sourcing。
+下一步查：打开 Filkri/WBC CSF、Opdualag、VEGF/bevacizumab 完整政策及 IFP Site of Care 政策中的药品清单。
+
+来源
+- UnitedHealthcare（官方 UHCprovider.com）｜Medical Benefit Specialty Medication Update Bulletin: December 2026（4 页）｜2026-12-01｜定位：PDF 第 2 页表格行 Filkri™ (filgrastim-laha) Q5172 1/1/27，UHC Commercial 与 Individual & Family 列勾选；Summary: “Add as a non-preferred product; members must step through Nivestym® or Zarxio® prior to coverage for Filkri”。深链：https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2
+  https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf
+- UnitedHealthcare（官方 UHCprovider.com）｜Medical Policy Updates: December 2026（新闻页，标注 December 01, 2026）｜2026-12-01｜定位：页标题 “Medical Policy Updates: December 2026”；正文日期 “December 01, 2026”；下列各业务线公告 PDF 链接。
+  https://www.uhcprovider.com/en/resource-library/news/2026/mpub-updates-dec-2026.html

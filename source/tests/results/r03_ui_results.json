@@ -1,0 +1,65 @@
+[
+  {
+    "test": "home-times",
+    "input": "390px home",
+    "expected": "publish/cutoff/full-check/gaps and which day",
+    "actual": "跳到主要内容\n美国制药商业情报工作台US Pharma Commercial Intelligence · Market access / Payer / Pricing\n首页判断\n筛选全部事件\n运行与修订\n来源与缺口\n我的简报\n实际发布 2026/12/01 14:45 ET\n资料截止 2026-12-01 14:45 ET（America/New_York，R03 实际截止）\n最近完整核查 2026-12-01 14:45 ET（R03 完整核查）\n仍有缺口 UHC Revised 药品政策（含 Leqvio）缺少标准全文…\n最近运行 2026/12/01 14:45 ET（成功）\n运行详情\n药策晨报\n\n当前展示的是 2026-12-01 14:45 ET（America/New_York，R03 实际截止） 的资料，不是尚未启用的次日 07:00 云端晨报。今天（事件日）= 2026-12-01；近 7 天 = 2026-11-25 至 2026-12-01。\n\n最近公开发布 2026/12/01 14:45 ET · 资料截止 2026-12-01 14:45 ET（Ameri",
+    "status": "PASS"
+  },
+  {
+    "test": "q1-lead",
+    "input": "今天先看什么",
+    "expected": "UHC SDUB / Filkri or 专科药",
+    "actual": "跳到主要内容\n美国制药商业情报工作台US Pharma Commercial Intelligence · Market access / Payer / Pricing\n首页判断\n筛选全部事件\n运行与修订\n来源与缺口\n我的简报\n实际发布 2026/12/01 14:45 ET\n资料截止 2026-12-01 14:45 ET（America/New_York，R03 实际截止）\n最近完整核查 2026-12-01 14:45 ET（R03 完整核查）\n仍有缺口 UHC Revised 药品政策（含 Leqvio）缺少标准全文…\n最近运行 2026/12/01 14:45 ET（成功）\n运行详情\n药策晨报\n\n当前展示的是 2026-12-01 14:45 ET（America/New_York，R03 实际截止） 的资料，不是尚未启用的次日 07:00 云端晨报。今天（事件日）= 2026-12-01；近 7 天 = 2026-11-25 至 2026-12-01。\n\n最近公开发布 2026/12/01 14:45 ET · 资料截止 2026-12-01 14:45 ET（Ameri",
+    "status": "PASS"
+  },
+  {
+    "test": "verify-link",
+    "input": "核对原文 button",
+    "expected": "opens official PDF page",
+    "actual": "https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2",
+    "status": "PASS"
+  },
+  {
+    "test": "old-new",
+    "input": "detail prior/delta",
+    "expected": "此前/本次差异 or 日期五分",
+    "actual": "← 返回筛选结果（保留条件）UHC 12 月医疗福利专科药公告：Filkri/Opdualag 将列为非首选并设步进，Vegzelma 列为首选；IFP 将扩 Site of CareUHC December 2026 Specialty Medical Injectable Bulletin: step therapy and preferred-product changes; IFP site-of-care expansion｜EVT-20261201-UHC-SDUB-DEC2026｜近 7 天类别：新进展加入简报A 官方原文已核已定案UnitedHealthcareCommercialExchangeMedicaid核对原文（打开证明本条变化的那一页/条款/数据行）日期（分别记录）：公告日 2026-12-01（公告日（官网新闻页标注 December 01, 2026））； 最早可证明的公开时间 2026-11-20 10:57:17（最早可证明的公开时间（该 PDF HTTP Last-Modified 2026-11-20 15:57:17 GMT = 10:57:1",
+    "status": "PASS"
+  },
+  {
+    "test": "dates-split",
+    "input": "detail date fields",
+    "expected": "公告日 or 最早可证明公开时间 or 首次收录",
+    "actual": "← 返回筛选结果（保留条件）UHC 12 月医疗福利专科药公告：Filkri/Opdualag 将列为非首选并设步进，Vegzelma 列为首选；IFP 将扩 Site of CareUHC December 2026 Specialty Medical Injectable Bulletin: step therapy and preferred-product changes; IFP site-of-care expansion｜EVT-20261201-UHC-SDUB-DEC2026｜近 7 天类别：新进展加入简报A 官方原文已核已定案UnitedHealthcareCommercialExchangeMedicaid核对原文（打开证明本条变化的那一页/条款/数据行）日期（分别记录）：公告日 2026-12-01（公告日（官网新闻页标注 December 01, 2026））； ",
+    "status": "PASS"
+  },
+  {
+    "test": "open-source",
+    "input": "official source present",
+    "expected": "uhc or FR or cms",
+    "actual": "['https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2', 'https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf', 'https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf', 'https://www.uhcprovider.com/content/dam/p",
+    "status": "PASS"
+  },
+  {
+    "test": "add-brief",
+    "input": "加入简报",
+    "expected": "已加入",
+    "actual": "已加入，可在“我的简报”中汇总导出",
+    "status": "PASS"
+  },
+  {
+    "test": "back-filters",
+    "input": "return to list",
+    "expected": "channel=Commercial preserved",
+    "actual": "#/explore?channel=Commercial&q=Filkri 匹配 1 / 33 个主事件",
+    "status": "PASS"
+  },
+  {
+    "test": "anon-no-write",
+    "input": "no write methods",
+    "expected": "no POST/PUT/PATCH/DELETE",
+    "actual": "[]",
+    "status": "PASS"
+  }
+]

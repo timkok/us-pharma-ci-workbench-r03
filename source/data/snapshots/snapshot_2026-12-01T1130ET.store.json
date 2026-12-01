@@ -1,0 +1,5129 @@
+{
+ "schema": "pci-store/1",
+ "events": {
+  "EVT-20261120-CMS-CY2028-MAPD-P2": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261120-CMS-CY2028-MAPD-P2",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [
+    "Selected drugs（Negotiation Program）"
+   ],
+   "payers": [
+    "Medicare Part D plans",
+    "Medicare Advantage plans"
+   ],
+   "states": [],
+   "misread_risk": "“specialty tier 按 MFP 判定”不是新政策：CY2026/2027 已按 HPMS memo 执行，这次只是拟议写入法规；目前仍是 proposed，适用于 CY2028。",
+   "event_id": "EVT-20261120-CMS-CY2028-MAPD-P2",
+   "title": "CMS 发布 CY2028 MA/Part D 第二份拟议规则（CMS-4214-P2）：Part D specialty tier 资格按 MFP 判定、MA 网络机构须注册 MTF DM、EA 计划 15% 价值门槛",
+   "title_en": "CMS CY2028 MA & Part D proposed rule (CMS-4214-P2)",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "proposed_rule",
+   "event_date": "2026-11-20",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-20",
+     "precision": "day",
+     "label": "CMS 新闻稿 / fact sheet",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-25",
+     "precision": "day",
+     "label": "Federal Register 刊载（91 FR 76314）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-01-19",
+     "precision": "day",
+     "label": "评论截止 5 p.m. ET",
+     "tentative": false,
+     "time": "17:00 ET"
+    },
+    {
+     "kind": "marketing_applicability",
+     "date": "2027-10-01",
+     "precision": "day",
+     "label": "CY2028 营销沟通新规拟适用起点",
+     "tentative": true,
+     "time": null
+    },
+    {
+     "kind": "model_pre_implementation",
+     "date": "2027-06-08",
+     "precision": "day",
+     "label": "ADVaNCE MA 预实施期起点（拟议）",
+     "tentative": true,
+     "time": null
+    },
+    {
+     "kind": "contract_year",
+     "date": "2028",
+     "precision": "year",
+     "label": "合同年度 CY2028（拟议规则适用年度）",
+     "tentative": true,
+     "time": null
+    },
+    {
+     "kind": "model_start",
+     "date": "2029",
+     "precision": "year",
+     "label": "ADVaNCE MA 10 年模型起点（拟议）",
+     "tentative": true,
+     "time": null
+    }
+   ],
+   "topics": [
+    "market_access",
+    "pricing_reimbursement",
+    "payer_coverage",
+    "regulatory"
+   ],
+   "channels": [
+    "Medicare Part D",
+    "Medicare Advantage",
+    "Medicare Part B"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Part D sponsor / PBM",
+    "MA organization",
+    "Manufacturer（selected drugs）",
+    "Part B 给药机构",
+    "Market access / Contracting",
+    "Trade & specialty pharmacy"
+   ],
+   "evidence_level": "A",
+   "impact": 5,
+   "urgency": 4,
+   "summary": "拟议规则把若干此前仅在 HPMS memo/指南中执行的 Part D 规则写入法规，并新增 MA 合同条款：网络内给药机构须注册 Negotiation Program 的 MTF Data Module，以便 Part B selected drugs 的 MFP 落地；另设 Enhanced Alternative 计划 15% OOPC 价值门槛、PDP meaningful difference 等。评论截止 2027-01-19。",
+   "prior_state": "CY2026/2027 已依据 2026-04-23 HPMS memo，以 MFP 判定 selected drugs 的 specialty-tier 资格（次级指导，未写入法规）；Part B 的 MFP effectuation 只有 2026-07-16 的草案指南；CY2028 第一份拟议规则 CMS-4214-P 于 2026-10-16 发布（据 CMS fact sheet）。",
+   "delta": "从次级指导变为拟议写入 42 CFR 423.104；新增 MA 网络合同要求（422.504）；新增 EA 15% 门槛。全部仍是 proposed，尚未定案。",
+   "mechanism": "Specialty tier：selected drug 的 MFP 若低于 specialty-tier 成本阈值，计划不能把它放在 specialty tier（通常是高共保层级），层级设计和患者自付结构都会变。MTF DM：MA 网络内的 buy-and-bill 机构注册后，制造商需要通过 MTF 向其支付 MFP 补差，这影响 2028 年 Part B selected drugs 的 effectuation 运营。",
+   "implication": "Access/contracting 团队：准备 2028 年 Part D 层级谈判时，应以 MFP 而不是历史 PDE 判断 selected drugs 能否放入 specialty tier；Part B selected drugs 的制造商：评估 MA 渠道的 MFP 补差量和对账流程；评论窗口到 2027-01-19。",
+   "uncertainty": {
+    "priority": 4,
+    "known": "拟议内容与评论截止日已在 FR 原文中确认。",
+    "missing": "CY2028 specialty-tier 成本阈值尚未公布；2028 年 MFP effectuation 终版指南（FR 脚注 59 称预计 2026 年秋发布）本次没有找到。",
+    "decisions": "2028 年 Part D 层级与返利谈判；Part B selected drugs 的 MFP 补差预算。",
+    "next_check": "CMS：CY2028 Advance Notice / Rate Announcement（specialty-tier threshold）；CMS：Final Guidance, Manufacturer Effectuation of the MFP in 2028。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E1-01",
+     "claim_type": "fact",
+     "text": "评论须在 2027-01-19 美东时间 5 p.m. 前送达；文件代码 CMS-4214-P2；电子评论提交到 regulations.gov docket CMS-2026-3533。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "FR DATES / ADDRESSES，91 FR 76314"
+    },
+    {
+     "claim_id": "CLM-E1-02",
+     "claim_type": "fact",
+     "text": "CMS 拟明确：对在适用合同年度已有 MFP 的 selected drug，以 MFP（而非 PDE 理赔历史）判定 specialty-tier 资格；CMS 称这与 CY2026、CY2027 的现行做法一致（2026-04-23 HPMS memo）。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "§III.M，91 FR 76378–76379"
+    },
+    {
+     "claim_id": "CLM-E1-03",
+     "claim_type": "fact",
+     "text": "拟修订 §422.504：MA 组织与网络内医疗机构的合同须规定，机构若在 MFP 适用期内提供或给药 Part B selected drugs，必须注册 MTF Data Module。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "§III.I.1，91 FR 76366–76367"
+    },
+    {
+     "claim_id": "CLM-E1-04",
+     "claim_type": "fact",
+     "text": "拟把“Defined Standard 计划须采用单一层级”这一长期次级政策写入法规，CMS 表示不作实质改变。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "§II.B，91 FR 76323"
+    },
+    {
+     "claim_id": "CLM-E1-05",
+     "claim_type": "fact",
+     "text": "拟要求部分 Enhanced Alternative 计划用 OOPC 模型证明较 Defined Standard 至少有 15% 的价值差。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "§II.C，91 FR 76325"
+    },
+    {
+     "claim_id": "CLM-E1-06",
+     "claim_type": "fact",
+     "text": "就 Part D 的“Interim Reconciliation”（年度中期支付对账）征求意见（RFI），尚无具体拟议条款。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "§III.N，91 FR 76380"
+    },
+    {
+     "claim_id": "CLM-E1-07",
+     "claim_type": "fact",
+     "text": "ADVaNCE MA 是 CMMI 首个强制性 MA 模型；若定案，10 年测试自 CY2029 开始，预实施期自 2027-06-08 开始，在随机选定的州实施。",
+     "source_ids": [
+      "SRC-CMS-FS-CY2028",
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "CMS fact sheet “ADVaNCE MA” 段；FR §I.B.13"
+    },
+    {
+     "claim_id": "CLM-E1-08",
+     "claim_type": "inference",
+     "text": "对 MFP 低于 specialty-tier 阈值的 selected drug，计划可能需要把它放到非 specialty 层级，成员自付形态（固定共付还是比例共保）会随之改变；具体影响取决于尚未公布的 CY2028 阈值。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "基于 §III.M 的推断"
+    },
+    {
+     "claim_id": "CLM-E1-09",
+     "claim_type": "open_question",
+     "text": "CMS 新闻稿称 2028 年有“four selected drugs payable under Part B”，本次没有逐一核对是哪 4 个药。",
+     "source_ids": [
+      "SRC-CMS-PR-IPAY2028"
+     ],
+     "locator": "CMS 新闻稿要点列表"
+    }
+   ],
+   "source_ids": [
+    "SRC-CMS-FS-CY2028",
+    "SRC-CMS-PR-CY2028",
+    "SRC-FR-2026-23960"
+   ],
+   "_hash": "b00f79e2bc95573e",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261123-CMS-IPAY2028-MFP": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261123-CMS-IPAY2028-MFP",
+   "related_event_ids": [],
+   "companies": [
+    "Eli Lilly",
+    "Gilead",
+    "Bristol-Myers Squibb",
+    "Novartis",
+    "Janssen",
+    "Takeda",
+    "Eisai",
+    "Otsuka",
+    "Boehringer Ingelheim",
+    "GSK",
+    "UCB"
+   ],
+   "products": [
+    "Trulicity",
+    "Biktarvy",
+    "Orencia",
+    "Cosentyx",
+    "Erleada",
+    "Kisqali",
+    "Entyvio",
+    "Verzenio",
+    "Lenvima",
+    "Rexulti",
+    "Tradjenta",
+    "Anoro Ellipta",
+    "Cimzia"
+   ],
+   "payers": [
+    "Medicare"
+   ],
+   "states": [],
+   "misread_risk": "“-84%”等折扣是相对于 2025 年 Medicare gross cost（未扣返利）计算的，不等于相对现行净价的降幅；MFP 也不是患者自付额。",
+   "event_id": "EVT-20261123-CMS-IPAY2028-MFP",
+   "title": "CMS 公布第三轮（IPAY2028）13 个药的谈判价格（MFP），2028-01-01 起适用；Xeljanz、Xolair、Botox 不适用 MFP",
+   "title_en": "CMS announces IPAY 2028 negotiated prices for 13 drugs",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "price_announcement",
+   "event_date": "2026-11-23",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "CMS 新闻稿与 fact sheet",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "price_applicability_start",
+     "date": "2028-01-01",
+     "precision": "day",
+     "label": "MFP 价格适用期起点（CY2028）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "market_access",
+    "competition"
+   ],
+   "channels": [
+    "Medicare Part D",
+    "Medicare Part B"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer（selected drugs）",
+    "Part D sponsor / PBM",
+    "Part B 给药机构",
+    "Pharmacy",
+    "Medicare 受益人",
+    "Pricing / GTN"
+   ],
+   "evidence_level": "A",
+   "impact": 5,
+   "urgency": 3,
+   "summary": "第三轮谈判：15 个入选药（14 个新选、1 个再谈判）中 13 个达成 MFP，2028-01-01 起适用。CMS 估算，若这些价格在 2025 年已适用，可节省 $9.2B（约为 2025 年净支出的 45%）。Xeljanz/Xeljanz XR 与 Xolair 因仿制药/生物类似药已真实上市而不适用 MFP；Botox 因 AbbVie v. HHS 案的法院命令暂不适用。",
+   "prior_state": "2026 年 1 月 CMS 选出 15 个药（首次纳入 Part B 药品；Tradjenta 首次再谈判）；此前 MFP 未知。",
+   "delta": "谈判结果（每 30 天供应量的 MFP）首次公开；部分药品被认定不适用 MFP。",
+   "mechanism": "Part D 的协商价格上限为 MFP 加配药费；Part B 按 MFP 计算支付。制造商须通过 MTF 向药房和给药机构提供 MFP 补差。",
+   "implication": "Pricing/GTN 团队：2028 年 Medicare 渠道的净价以 MFP 为锚点；同类竞品在 2028 年 Part D 层级谈判中将面对低价锚点；Part B 首次涉及 buy-and-bill 补差。",
+   "uncertainty": {
+    "priority": 3,
+    "known": "13 个 MFP 与生效日已由 CMS 原文确认。",
+    "missing": "Botox 诉讼的走向；各药 MFP explanation（IPAY2028 版本本次未见）。",
+    "decisions": "2028 年 Medicare 预算、竞品定价与返利策略。",
+    "next_check": "CMS：IPAY2028 各药 MFP explanation；D.D.C. AbbVie v. HHS（1:26-cv-00431）案卷。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E2-01",
+     "claim_type": "fact",
+     "text": "13 个药的 MFP（30 天供应量）：Trulicity $150、Biktarvy $2,600、Orencia $1,750、Cosentyx $2,600、Erleada $7,004、Kisqali $8,650、Entyvio $2,645、Verzenio $8,650、Lenvima $12,985、Rexulti $780、Tradjenta（再谈判）$81、Anoro Ellipta $130、Cimzia $1,375。",
+     "source_ids": [
+      "SRC-CMS-FS-IPAY2028"
+     ],
+     "locator": "Fact sheet 价格表"
+    },
+    {
+     "claim_id": "CLM-E2-02",
+     "claim_type": "fact",
+     "text": "若 2025 年已适用，估算节省 $9.2B，约为净支出的 45%；计入 Manufacturer Discount Program 后约 $5.5B、33%。",
+     "source_ids": [
+      "SRC-CMS-FS-IPAY2028"
+     ],
+     "locator": "Fact sheet “Estimated Medicare Net Savings in 2025” 段"
+    },
+    {
+     "claim_id": "CLM-E2-03",
+     "claim_type": "fact",
+     "text": "Xeljanz/Xeljanz XR 与 Xolair 不适用 MFP（已有仿制药/生物类似药真实上市）；依据 AbbVie v. HHS, 1:26-cv-00431 (D.D.C.) 的法院命令，命令有效期间 Botox 不适用 MFP。",
+     "source_ids": [
+      "SRC-CMS-PR-IPAY2028"
+     ],
+     "locator": "新闻稿倒数第二段"
+    },
+    {
+     "claim_id": "CLM-E2-04",
+     "claim_type": "fact",
+     "text": "2025 年约 140 万 Part D 受益人使用了其中的 Part D 药品（Part D 毛费用约 $22.3B，约占 6%）；约 12 万 Part B 受益人使用了 4 个 Part B 药品（约 $3.3B，约占 2%）。",
+     "source_ids": [
+      "SRC-CMS-PR-IPAY2028"
+     ],
+     "locator": "新闻稿要点列表"
+    },
+    {
+     "claim_id": "CLM-E2-05",
+     "claim_type": "inference",
+     "text": "同一治疗类别中未入选的竞品（例如其他 GLP-1/DPP-4、IL-17、CDK4/6 药物），在 2028 年 Part D 层级谈判中可能面对更低的价格锚点；没有证据支持把这一点外推到 Commercial 渠道。",
+     "source_ids": [
+      "SRC-CMS-FS-IPAY2028"
+     ],
+     "locator": "推断"
+    }
+   ],
+   "source_ids": [
+    "SRC-CMS-PR-IPAY2028",
+    "SRC-CMS-FS-IPAY2028"
+   ],
+   "_hash": "a50bedffdb5909c9",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261125-CMS-MFP-DATAFILE": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261125-CMS-MFP-DATAFILE",
+   "related_event_ids": [
+    "EVT-20261123-CMS-IPAY2028-MFP",
+    "EVT-202511-CMS-IPAY2027-MFP-EFFECTIVE"
+   ],
+   "companies": [
+    "BMS / Pfizer",
+    "Boehringer Ingelheim / Lilly",
+    "Amgen",
+    "Pharmacyclics / Janssen",
+    "Novo Nordisk",
+    "AstraZeneca",
+    "Merck",
+    "BMS"
+   ],
+   "products": [
+    "Eliquis",
+    "Jardiance",
+    "Enbrel",
+    "Imbruvica",
+    "Ozempic / Rybelsus / Wegovy",
+    "Farxiga",
+    "Januvia",
+    "Janumet",
+    "Ofev",
+    "Pomalyst"
+   ],
+   "payers": [
+    "Medicare Part D plans"
+   ],
+   "states": [],
+   "misread_risk": "Remarks 虽写 “deselected”，但 MFP End Date 是 2027-12-31，即 2027 全年仍适用 MFP，并非立即失效；另外，2027 年适用的价格不是最初公布的 MFP。",
+   "event_id": "EVT-20261125-CMS-MFP-DATAFILE",
+   "title": "CMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整后的 MFP；Farxiga、Januvia、Janumet、Ofev、Pomalyst 的 MFP 截至 2027-12-31",
+   "title_en": "CMS MFP data file update: inflation-adjusted 2027/2028 MFPs and deselection end dates",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "data_release",
+   "event_date": "2026-11-25",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "data_release",
+     "date": "2026-11-25",
+     "precision": "day",
+     "label": "页面标注的 ZIP 日期；ZIP 内文件时间戳 14:38",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "as_of",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "数据文件 As of Date",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "price_applicability_start",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "CY2027 通胀调整后 MFP 适用期起点",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "price_applicability_end",
+     "date": "2027-12-31",
+     "precision": "day",
+     "label": "5 个被 deselect 药品的 MFP 截止日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "price_applicability_start",
+     "date": "2028-01-01",
+     "precision": "day",
+     "label": "CY2028 通胀调整后 MFP 适用期起点",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "market_access",
+    "competition"
+   ],
+   "channels": [
+    "Medicare Part D"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Part D sponsor / PBM",
+    "Pharmacy",
+    "Manufacturer（selected drugs）",
+    "Pricing / GTN",
+    "Market access / Contracting"
+   ],
+   "evidence_level": "A",
+   "impact": 5,
+   "urgency": 5,
+   "summary": "CMS 在 2026-11-25 发布的数据文件中列出 IPAY2026/2027 药品在 2027 年和 2028 年的通胀调整 MFP（例如 Eliquis 30 天 MFP：2026 年 $231.00，2027 年 $237.25，2028 年 $245.23），并把 Farxiga、Januvia（IPAY2026）以及 Janumet、Ofev、Pomalyst（IPAY2027）的 MFP 截止日定为 2027-12-31（Remarks：NDC deselected from negotiation program）。",
+   "prior_state": "此前公布的是各药首个价格适用年度的 MFP（如 Eliquis 2026 年 $231）。11/25 之前的文件版本本次没有取得，无法逐行比较；只能根据 As of Date = 11/23/2026 判断哪些行是本次新增或改动。",
+   "delta": "① 2027 年起适用的是通胀调整后的价格，而不是最初公布的 MFP；② 新增 5 个药品的 MFP 截止日（2027-12-31）。",
+   "mechanism": "Part D 的协商价格上限 = 当年 MFP + 配药费；药房的 MFP 补差和 MTF 对账都按当年价格计算。被 deselect 的药品在 2028 年不再适用 MFP。",
+   "implication": "Part D 计划和药房：2027-01-01 起的理赔定价与 MTF 补差须使用 2027 年价格；制造商：2027 年 GTN 预测应按调整后的 MFP 计算；Farxiga/Januvia/Janumet/Ofev/Pomalyst：2028 年 Part D 投标和返利谈判不应再假设有 MFP。",
+   "uncertainty": {
+    "priority": 5,
+    "known": "数据文件的列值与 Remarks 已逐行读取确认。",
+    "missing": "5 个药被 deselect 的具体依据（例如是否认定仿制药/生物类似药已真实上市）及认定日期，文件没有写明；旧版文件无法对比。",
+    "decisions": "2028 年 Part D 投标（通常在 6 月第一个星期一提交）、2028 年返利与层级谈判、2027 年 GTN 预测。",
+    "next_check": "CMS：Negotiation Program 的 deselection/removal 说明或 HPMS memo；FDA Orange Book：dapagliflozin、sitagliptin（含 /metformin）、nintedanib、pomalidomide 的仿制药批准与上市状态。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E3-01",
+     "claim_type": "fact",
+     "text": "Eliquis（NDC 00003-0893-21 等）的 Single MFP per 30 DES：2026-01-01 至 12-31 为 $231.00；2027-01-01 至 12-31 为 $237.25；2028-01-01 起为 $245.23（As of 11/23/2026）。",
+     "source_ids": [
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "CSV 行：IPAY=2026，Selected Drug Name=ELIQUIS; ELIQUIS SPRINKLE"
+    },
+    {
+     "claim_id": "CLM-E3-02",
+     "claim_type": "fact",
+     "text": "其他例子（2026 / 2027 / 2028）：Jardiance $197.00 / $202.33 / $209.14；Enbrel $2,355.00 / $2,418.70 / $2,500.09；Imbruvica $9,319.00 / $9,571.07 / $9,893.12；Ozempic/Rybelsus/Wegovy（IPAY2027）2027 年 $274.00、2028 年 $283.22。",
+     "source_ids": [
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "CSV 列 Single MFP per 30 DES / MFP Effective Date"
+    },
+    {
+     "claim_id": "CLM-E3-03",
+     "claim_type": "fact",
+     "text": "Farxiga、Januvia（IPAY2026）以及 Janumet/Janumet XR、Ofev、Pomalyst（IPAY2027）的 2027 年行：Type of Update=Deselect，Remarks=NDC deselected from negotiation program with end date of 12/31/2027，As of 11/23/2026。",
+     "source_ids": [
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "CSV 列 Type of Update / Remarks"
+    },
+    {
+     "claim_id": "CLM-E3-04",
+     "claim_type": "fact",
+     "text": "Entresto、Xarelto、Stelara 的 MFP 截止日为 2026-12-31（As of 11/25/2025）；NovoLog/Fiasp 同为 2026-12-31（As of 4/20/2026）。这些是更早的变更，不属于本次新进展。",
+     "source_ids": [
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "CSV 列 As of Date"
+    },
+    {
+     "claim_id": "CLM-E3-05",
+     "claim_type": "fact",
+     "text": "CMS 页面把该 ZIP 标注为 (November 25, 2026)；ZIP 内 CSV 的时间戳为 2026-11-25 14:38。",
+     "source_ids": [
+      "SRC-CMS-MFP-PAGE",
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "页面 Selected Drugs and Negotiated Prices 的文件列表"
+    },
+    {
+     "claim_id": "CLM-E3-06",
+     "claim_type": "inference",
+     "text": "被 deselect 通常对应“仿制药/生物类似药已真实上市”的认定（CMS 对 Xeljanz/Xolair 就是这么表述的），但本文件没有写明这 5 个药的原因；这是推断，待核实。",
+     "source_ids": [
+      "SRC-CMS-PR-IPAY2028",
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "推断"
+    }
+   ],
+   "source_ids": [
+    "SRC-CMS-MFP-PAGE",
+    "SRC-CMS-MFP-DATAFILE"
+   ],
+   "_hash": "8637196da036fb25",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-202511-CMS-IPAY2027-MFP-EFFECTIVE": {
+   "record_kind": "master",
+   "master_event_id": "EVT-202511-CMS-IPAY2027-MFP-EFFECTIVE",
+   "related_event_ids": [
+    "EVT-20261125-CMS-MFP-DATAFILE"
+   ],
+   "companies": [
+    "Novo Nordisk",
+    "GSK",
+    "Astellas / Pfizer",
+    "Pfizer",
+    "AstraZeneca",
+    "Teva",
+    "Amgen",
+    "AbbVie",
+    "Salix",
+    "Boehringer Ingelheim",
+    "Merck",
+    "BMS"
+   ],
+   "products": [
+    "Ozempic / Rybelsus / Wegovy",
+    "Trelegy Ellipta",
+    "Xtandi",
+    "Ibrance",
+    "Calquence",
+    "Austedo / Austedo XR",
+    "Breo Ellipta",
+    "Linzess",
+    "Ofev",
+    "Otezla",
+    "Pomalyst",
+    "Tradjenta",
+    "Vraylar",
+    "Xifaxan",
+    "Janumet"
+   ],
+   "payers": [
+    "Medicare Part D plans"
+   ],
+   "states": [],
+   "misread_risk": "这是补录的既有事件，不应计入“今日”或“近 7 天新进展”。",
+   "event_id": "EVT-202511-CMS-IPAY2027-MFP-EFFECTIVE",
+   "title": "第二轮（IPAY2027）15 个药的 MFP 将于 2027-01-01 生效（含 Ozempic/Rybelsus/Wegovy、Trelegy、Xtandi、Ibrance 等）",
+   "title_en": "IPAY 2027 MFPs for 15 drugs take effect 2027-01-01",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "price_effective",
+   "event_date": "2025-11",
+   "event_date_precision": "month",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2025-11",
+     "precision": "month",
+     "label": "IPAY2027 价格最初公布（只精确到月份，本次未核对具体日期）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "MFP 生效",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "price_applicability_start",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "价格适用年度 CY2027",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "market_access"
+   ],
+   "channels": [
+    "Medicare Part D"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Part D sponsor / PBM",
+    "Pharmacy",
+    "Manufacturer（selected drugs）",
+    "Medicare 受益人"
+   ],
+   "evidence_level": "A",
+   "impact": 5,
+   "urgency": 5,
+   "summary": "历史补录：IPAY2027 的 15 个药 MFP 将于 2027-01-01 生效（CMS 2026-11-23 新闻稿再次确认）。本条是日历上的准备事项，不是近 7 天的新进展。",
+   "prior_state": "IPAY2027 价格于 2025 年 11 月公布（本次没有打开当时的原文，日期只保留到月份）。",
+   "delta": "没有新变化；因生效日临近而列入“需要准备”。11/25 数据文件新增的 2028 年通胀调整价格和 deselection 见 EVT-20261125-CMS-MFP-DATAFILE。",
+   "mechanism": "自 2027-01-01 起，Part D 计划为这些药支付的协商价格不得超过 MFP 加配药费；药房通过 MTF 获得补差。",
+   "implication": "药房现金流（MFP 补差有时滞）、计划的理赔系统、制造商的 MTF 付款流程都需要在 2027-01-01 前准备就绪。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "生效日与 2027 年价格已由 CMS 新闻稿和数据文件确认。",
+    "missing": "IPAY2027 最初公告的确切日期（本次未核对）。",
+    "decisions": "1 月 1 日的上线准备。",
+    "next_check": "CMS：MTF 运营公告 / Pharmacy and Dispensing Entity Resources 页面。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E4-01",
+     "claim_type": "fact",
+     "text": "CMS 称第三轮 13 个 MFP 加上“15 previously negotiated drugs with MFPs taking effect Jan. 1, 2027”，以及 2026-01-01 起已适用的 10 个药，谈判药品合计 37 个。",
+     "source_ids": [
+      "SRC-CMS-PR-IPAY2028"
+     ],
+     "locator": "新闻稿第 3 段"
+    },
+    {
+     "claim_id": "CLM-E4-02",
+     "claim_type": "fact",
+     "text": "数据文件中 IPAY2027 药品在 2027-01-01 至 12-31 的 MFP 例如：Ozempic/Rybelsus/Wegovy $274.00、Trelegy Ellipta $175.00、Xtandi $7,004.00、Ibrance $7,871.00、Calquence $8,600.00、Austedo $4,093.00。",
+     "source_ids": [
+      "SRC-CMS-MFP-DATAFILE"
+     ],
+     "locator": "CSV 中 IPAY=2027 的行"
+    }
+   ],
+   "source_ids": [
+    "SRC-CMS-PR-IPAY2028",
+    "SRC-CMS-MFP-DATAFILE"
+   ],
+   "_hash": "6df61f5c4cabe8ec",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261119-CMS-PARTB-2027-PREMIUM": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261119-CMS-PARTB-2027-PREMIUM",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "Part B 的保费和免赔额与 Part D 的自付上限不是一回事，两者属于不同福利。",
+   "event_id": "EVT-20261119-CMS-PARTB-2027-PREMIUM",
+   "title": "Medicare Part B 2027 年标准月保费 $209.40、年度免赔额 $292（2027-01-01 生效）",
+   "title_en": "Medicare Part B 2027 premium and deductible",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "rate_notice",
+   "event_date": "2026-11-19",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-19",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 74570）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "费率生效",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "payment_period",
+     "date": "2027",
+     "precision": "year",
+     "label": "适用日历年 CY2027",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "patient_affordability"
+   ],
+   "channels": [
+    "Medicare Part B"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Medicare 受益人",
+    "Part B 药品制造商（患者支持）",
+    "Provider"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 4,
+   "summary": "2027 年 Part B 标准月保费为 $209.40，免赔额为 $292。受益人在年初需先自付免赔额，之后对 Part B 药品承担 20% 共保（补充保险或 MA 计划的规则可能不同）。",
+   "prior_state": "2026 年数值本次未核对。",
+   "delta": "2027 年新费率。",
+   "mechanism": "年初的免赔额会使第一季度 Part B 药品的患者自付出现季节性上升（推断）。",
+   "implication": "患者支持和基金会：预计年初咨询量会达到高峰。注意：Medicare 受益人不能使用制造商的 copay card。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "数值已确认。",
+    "missing": "—",
+    "decisions": "患者援助预算。",
+    "next_check": "—"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E20-01",
+     "claim_type": "fact",
+     "text": "2027 年 Part B 标准月保费 $209.40，年度免赔额 $292.00，2027-01-01 生效。",
+     "source_ids": [
+      "SRC-FR-2026-23601"
+     ],
+     "locator": "SUMMARY"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-23601"
+   ],
+   "_hash": "41508e6ad6c04da1",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261119-CMS-CRUSH-PROPOSED": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261119-CMS-CRUSH-PROPOSED",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "Marketplace 指交易所渠道；这条规则不涉及覆盖政策的变化。",
+   "event_id": "EVT-20261119-CMS-CRUSH-PROPOSED",
+   "title": "CMS 发布 CRUSH 程序诚信拟议规则（Medicare/Medicaid/CHIP/Marketplace），评论截至 2027-01-19",
+   "title_en": "CMS CRUSH program integrity proposed rule",
+   "agency": "CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "proposed_rule",
+   "event_date": "2026-11-19",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-19",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 74680）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-01-19",
+     "precision": "day",
+     "label": "评论截止",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "payer_coverage"
+   ],
+   "channels": [
+    "Medicare Part B",
+    "Medicaid",
+    "Exchange"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Provider",
+    "Supplier",
+    "Payer"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 3,
+   "summary": "修订 provider enrollment、medical review、调查等程序诚信条款，覆盖 Medicare、Medicaid、CHIP 与 Marketplace。对制药企业的直接影响有限；本次没有逐条阅读与药品相关的条款。",
+   "prior_state": "现行程序诚信规则。",
+   "delta": "拟议（提案）。",
+   "mechanism": "可能影响 DME 和给药机构的注册与审查（具体条款未核实）。",
+   "implication": "Field reimbursement 团队：关注规则是否涉及给药机构的注册与审查。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "拟议范围与截止日已确认。",
+    "missing": "与药品/给药相关的具体条款。",
+    "decisions": "—",
+    "next_check": "FR 2026-23461 正文目录。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E24-01",
+     "claim_type": "fact",
+     "text": "拟议规则修订 provider enrollment、medical review、investigations 等程序诚信条款；评论截止 2027-01-19。",
+     "source_ids": [
+      "SRC-FR-2026-23461"
+     ],
+     "locator": "SUMMARY；DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-23461"
+   ],
+   "_hash": "93ffe0e08d8b7f1f",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261127-FDA-OXBRYTA-NDA-WITHDRAWN": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261127-FDA-OXBRYTA-NDA-WITHDRAWN",
+   "related_event_ids": [
+    "EVT-20261123-FDA-AA-PATIENT-LABELING"
+   ],
+   "companies": [
+    "Pfizer（Global Blood Therapeutics）"
+   ],
+   "products": [
+    "Oxbryta（voxelotor）"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "这不是新的安全性撤市：产品自 2024 年 9 月起已不在市场上，这次是监管程序上的正式撤销。",
+   "event_id": "EVT-20261127-FDA-OXBRYTA-NDA-WITHDRAWN",
+   "title": "FDA 正式撤销 Oxbryta（voxelotor）NDA 批准，2026-11-30 生效（该产品自 2024-09 起已全球撤市）",
+   "title_en": "FDA withdraws approval of Oxbryta NDAs",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "approval_withdrawal",
+   "event_date": "2026-11-27",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-11-27",
+     "precision": "day",
+     "label": "FR 公众查阅备案 8:45 am",
+     "tentative": false,
+     "time": "08:45 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-30",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 77164）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2026-11-30",
+     "precision": "day",
+     "label": "撤销批准生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "commercialization",
+    "competition"
+   ],
+   "channels": [
+    "Medicaid",
+    "Commercial",
+    "Medicare Part D"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Payer formulary / PDL 维护",
+    "Hematology 处方者",
+    "Medicaid drug rebate 运营"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 2,
+   "summary": "应 GBT（Pfizer 子公司）的申请，FDA 撤销 NDA 213137 与 216157 的批准（均为 accelerated approval）。FDA 认为 TCD 血流速度的小幅下降不足以抵消血管闭塞危象和死亡的风险；没有获批申请的产品进行州际流通属于违法。",
+   "prior_state": "Pfizer 已于 2024-09-25 宣布在全球撤回全部批次并停止临床研究，但 NDA 仍处于批准状态。",
+   "delta": "监管状态从“已批准、已撤市”变为“批准已撤销”。",
+   "mechanism": "供应情况没有新变化；影响主要在合规和数据层面，例如处方集/PDL 清理、产品主数据和 Medicaid 产品状态的维护（推断）。",
+   "implication": "镰状细胞病领域：再次确认 accelerated approval 的确证试验失败可能导致批准被撤销，可用作 MBA 课堂上讨论 AA 风险的案例；商业团队不需要按新的供应中断来处理。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "撤销日期与理由已由 FR 原文确认。",
+    "missing": "CMS Medicaid Drug Rebate Program 中相应 NDC 的终止日期本次未核对。",
+    "decisions": "处方集和系统清理。",
+    "next_check": "CMS：MDRP Drug Product Data 文件中 voxelotor NDC 的 termination date。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E5-01",
+     "claim_type": "fact",
+     "text": "FDA 撤销 OXBRYTA 片剂 300/500 mg（NDA 213137）与分散片 300 mg（NDA 216157）的批准，2026-11-30 生效；GBT 自愿申请并放弃了加速撤销程序。",
+     "source_ids": [
+      "SRC-FR-2026-24166"
+     ],
+     "locator": "SUMMARY；DATES"
+    },
+    {
+     "claim_id": "CLM-E5-02",
+     "claim_type": "fact",
+     "text": "FDA 于 2026-07-02 与 GBT 开会，认为 TCD 血流速度的小幅下降不足以抵消血管闭塞危象和死亡的风险；GBT 于 2026-07-31 提交撤销申请。",
+     "source_ids": [
+      "SRC-FR-2026-24166"
+     ],
+     "locator": "SUPPLEMENTARY INFORMATION，91 FR 77165"
+    },
+    {
+     "claim_id": "CLM-E5-03",
+     "claim_type": "fact",
+     "text": "FR 文末标注“[FR Doc. 2026-24166 Filed 11-27-26; 8:45 am]”，即自 11/27 起可公开查阅。",
+     "source_ids": [
+      "SRC-FR-2026-24166"
+     ],
+     "locator": "文末备案行"
+    },
+    {
+     "claim_id": "CLM-E5-04",
+     "claim_type": "fact",
+     "text": "Pfizer 于 2024-09-25 宣布从全球市场撤回全部批次的 OXBRYTA。",
+     "source_ids": [
+      "SRC-PFIZER-OXBRYTA-2024"
+     ],
+     "locator": "新闻稿首段"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-24166",
+    "SRC-PFIZER-OXBRYTA-2024"
+   ],
+   "_hash": "aa7c36f471a877be",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261130-DUTAH-340B-CONTRACT-PHARMACY": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261130-DUTAH-340B-CONTRACT-PHARMACY",
+   "related_event_ids": [],
+   "companies": [
+    "AbbVie",
+    "Novartis",
+    "AstraZeneca",
+    "PhRMA"
+   ],
+   "products": [],
+   "payers": [],
+   "states": [
+    "UT"
+   ],
+   "misread_risk": "这是联邦地区法院针对单一州法的一审裁定，不等于联邦层面对 contract pharmacy 的统一规则，也不直接适用于其他州。",
+   "event_id": "EVT-20261130-DUTAH-340B-CONTRACT-PHARMACY",
+   "title": "D. Utah 驳回 AbbVie、Novartis、PhRMA、AstraZeneca 对 Utah 340B contract pharmacy 法（Utah Code §31A-46-311）的挑战",
+   "title_en": "D. Utah dismisses manufacturer challenges to Utah 340B contract-pharmacy law",
+   "agency": "U.S. District Court (D. Utah)",
+   "jurisdiction": "Utah",
+   "policy_status": "court_decision",
+   "development_type": "court_decision",
+   "event_date": "2026-11-30",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "court_decision",
+     "date": "2026-11-30",
+     "precision": "day",
+     "label": "Memorandum Decision and Order 签署/备案",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "market_access",
+    "legal"
+   ],
+   "channels": [
+    "340B",
+    "Commercial",
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer（340B 政策）",
+    "340B covered entity",
+    "Contract pharmacy",
+    "Trade / GTN"
+   ],
+   "evidence_level": "A",
+   "impact": 4,
+   "urgency": 3,
+   "summary": "法院认为 §31A-46-311 规范的是 340B 药品的交付方式（ship-to/bill-to），而不是价格；它禁止制造商把提供理赔数据作为销售或交付的前提，但并不禁止制造商获取这些数据。法院驳回了基于联邦优先、专利法、契约条款等的全部主张，批准驳回动议并结案。",
+   "prior_state": "2025 年 S.B. 69 立法；早前的裁定曾允许部分主张继续审理；州议会随后收窄了 §311 的措辞。",
+   "delta": "一审：制造商对 Utah 该法的挑战全部被驳回（是否上诉未知）。",
+   "mechanism": "制造商在 Utah 不能限制 covered entity 通过 contract pharmacy 交付 340B 药品，也不能以提供理赔数据为前提条件 → 经 contract pharmacy 流通的 340B 折扣量可能维持或增加（推断）。",
+   "implication": "GTN/340B 团队：需按法院的解释重新评估在 Utah 的 contract pharmacy 限制政策；在其他州的同类诉讼中，本案可能被援引（说服力取决于各巡回法院）。",
+   "uncertainty": {
+    "priority": 4,
+    "known": "判决结果、案号与日期已由法院文书副本确认。",
+    "missing": "是否会上诉到 10th Circuit；各制造商在 Utah 的执行调整。",
+    "decisions": "340B contract pharmacy 政策；各州 GTN 假设。",
+    "next_check": "PACER：D. Utah 2:25-cv-00271 等案卷的 Notice of Appeal；10th Circuit 案卷；各制造商的 340B 通知。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E6-01",
+     "claim_type": "fact",
+     "text": "法院批准被告的驳回动议（Motions to Dismiss are GRANTED），AbbVie 修改日程的动议和被告的中止动议因已无意义一并驳回，并指示书记官结案。",
+     "source_ids": [
+      "SRC-DUTAH-ORDER"
+     ],
+     "locator": "p.40 结论段；p.3 引言"
+    },
+    {
+     "claim_id": "CLM-E6-02",
+     "claim_type": "fact",
+     "text": "文书页眉标注“Filed 11/30/26”，签署日期为“DATED this 30th of November 2026”。",
+     "source_ids": [
+      "SRC-DUTAH-ORDER"
+     ],
+     "locator": "p.1 页眉；p.41"
+    },
+    {
+     "claim_id": "CLM-E6-03",
+     "claim_type": "fact",
+     "text": "S.B. 69 被编入 Utah Code §31A-46-311（2025），条文标题为“Prohibited actions with respect to the 340B drug discount program”。",
+     "source_ids": [
+      "SRC-DUTAH-ORDER"
+     ],
+     "locator": "脚注 3"
+    },
+    {
+     "claim_id": "CLM-E6-04",
+     "claim_type": "fact",
+     "text": "法院认为 §311 并不禁止制造商获取理赔数据，而是禁止把提供理赔数据作为购买或交付 340B 药品的前提。",
+     "source_ids": [
+      "SRC-CHN-UTAH",
+      "SRC-DUTAH-ORDER"
+     ],
+     "locator": "Courthouse News 对判词的引述；判决正文"
+    },
+    {
+     "claim_id": "CLM-E6-05",
+     "claim_type": "open_question",
+     "text": "原告是否已提起上诉？本次没有查询 PACER。",
+     "source_ids": [
+      "SRC-DUTAH-ORDER"
+     ],
+     "locator": "—"
+    }
+   ],
+   "source_ids": [
+    "SRC-DUTAH-ORDER"
+   ],
+   "_hash": "b276de4ef0bcdf47",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261118-IN-MEDICAID-340B-PROPOSAL": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261118-IN-MEDICAID-340B-PROPOSAL",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [
+    "IN"
+   ],
+   "misread_risk": "这是提案（public notice），不是已定案的政策；FQHC 等非医院类 covered entity 不受影响。",
+   "event_id": "EVT-20261118-IN-MEDICAID-340B-PROPOSAL",
+   "title": "Indiana Medicaid 公告拟停止报销医院及其 contract pharmacy 的 340B 门诊药品，改为收取 MDRP 返利（拟于 2027-01-01 生效）",
+   "title_en": "Indiana Medicaid proposes ending reimbursement of hospital 340B outpatient drugs",
+   "agency": "Indiana FSSA / OMPP",
+   "jurisdiction": "Indiana",
+   "policy_status": "proposed",
+   "development_type": "state_public_notice",
+   "event_date": "2026-11-18",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "comment_open",
+     "date": "2026-11-18",
+     "precision": "day",
+     "label": "公告期开始",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2026-12-18",
+     "precision": "day",
+     "label": "公告期结束",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "拟生效日（提案）",
+     "tentative": true,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "payer_coverage"
+   ],
+   "channels": [
+    "Medicaid",
+    "340B"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer（Medicaid rebate）",
+    "340B hospital",
+    "Contract pharmacy",
+    "Medicaid MCO",
+    "Trade / GTN"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 4,
+   "summary": "Indiana 拟不再报销医院及其 contract pharmacy 通过 340B 购得的门诊药品，改为对这些药品收取 Medicaid Drug Rebate Program 返利；FQHC 等非医院类 HRSA 受资助机构仍按 340B 报销。公告列出了联邦和州预算的节省额（单位：百万美元）。",
+   "prior_state": "医院及其 contract pharmacy 的 340B 药品可以在 Indiana Medicaid 获得报销（FFS 按 340B AAC）。",
+   "delta": "提案：停止报销医院类 340B 药品，由州收取 MDRP 返利。",
+   "mechanism": "医院需为 Medicaid 患者改用非 340B 库存，否则无法获得报销 → 这些单位从“340B 折扣”转为“Medicaid 返利”，重复折扣风险下降，但制造商的返利负担结构会改变（推断）。",
+   "implication": "GTN 团队：评估 2027 年 Indiana 的 340B 单位向 Medicaid 返利迁移的规模；医院客户团队预计会收到相关咨询；公告期到 12/18。",
+   "uncertainty": {
+    "priority": 3,
+    "known": "提案内容、期限与拟生效日已由州公告确认。",
+    "missing": "是否需要 CMS 批准 SPA，以及审批时间；MCO 的实施细节。",
+    "decisions": "2027 年 Indiana Medicaid 返利预提。",
+    "next_check": "Indiana FSSA：最终通知或 State Plan Amendment；CMS：Indiana SPA 的批准记录。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E7-01",
+     "claim_type": "fact",
+     "text": "公告期为 2026-11-18 至 2026-12-18；文末写明“These changes are to be effective January 1, 2027.”",
+     "source_ids": [
+      "SRC-IN-340B"
+     ],
+     "locator": "第 1 段；文末"
+    },
+    {
+     "claim_id": "CLM-E7-02",
+     "claim_type": "fact",
+     "text": "拟停止报销医院及其 contract pharmacy 的 340B 门诊药品，对这些药品收取 MDRP 制造商返利；MCO 继续报销 FQHC 及其他非医院类 HRSA 受资助机构。",
+     "source_ids": [
+      "SRC-IN-340B"
+     ],
+     "locator": "第 2 段"
+    },
+    {
+     "claim_id": "CLM-E7-03",
+     "claim_type": "fact",
+     "text": "Total Fiscal Impact（百万美元）：联邦 FFY2027 ($17.87)、FFY2028 ($23.82)；州 FFY2027 ($5.38)、FFY2028 ($7.17)。",
+     "source_ids": [
+      "SRC-IN-340B"
+     ],
+     "locator": "Total Fiscal Impact 表"
+    }
+   ],
+   "source_ids": [
+    "SRC-IN-340B"
+   ],
+   "_hash": "5ebbe74989a5259e",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-202611-NY-MEDICAID-PAD-REIMB": {
+   "record_kind": "master",
+   "master_event_id": "EVT-202611-NY-MEDICAID-PAD-REIMB",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [
+    "NY"
+   ],
+   "misread_risk": "只针对 FFS，不针对 Medicaid Managed Care；也不是 2026 年 12 月的新变化（11/19 已开始执行）。",
+   "event_id": "EVT-202611-NY-MEDICAID-PAD-REIMB",
+   "title": "NY Medicaid FFS 自 2026-11-19 起调整医生给药（PAD）的报销基准（NADAC/WAC、FUL、SMAC、AAC 取低），并对部分 PAD 启用临床 PA",
+   "title_en": "NYS Medicaid FFS practitioner-administered drug reimbursement & PA changes",
+   "agency": "NYS DOH (NYRx)",
+   "jurisdiction": "New York",
+   "policy_status": "final",
+   "development_type": "state_policy",
+   "event_date": "2026-11",
+   "event_date_precision": "month",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11",
+     "precision": "month",
+     "label": "文件页脚 11/6/2026；公开日未核实",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2026-11-19",
+     "precision": "day",
+     "label": "更新开始执行",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "pricing_reimbursement",
+    "payer_coverage"
+   ],
+   "channels": [
+    "Medicaid"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Buy-and-bill 诊所",
+    "Manufacturer（医疗福利药品）",
+    "Field reimbursement / Access"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 2,
+   "summary": "只适用于 NYS Medicaid FFS 的专业理赔（Professional claims）：品牌药按 NADAC（没有 NADAC 时用 WAC）、FUL、实际购入成本三者取低；340B 药品按 340B AAC；不支付专业配药费；部分 PAD 启用与门诊药房类似的临床 PA。",
+   "prior_state": "文件称依据 2024/25 州预算的 PAD 报销改革；此前的具体基准本次没有逐项核对。",
+   "delta": "新的报销基准与 PA 要求自 2026-11-19 起执行。",
+   "mechanism": "报销基准决定诊所 buy-and-bill 的利润空间 → 可能影响高价注射药的给药地点选择和 white/brown bagging 的使用（推断）。",
+   "implication": "Field reimbursement 团队：向 NY FFS 诊所说明新的报销与 PA 规则；注意这些规则不适用于 Medicaid Managed Care。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "规则文本与生效日已确认。",
+    "missing": "受 PA 约束的具体 PAD 清单本次没有完整提取；MCO 是否会跟进未知。",
+    "decisions": "NY 区域的 buy-and-bill 支持。",
+    "next_check": "NYRx：PAD clinical criteria 清单页面。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E8-01",
+     "claim_type": "fact",
+     "text": "“Updates Beginning on November 19, 2026”：NYS Medicaid FFS 将改变 PAD 专业理赔的最高报销基准，并对部分 PAD 启用临床 PA；只适用于 FFS 成员。",
+     "source_ids": [
+      "SRC-NY-PAD"
+     ],
+     "locator": "第 6 页（页脚 11/6/2026）"
+    },
+    {
+     "claim_id": "CLM-E8-02",
+     "claim_type": "fact",
+     "text": "品牌药（单一来源或多来源）：有 NADAC 时按 NADAC、FUL、实际购入成本取低；没有 NADAC 时按 WAC、FUL、实际购入成本取低；340B 药品按 340B AAC；不支付专业配药费。",
+     "source_ids": [
+      "SRC-NY-PAD"
+     ],
+     "locator": "Maximum Reimbursable Amount (MRA) 表"
+    }
+   ],
+   "source_ids": [
+    "SRC-NY-PAD"
+   ],
+   "_hash": "0ea1ff2dd02aa6c2",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261104-VA-MEDICAID-PDL-2027": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261104-VA-MEDICAID-PDL-2027",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [
+    "Oxcarbazepine suspension",
+    "Trileptal suspension",
+    "Aripiprazole oral solution",
+    "Oxybutynin 2.5 mg",
+    "Travoprost",
+    "Travatan Z",
+    "Derma-Smoothe-FS"
+   ],
+   "payers": [],
+   "states": [
+    "VA"
+   ],
+   "misread_risk": "不适用于 FAMIS 成员或持有 Medicare Part D 的成员。",
+   "event_id": "EVT-20261104-VA-MEDICAID-PDL-2027",
+   "title": "Virginia Medicaid PDL/CCF 2027-01-01 变更：oxcarbazepine 混悬液、aripiprazole 口服液等改为 preferred",
+   "title_en": "Virginia Medicaid PDL changes effective 2027-01-01",
+   "agency": "Virginia DMAS",
+   "jurisdiction": "Virginia",
+   "policy_status": "final",
+   "development_type": "pdl_change",
+   "event_date": "2026-11-04",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-04",
+     "precision": "day",
+     "label": "Bulletin 发布 8:25AM",
+     "tentative": false,
+     "time": "08:25 ET"
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "PDL 变更生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "payer_coverage",
+    "market_access"
+   ],
+   "channels": [
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Medicaid MCO",
+    "Manufacturer（generic/brand）",
+    "Pharmacy"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 4,
+   "summary": "依据 2026-10-15 P&T 会议：oxcarbazepine 混悬液列为 preferred，Trileptal 混悬液列为 non-preferred；aripiprazole 口服液列为 preferred；travoprost 列为 preferred，Travatan Z 列为 non-preferred 等。适用于 FFS 以及 Managed Care 中的非双重资格成员（CCF）。",
+   "prior_state": "旧 PDL 状态没有逐项对比（bulletin 只列出了变更）。",
+   "delta": "所列药品的 preferred 状态自 2027-01-01 起变更。",
+   "mechanism": "non-preferred 药品需要 SA（Service Authorization）→ 用药从品牌药向仿制药转移。",
+   "implication": "Trileptal、Travatan Z 等品牌药在 VA Medicaid 的份额可能下降；适用 CCF 的 MCO 也需执行。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "变更表已确认。",
+    "missing": "SA 标准的细节。",
+    "decisions": "与 VA Medicaid 客户的沟通。",
+    "next_check": "Virginia Medicaid Pharmacy Services：PDL 文件。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E9-01",
+     "claim_type": "fact",
+     "text": "“On January 1, 2027 the following changes and additions to the PDL will be effective”：Oxcarbazepine suspension（preferred）/ Trileptal suspension（non-preferred）；Aripiprazole solution；Oxybutynin 2.5 mg；Travoprost 2.5 mL / Travatan Z 2.5 mL；Derma-Smoothe-FS。",
+     "source_ids": [
+      "SRC-VA-PDL"
+     ],
+     "locator": "Bulletin 变更表"
+    },
+    {
+     "claim_id": "CLM-E9-02",
+     "claim_type": "fact",
+     "text": "PDL/CCF 适用于 Medicaid 与 FAMIS Plus 的 FFS 人群，以及 Managed Care 中的非双重资格成员；不适用于 FAMIS 成员或持有 Medicare Part D 的成员。",
+     "source_ids": [
+      "SRC-VA-PDL"
+     ],
+     "locator": "Bulletin 第 2 段"
+    }
+   ],
+   "source_ids": [
+    "SRC-VA-PDL"
+   ],
+   "_hash": "dbb3602f31e2c2ff",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261110-KY-MEDICAID-PDL-2027": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261110-KY-MEDICAID-PDL-2027",
+   "related_event_ids": [],
+   "companies": [
+    "AbbVie",
+    "Biosimilar manufacturers"
+   ],
+   "products": [
+    "Humira",
+    "adalimumab-aaty",
+    "adalimumab-adaz",
+    "adalimumab-adbm",
+    "adalimumab-fkjp",
+    "Enbrel"
+   ],
+   "payers": [],
+   "states": [
+    "KY"
+   ],
+   "misread_risk": "不能只凭文本断定 Humira 是“本次被降级”；旧状态需要用旧版 PDL 核实。",
+   "event_id": "EVT-20261110-KY-MEDICAID-PDL-2027",
+   "title": "Kentucky Medicaid PDL 2027-01-01 变更：Cytokine & CAM antagonists 类中多个 adalimumab 生物类似药列为 preferred，Humira 列为 non-preferred",
+   "title_en": "Kentucky Medicaid PDL changes effective 2027-01-01",
+   "agency": "Kentucky DMS",
+   "jurisdiction": "Kentucky",
+   "policy_status": "final",
+   "development_type": "pdl_change",
+   "event_date": "2026-11-10",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-10",
+     "precision": "day",
+     "label": "Provider notice 日期",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "PDL 变更生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "payer_coverage",
+    "market_access",
+    "competition"
+   ],
+   "channels": [
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer（biosimilar/brand）",
+    "Medicaid MCO",
+    "Pharmacy",
+    "Prescriber"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 4,
+   "summary": "DMS 依据 2026-10-13 P&T 建议和 10-23 的署长令作出最终决定。Cytokine & CAM Antagonists 类中，adalimumab-aaty、adalimumab-adaz、adalimumab-adbm（限特定 labeler）、adalimumab-fkjp 等列为 preferred；Humira 各剂型列为 non-preferred。由 preferred 改为 non-preferred 的药品需经 PA 才能继续使用。",
+   "prior_state": "通知用粗斜体和颜色标示状态变化，纯文本提取无法确认哪些行属于本次变更（缺口）。",
+   "delta": "2027-01-01 起按新表执行。",
+   "mechanism": "non-preferred 药品需要 PA → 在免疫学类别中推动用药转向生物类似药。",
+   "implication": "Immunology access 团队：确认自家产品在 KY 的 preferred 状态和 PA 过渡安排；生物类似药在 Medicaid 渠道的份额可能上升。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "新 PDL 表中 preferred/non-preferred 的分栏已确认。",
+    "missing": "哪些行属于本次变更（依赖格式标注）；Humira 此前是否已是 non-preferred。",
+    "decisions": "KY 免疫学类别的合同与 PA 支持。",
+    "next_check": "KY DMS：2026 年 10 月之前的旧版 PDL，用于对比。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E10-01",
+     "claim_type": "fact",
+     "text": "“On January 1, 2027, the following changes will be effective”；由 preferred 改为 non-preferred 的药品需经 PA 才能继续使用。",
+     "source_ids": [
+      "SRC-KY-PDL"
+     ],
+     "locator": "第 1 页"
+    },
+    {
+     "claim_id": "CLM-E10-02",
+     "claim_type": "fact",
+     "text": "Cytokine & CAM Antagonists：preferred 栏包括 adalimumab-aaty (CF) autoinjector/syringe、adalimumab-adaz (CF) pen/syringe、adalimumab-adbm（限 labeler）、adalimumab-fkjp (CF) 40 mg、Enbrel 等；non-preferred 栏包括 Humira 各剂型、Abrilada、adalimumab-ryvk 等。",
+     "source_ids": [
+      "SRC-KY-PDL"
+     ],
+     "locator": "第 1–2 页 Cytokine & CAM Antagonists 行"
+    },
+    {
+     "claim_id": "CLM-E10-03",
+     "claim_type": "open_question",
+     "text": "Humira 在 2026 年是否已是 non-preferred，需要用旧版 PDL 核实。",
+     "source_ids": [
+      "SRC-KY-PDL"
+     ],
+     "locator": "—"
+    }
+   ],
+   "source_ids": [
+    "SRC-KY-PDL"
+   ],
+   "_hash": "43de511fe5b2afef",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-202611-CO-MEDICAID-PDL-2027": {
+   "record_kind": "master",
+   "master_event_id": "EVT-202611-CO-MEDICAID-PDL-2027",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [
+    "Dupixent",
+    "Fasenra",
+    "Nucala",
+    "Tezspire",
+    "Xolair",
+    "Otezla",
+    "Takhzyro",
+    "Orladeyo",
+    "Mavyret"
+   ],
+   "payers": [],
+   "states": [
+    "CO"
+   ],
+   "misread_risk": "日期只精确到月份，不能当作近 7 天的新进展。",
+   "event_id": "EVT-202611-CO-MEDICAID-PDL-2027",
+   "title": "Colorado Medicaid（Health First Colorado）公布 2027-01-01 生效的 PDL preferred 产品（含哮喘生物制剂、HAE、免疫调节剂类）",
+   "title_en": "Colorado Medicaid PDL preferred products effective 2027-01-01",
+   "agency": "Colorado HCPF",
+   "jurisdiction": "Colorado",
+   "policy_status": "final",
+   "development_type": "pdl_change",
+   "event_date": "2026-11",
+   "event_date_precision": "month",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11",
+     "precision": "month",
+     "label": "文件未标日期；PDF 修改时间 2026-11-03",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "PDL 生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "payer_coverage",
+    "market_access",
+    "competition"
+   ],
+   "channels": [
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Medicaid",
+    "Prescriber"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 4,
+   "summary": "2026 年 10 月 P&T 会议后确定的最终 preferred 产品：Targeted Immune Modulators – Asthma 类列出 Dupixent、Fasenra、Nucala、Tezspire、Xolair 等；HCV 类列出 Harvoni、Mavyret 以及 Asegua 授权仿制药等。",
+   "prior_state": "文件用绿色标示新增的 preferred 产品，纯文本提取无法识别颜色（缺口）。",
+   "delta": "2027-01-01 起适用新的 preferred 清单。",
+   "mechanism": "preferred 状态决定 PA 与 step therapy 要求。",
+   "implication": "呼吸和免疫学 access 团队：核对 CO 2027 年 preferred 名单中自家产品的状态。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "preferred 清单文本已确认。",
+    "missing": "发布日期（只知道月份）；哪些是新增的 preferred。",
+    "decisions": "CO Medicaid 合同。",
+    "next_check": "Colorado HCPF：2026 年 10 月 P&T 会议纪要。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E11-01",
+     "claim_type": "fact",
+     "text": "“The following drug classes and preferred agents represent the final updates to the Health First Colorado PDL, effective January 1, 2027… following the October 2026 P&T Committee meeting.”",
+     "source_ids": [
+      "SRC-CO-PDL"
+     ],
+     "locator": "第 1 页导言"
+    },
+    {
+     "claim_id": "CLM-E11-02",
+     "claim_type": "fact",
+     "text": "第 4 类 Targeted Immune Modulators – Asthma 列出 DUPIXENT、FASENRA、NUCALA、TEZSPIRE、XOLAIR（含多种剂型）。",
+     "source_ids": [
+      "SRC-CO-PDL"
+     ],
+     "locator": "第 1 页第 4 类"
+    }
+   ],
+   "source_ids": [
+    "SRC-CO-PDL"
+   ],
+   "_hash": "48282be9fadd482d",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261123-MS-MEDICAID-PDL-2027": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261123-MS-MEDICAID-PDL-2027",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [
+    "MS"
+   ],
+   "misread_risk": "本条只确认了版本信息，没有做类别层面的商业判断。",
+   "event_id": "EVT-20261123-MS-MEDICAID-PDL-2027",
+   "title": "Mississippi Medicaid Universal PDL（2027-01-01 生效，Version 2027_1）于 2026-11-23 更新",
+   "title_en": "Mississippi Medicaid Universal PDL v2027_1 updated",
+   "agency": "Mississippi Division of Medicaid",
+   "jurisdiction": "Mississippi",
+   "policy_status": "final",
+   "development_type": "pdl_change",
+   "event_date": "2026-11-23",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "PDL 标注 Updated 11/23/2026",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "PDL 生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "payer_coverage"
+   ],
+   "channels": [
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Medicaid",
+    "Pharmacy"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 4,
+   "summary": "MS Universal PDL（FFS 与 MCO 通用）2027_1 版本：黄色高亮表示状态变化；preferred 品牌药不计入每月两个品牌处方的限额。",
+   "prior_state": "新旧版本的逐项差异本次没有比对。",
+   "delta": "新版 PDL 将于 2027-01-01 生效。",
+   "mechanism": "PDL 状态配合 DUR+ 电子 PA 执行。",
+   "implication": "MS 区域 access 团队需要逐类核对（本条没有做类别层面的分析）。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "版本、生效日与更新日已确认。",
+    "missing": "类别层面的变更（高亮在提取的文本中丢失）。",
+    "decisions": "MS Medicaid 合同。",
+    "next_check": "MS DOM：P&T 会议纪要与 PDL 变更摘要。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E12-01",
+     "claim_type": "fact",
+     "text": "页眉：“EFFECTIVE 01/01/2027 / VERSION 2027_1 / Updated 11/23/2026”；黄色高亮表示 PDL 状态变化；PREFERRED BRANDS 不计入每月两个品牌处方的限额。",
+     "source_ids": [
+      "SRC-MS-PDL"
+     ],
+     "locator": "第 1 页"
+    }
+   ],
+   "source_ids": [
+    "SRC-MS-PDL"
+   ],
+   "_hash": "b42af2161db0056f",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261123-FDA-AA-PATIENT-LABELING": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261123-FDA-AA-PATIENT-LABELING",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "这并没有改变 accelerated approval 路径或确证试验的要求，只涉及患者标签。",
+   "event_id": "EVT-20261123-FDA-AA-PATIENT-LABELING",
+   "title": "FDA：Accelerated Approval 药品的患者标签（Medication Guide/PPI）将加入“经加速批准”声明和 FDA 链接",
+   "title_en": "FDA to include Accelerated Approval information in patient labeling",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "agency_policy",
+   "event_date": "2026-11-23",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "announcement",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "FDA 声明（Starting today）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "自声明当日起",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "commercialization"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer（AA 产品）",
+    "Regulatory / Labeling",
+    "Marketing / MLR 审核",
+    "Patient services"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 3,
+   "summary": "FDA 称，AA 信息此前只写在面向医疗人员的完整处方信息中；今后 AA 产品的患者标签将加入一句标准声明“Drug-X was approved under the FDA’s Accelerated Approval Program…”，并附 http://www.fda.gov/AcceleratedApprovalPatient。",
+   "prior_state": "患者标签此前不包含 AA 信息。",
+   "delta": "患者标签新增标准化的 AA 声明。",
+   "mechanism": "患者从药品说明中直接看到 AA 状态 → 影响医患沟通、患者教育材料和 MLR 审核（推断）。",
+   "implication": "AA 产品的品牌团队：更新患者材料和 hub 话术；关注 FDA 是否会给出时间表或指南（这份声明没有提到过渡期）。",
+   "uncertainty": {
+    "priority": 3,
+    "known": "政策方向和标准声明文字已确认。",
+    "missing": "实施机制（标签补充申请的时间表、已上市产品是否需要更新）声明中没有说明。",
+    "decisions": "患者材料改版的排期。",
+    "next_check": "FDA：后续指南或 Federal Register 通知；各 AA 产品收到的标签变更信函。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E13-01",
+     "claim_type": "fact",
+     "text": "“Starting today”，AA 产品的患者标签将包含声明：“Drug-X was approved under the FDA’s Accelerated Approval Program. For more information about the program, visit: http://www.fda.gov/AcceleratedApprovalPatient.”",
+     "source_ids": [
+      "SRC-FDA-AA-LABEL"
+     ],
+     "locator": "声明正文第 1、4 段"
+    },
+    {
+     "claim_id": "CLM-E13-02",
+     "claim_type": "fact",
+     "text": "AA 信息过去写在面向医疗人员的完整处方信息中，患者标签此前没有这项信息。",
+     "source_ids": [
+      "SRC-FDA-AA-LABEL"
+     ],
+     "locator": "声明正文第 3 段"
+    },
+    {
+     "claim_id": "CLM-E13-03",
+     "claim_type": "open_question",
+     "text": "已上市 AA 产品更新标签的时间表和程序没有说明。",
+     "source_ids": [
+      "SRC-FDA-AA-LABEL"
+     ],
+     "locator": "—"
+    }
+   ],
+   "source_ids": [
+    "SRC-FDA-AA-LABEL"
+   ],
+   "_hash": "7a40b56d5c26bd1f",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261123-FDA-WILSERDLY-EBC": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261123-FDA-WILSERDLY-EBC",
+   "related_event_ids": [],
+   "companies": [
+    "Genentech / Roche"
+   ],
+   "products": [
+    "Wilserdly（giredestrant）",
+    "tamoxifen",
+    "aromatase inhibitors"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "FDA 批准 ≠ 已上市 ≠ 已获保险覆盖 ≠ 患者可及；本条只证实了批准。",
+   "event_id": "EVT-20261123-FDA-WILSERDLY-EBC",
+   "title": "FDA 批准 Wilserdly（giredestrant，Genentech/Roche）用于 ER+/HER2- 早期乳腺癌的术后辅助治疗",
+   "title_en": "FDA approves giredestrant (Wilserdly) for adjuvant early breast cancer",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "approval",
+   "event_date": "2026-11-23",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "approval",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "FDA 批准（早期乳腺癌）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "prior_approval",
+     "date": "2026-11-16",
+     "precision": "day",
+     "label": "首次批准（ESR1 突变晚期，联合 everolimus）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "commercialization",
+    "competition"
+   ],
+   "channels": [
+    "Commercial",
+    "Medicare Part D",
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Oncology payer / PBM",
+    "Specialty pharmacy",
+    "Oncologist"
+   ],
+   "evidence_level": "A",
+   "impact": 4,
+   "urgency": 3,
+   "summary": "lidERA 试验（n=4,170）：与标准内分泌治疗相比，侵袭性乳腺癌复发或死亡风险降低 30%（140 例 vs 196 例事件）；3 年 iDFS 92.4% vs 89.6%；OS 仍在随访中，申请人承诺作为上市后承诺提交结果。",
+   "prior_state": "2026-11-16 已获批用于 ESR1 突变的晚期/转移性乳腺癌（联合 everolimus）。",
+   "delta": "适应症扩展到早期辅助治疗（复发风险为中/高的 I–III 期患者）。",
+   "mechanism": "辅助治疗的患者人群远大于晚期人群，且需要长期用药（标准治疗最长 5 年）→ 对口服专科药预算影响大（推断）；与仿制 AI/他莫昔芬的价差很大 → payer 很可能设置 PA/step therapy（推断）。",
+   "implication": "Payer：预计会把它纳入肿瘤 PA 政策审查；竞品（口服 SERD、CDK4/6 辅助治疗）面对新的竞争格局；供货情况、上市价格（WAC）和 payer 覆盖本次均未核实。",
+   "uncertainty": {
+    "priority": 4,
+    "known": "批准、适用人群与关键疗效数据已由 FDA 原文确认。",
+    "missing": "WAC 价格、上市时间、各 payer 的覆盖政策、NCCN 指南地位。",
+    "decisions": "乳腺癌辅助治疗类别的处方集决策和预算预测。",
+    "next_check": "Genentech 新闻稿/WAC 公告；大型 PBM 的 new-to-market 审查和 coverage policy bulletin。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E14-01",
+     "claim_type": "fact",
+     "text": "批准用于术后 ER+/HER2-、复发风险为中/高的 I–III 期乳腺癌成人患者；lidERA（NCT04961996）共 4,170 例，复发或死亡风险降低 30%（140 例 vs 196 例事件）；3 年 iDFS 92.4% vs 89.6%。",
+     "source_ids": [
+      "SRC-FDA-WILSERDLY"
+     ],
+     "locator": "新闻稿第 2–4 段"
+    },
+    {
+     "claim_id": "CLM-E14-02",
+     "claim_type": "fact",
+     "text": "批准授予 Genentech, Inc（Roche Group 成员）；该申请获得 Priority Review。",
+     "source_ids": [
+      "SRC-FDA-WILSERDLY"
+     ],
+     "locator": "新闻稿末段"
+    },
+    {
+     "claim_id": "CLM-E14-03",
+     "claim_type": "fact",
+     "text": "FDA 曾于 2026-11-16 批准 Wilserdly 联合 everolimus 用于 ESR1 突变的晚期或转移性乳腺癌（evERA 试验）。",
+     "source_ids": [
+      "SRC-FDA-WILSERDLY",
+      "SRC-FDA-NOVEL-2026"
+     ],
+     "locator": "新闻稿倒数第 2 段；Novel approvals 表第 51 行"
+    }
+   ],
+   "source_ids": [
+    "SRC-FDA-WILSERDLY",
+    "SRC-FDA-NOVEL-2026"
+   ],
+   "_hash": "5944465c3ca18d78",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261124-FDA-EKITNA-GIST": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261124-FDA-EKITNA-GIST",
+   "related_event_ids": [],
+   "companies": [
+    "Cogent Biosciences"
+   ],
+   "products": [
+    "Ekitna（bezuclastinib）",
+    "sunitinib"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "2026-11-24 不在 7 天窗口（11/25 起）内，属于背景事件。",
+   "event_id": "EVT-20261124-FDA-EKITNA-GIST",
+   "title": "FDA 批准 Ekitna（bezuclastinib，Cogent）联合 sunitinib，用于既往接受过 imatinib 的晚期 GIST",
+   "title_en": "FDA approves bezuclastinib + sunitinib for advanced GIST",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "approval",
+   "event_date": "2026-11-24",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "approval",
+     "date": "2026-11-24",
+     "precision": "day",
+     "label": "FDA 批准",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "commercialization",
+    "competition"
+   ],
+   "channels": [
+    "Commercial",
+    "Medicare Part D"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Oncology payer",
+    "Specialty pharmacy"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 2,
+   "summary": "PEAK 试验（n=413）：中位 PFS 16.5 个月 vs 9.2 个月（HR 0.50）；ORR 46% vs 26%；OS 尚不成熟；有肝毒性黑框警告。",
+   "prior_state": "GIST 二线标准治疗为 sunitinib 单药。",
+   "delta": "新增联合用药方案。",
+   "mechanism": "联合用药使总治疗费用叠加 → payer 可能要求有 imatinib 治疗史（与适应症一致）的 PA（推断）。",
+   "implication": "小型生物技术公司首次上市：需关注分销（specialty pharmacy 网络）和患者援助项目。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "批准与疗效数据已确认。",
+    "missing": "WAC 与分销模式。",
+    "decisions": "GIST 类别的处方集决策。",
+    "next_check": "Cogent 新闻稿/WAC；PBM 的 new-to-market 政策。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E15-01",
+     "claim_type": "fact",
+     "text": "2026-11-24 FDA 批准 bezuclastinib（Ekitna，Cogent Biosciences）联合 sunitinib；PEAK 试验中位 PFS 16.5 vs 9.2 个月（HR 0.50），ORR 46% vs 26%；有肝毒性黑框警告。",
+     "source_ids": [
+      "SRC-FDA-EKITNA"
+     ],
+     "locator": "页面首段及 Efficacy and Safety 段"
+    },
+    {
+     "claim_id": "CLM-E15-02",
+     "claim_type": "fact",
+     "text": "Novel Drug Approvals 2026 表第 57 行：Ekitna，bezuclastinib，11/24/2026。",
+     "source_ids": [
+      "SRC-FDA-NOVEL-2026"
+     ],
+     "locator": "表第 57 行"
+    }
+   ],
+   "source_ids": [
+    "SRC-FDA-EKITNA",
+    "SRC-FDA-NOVEL-2026"
+   ],
+   "_hash": "7f1f5b11f6225947",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261123-FDA-WELGEMDA-LGMD": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261123-FDA-WELGEMDA-LGMD",
+   "related_event_ids": [],
+   "companies": [
+    "BridgeBio（ML Bio Solutions）"
+   ],
+   "products": [
+    "Welgemda（ribitol）"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "Healio 11/30 的报道是对 11/23 批准的重复报道，不是新进展。",
+   "event_id": "EVT-20261123-FDA-WELGEMDA-LGMD",
+   "title": "FDA 批准 Welgemda（ribitol，BridgeBio/ML Bio），首个 LGMD2I/R9 疗法",
+   "title_en": "FDA approves Welgemda (ribitol) for LGMD2I/R9",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "approval",
+   "event_date": "2026-11-23",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "approval",
+     "date": "2026-11-23",
+     "precision": "day",
+     "label": "FDA 批准",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "commercialization"
+   ],
+   "channels": [
+    "Commercial",
+    "Medicaid"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Rare disease payer",
+    "Specialty pharmacy"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 2,
+   "summary": "口服溶液，每日两次；适用于成人和体重 ≥30 kg 的儿童。随机双盲试验共 112 例，12 个月中期分析显示 100 米计时步行速度和 FVC 均有改善。",
+   "prior_state": "此前没有获批的 LGMD 疗法。",
+   "delta": "首个获批疗法。",
+   "mechanism": "罕见病高价口服药 → 预计 PA 会要求基因确诊（推断）。",
+   "implication": "罕见病 access 团队：关注覆盖标准是否要求基因确诊。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "批准已确认。",
+    "missing": "价格；PRV 信息只有媒体来源。",
+    "decisions": "—",
+    "next_check": "BridgeBio 新闻稿。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E16-01",
+     "claim_type": "fact",
+     "text": "FDA 于 2026-11-23 批准 Welgemda（ribitol）用于 LGMD2I/R9 的成人和体重 ≥30 kg 的儿童；试验共 112 例。",
+     "source_ids": [
+      "SRC-FDA-WELGEMDA"
+     ],
+     "locator": "新闻稿首段与试验段"
+    },
+    {
+     "claim_id": "CLM-E16-02",
+     "claim_type": "fact",
+     "text": "Healio 称 FDA 同时授予 rare pediatric disease priority review voucher（媒体说法，本次读取的 FDA 原文中没有看到）。",
+     "source_ids": [
+      "SRC-HEALIO-WELGEMDA"
+     ],
+     "locator": "Healio 报道末段"
+    }
+   ],
+   "source_ids": [
+    "SRC-FDA-WELGEMDA",
+    "SRC-FDA-NOVEL-2026"
+   ],
+   "_hash": "b8000cdb5e7d3d3b",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261116-TEVA-IGALMI-AT-HOME": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261116-TEVA-IGALMI-AT-HOME",
+   "related_event_ids": [],
+   "companies": [
+    "Teva"
+   ],
+   "products": [
+    "IGALMI（dexmedetomidine）"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "Healio 11/30 的报道是对 11/16 批准的重复报道，不属于 7 天内的新进展。",
+   "event_id": "EVT-20261116-TEVA-IGALMI-AT-HOME",
+   "title": "Teva：FDA 批准 IGALMI（dexmedetomidine 舌下膜）居家使用，用于成人精神分裂症/双相障碍相关的急性激越",
+   "title_en": "FDA approves IGALMI for at-home use (Teva)",
+   "agency": "FDA（据公司公告）",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "approval",
+   "event_date": "2026-11-16",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "approval",
+     "date": "2026-11-16",
+     "precision": "day",
+     "label": "公司公告批准（8:00 AM ET）",
+     "tentative": false,
+     "time": "08:00 ET"
+    }
+   ],
+   "topics": [
+    "commercialization",
+    "payer_coverage"
+   ],
+   "channels": [
+    "Commercial",
+    "Medicaid",
+    "Medicare Part D"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Behavioral health payer",
+    "Pharmacy",
+    "Caregiver/患者"
+   ],
+   "evidence_level": "B",
+   "impact": 3,
+   "urgency": 2,
+   "summary": "IGALMI 原先只能在医疗机构内使用；此次获批后成为首个可居家使用的急性激越治疗，依据为 Phase 3 SERENITY At-Home 安全性与耐受性研究。",
+   "prior_state": "只能在医疗机构内给药。",
+   "delta": "使用场景扩展到居家。",
+   "mechanism": "使用场景从院内转到院外 → 支付可能从医疗机构的打包付费转为药房福利，需要处方集覆盖和 PA（推断）。",
+   "implication": "精神科 access 团队：评估 Medicaid PDL（很多州把精神科药物列为保护类别，需逐州核实）和商业计划的覆盖。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "公司公告的日期与内容已确认。",
+    "missing": "FDA 的批准信/标签本次没有打开（证据等级 B）。",
+    "decisions": "居家渠道的覆盖策略。",
+    "next_check": "Drugs@FDA：IGALMI 补充申请的批准信和更新后的标签。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E17-01",
+     "claim_type": "fact",
+     "text": "2026-11-16 8:00 AM，Teva 宣布 FDA 批准 IGALMI 舌下膜居家使用，成为首个可居家使用的成人精神分裂症、分裂情感障碍或双相 I/II 型障碍相关激越治疗；依据为 Phase 3 SERENITY 研究。",
+     "source_ids": [
+      "SRC-TEVA-IGALMI"
+     ],
+     "locator": "新闻稿导语"
+    },
+    {
+     "claim_id": "CLM-E17-02",
+     "claim_type": "fact",
+     "text": "Healio 于 2026-11-30 报道了同一项批准，并指出此前只批准在医疗机构内使用。",
+     "source_ids": [
+      "SRC-HEALIO-IGALMI"
+     ],
+     "locator": "Healio 报道首段"
+    }
+   ],
+   "source_ids": [
+    "SRC-TEVA-IGALMI"
+   ],
+   "_hash": "67b177d42cf3d829",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261127-FDA-GENOME-EDITING-COMMENT-EXT": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261127-FDA-GENOME-EDITING-COMMENT-EXT",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "只是程序上的延期，指南内容没有变化。",
+   "event_id": "EVT-20261127-FDA-GENOME-EDITING-COMMENT-EXT",
+   "title": "FDA 将“Individualized Human Genome Editing Products”BLA 草案指南的评论期延长至 2026-12-28",
+   "title_en": "FDA extends comment period on individualized genome editing draft guidance",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "guidance_draft",
+   "development_type": "comment_extension",
+   "event_date": "2026-11-27",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-27",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 76778）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2026-12-28",
+     "precision": "day",
+     "label": "新的评论截止日",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Cell & gene therapy manufacturer",
+    "Regulatory"
+   ],
+   "evidence_level": "A",
+   "impact": 1,
+   "urgency": 3,
+   "summary": "草案指南原于 2026-10-28 发布（91 FR 67838）；应相关请求延长评论期，电子或书面评论截止日为 2026-12-28。",
+   "prior_state": "原评论期（截止日本次未核实）。",
+   "delta": "评论截止日改为 2026-12-28。",
+   "mechanism": "程序性变化。",
+   "implication": "基因编辑企业可以利用延长的时间提交意见。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "新的截止日已确认。",
+    "missing": "原截止日。",
+    "decisions": "—",
+    "next_check": "FR 2026-10-28 原通知（91 FR 67838）。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E18-01",
+     "claim_type": "fact",
+     "text": "FDA 延长 2026-10-28 发布（91 FR 67838）的草案指南评论期；电子或书面评论须在 2026-12-28 前提交。",
+     "source_ids": [
+      "SRC-FR-2026-24021"
+     ],
+     "locator": "DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-24021"
+   ],
+   "_hash": "3d20dd5b6b121dfe",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261125-DEA-APQ-2026-ADJ": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261125-DEA-APQ-2026-ADJ",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [
+    "amphetamine（ADHD）",
+    "hydromorphone"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "这是对 2026 年配额的调整提案，不是 2027 年配额，也尚未定案。",
+   "event_id": "EVT-20261125-DEA-APQ-2026-ADJ",
+   "title": "DEA 拟上调 2026 年 d,l-amphetamine、d-amphetamine（for sale）与 hydromorphone 的总生产配额（APQ），评论截至 2026-12-28",
+   "title_en": "DEA proposes 2026 APQ increases incl. amphetamine",
+   "agency": "DEA",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "proposed_quota",
+   "event_date": "2026-11-25",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-25",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 76268）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2026-12-28",
+     "precision": "day",
+     "label": "评论截止 11:59 p.m. ET",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "commercialization",
+    "supply"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer（CII）",
+    "Wholesaler / Pharmacy",
+    "Payer（ADHD 类别）"
+   ],
+   "evidence_level": "A",
+   "impact": 3,
+   "urgency": 3,
+   "summary": "DEA 引用 FDA 的预测：d,l-amphetamine 与 d-amphetamine 的国内医疗需求较 2025 年分别增加 23.6% 和 23.7%；年初至今批准的产品开发用量分别增加 173% 和 32%；为维持储备库存和满足开发需求，拟上调配额。",
+   "prior_state": "2026 年原定的 APQ（本条未核对具体数值）。",
+   "delta": "拟上调（提案）。",
+   "mechanism": "上调配额 → 缓解 CII 兴奋剂可能出现的短缺，并为仿制药或新剂型的开发留出空间（推断）。",
+   "implication": "ADHD 品牌药和仿制药：调整供应计划；payer：短缺缓解后，例外审批的数量可能变化（推断）。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "拟议方向和理由已确认。",
+    "missing": "具体数值；最终命令的发布时间。",
+    "decisions": "2026–2027 年供应规划。",
+    "next_check": "DEA：最终调整命令（FR）。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E19-01",
+     "claim_type": "fact",
+     "text": "FDA 预测 d,l-amphetamine 与 d-amphetamine 的国内医疗需求较 2025 年观察值分别增加 23.6% 和 23.7%；DEA 拟上调 2026 年 APQ，以维持储备库存并满足产品开发需求。",
+     "source_ids": [
+      "SRC-FR-2026-23959"
+     ],
+     "locator": "91 FR 76270 相关段落"
+    },
+    {
+     "claim_id": "CLM-E19-02",
+     "claim_type": "fact",
+     "text": "电子评论须在 2026-12-28 前提交（11:59 p.m. ET）。",
+     "source_ids": [
+      "SRC-FR-2026-23959"
+     ],
+     "locator": "DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-23959"
+   ],
+   "_hash": "b6d867bf53f2c5b2",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261130-USPTO-BITOPERTIN-PTE": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261130-USPTO-BITOPERTIN-PTE",
+   "related_event_ids": [],
+   "companies": [
+    "Hoffmann-La Roche（专利权人）"
+   ],
+   "products": [
+    "bitopertin"
+   ],
+   "payers": [],
+   "states": [],
+   "misread_risk": "专利延长不代表 FDA 已批准。",
+   "event_id": "EVT-20261130-USPTO-BITOPERTIN-PTE",
+   "title": "USPTO 批准 bitopertin 专利（US 7,319,099）第二次一年期临时延长；NDA 220707 仍在 FDA 审评中",
+   "title_en": "USPTO interim patent term extension for bitopertin",
+   "agency": "USPTO",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "patent",
+   "event_date": "2026-11-30",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-30",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 77139）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "competition",
+    "commercialization"
+   ],
+   "channels": [
+    "Commercial"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "BD / IP"
+   ],
+   "evidence_level": "A",
+   "impact": 1,
+   "urgency": 1,
+   "summary": "专利权人 Hoffmann-La Roche 于 2026-11-12 提交第二次临时延长申请；USPTO 批准一年期临时延长；NDA 220707 仍处于审批阶段。",
+   "prior_state": "已有第一次临时延长（根据文中的 second interim 推断）。",
+   "delta": "专利期再获一年临时延长。",
+   "mechanism": "在 FDA 审评期间维持专利保护。",
+   "implication": "EPP 领域：说明 bitopertin NDA 仍在审评中（审评进度与时间表本次没有用原文核实）。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "临时延长和 NDA 号已确认。",
+    "missing": "FDA 的审评时间表（媒体线索称 FDA 曾发出 CRL，未核实）。",
+    "decisions": "—",
+    "next_check": "开发商新闻稿/SEC 文件。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E21-01",
+     "claim_type": "fact",
+     "text": "Hoffman-La Roche 于 2026-11-12 提交第二次临时 PTE 申请；USPTO 认定 NDA 220707 仍处于审批阶段，并批准一年期临时延长。",
+     "source_ids": [
+      "SRC-FR-2026-24195"
+     ],
+     "locator": "SUPPLEMENTARY INFORMATION 第 2–3 段"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-24195"
+   ],
+   "_hash": "e0766e57a4a1db03",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261119-HHS-HIPAA-PRIVACY-FINAL": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261119-HHS-HIPAA-PRIVACY-FINAL",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "制药企业通常不是 HIPAA covered entity，影响取决于合作方。",
+   "event_id": "EVT-20261119-HHS-HIPAA-PRIVACY-FINAL",
+   "title": "HHS 发布 HIPAA Privacy Rule 修订终版规则，2027-01-19 生效（支持协调照护与个人访问）",
+   "title_en": "HIPAA Privacy Rule final rule effective 2027-01-19",
+   "agency": "HHS OCR",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "final_rule",
+   "event_date": "2026-11-19",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-19",
+     "precision": "day",
+     "label": "FR 刊载（91 FR 74848）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-19",
+     "precision": "day",
+     "label": "规则生效",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "medical",
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Patient services / Hub",
+    "Specialty pharmacy",
+    "Payer",
+    "Provider"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 3,
+   "summary": "修订 Privacy Rule 中可能妨碍向价值医疗过渡的标准，促进 PHI 用于照护协调和个人访问。对制药企业的影响主要是间接的，取决于合作方（HIPAA covered entity）的数据共享流程。",
+   "prior_state": "现行 Privacy Rule。",
+   "delta": "终版规则 2027-01-19 生效（合规日期本次未核对）。",
+   "mechanism": "影响 hub、专科药房等 covered entity 与制药企业之间的数据流（推断）。",
+   "implication": "Patient services：与 hub/SP 合作方核对授权书和数据共享条款。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "生效日已确认。",
+    "missing": "合规日期和具体条款（本次没有逐条阅读）。",
+    "decisions": "数据合规。",
+    "next_check": "FR 2026-23429 正文的 DATES 与 compliance date 段落。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E22-01",
+     "claim_type": "fact",
+     "text": "终版规则 2027-01-19 生效。",
+     "source_ids": [
+      "SRC-FR-2026-23429"
+     ],
+     "locator": "DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-23429"
+   ],
+   "_hash": "d032ed5e62d46717",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "EVT-20261125-FDA-OMOR-GUIDANCE": {
+   "record_kind": "master",
+   "master_event_id": "EVT-20261125-FDA-OMOR-GUIDANCE",
+   "related_event_ids": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "states": [],
+   "misread_risk": "不涉及处方药的支付政策。",
+   "event_id": "EVT-20261125-FDA-OMOR-GUIDANCE",
+   "title": "FDA 发布 OTC Monograph Order Request（OMOR）格式与内容终版指南",
+   "title_en": "FDA final guidance: OTC Monograph Order Requests format and content",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "guidance_final",
+   "development_type": "guidance",
+   "event_date": "2026-11-25",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-25",
+     "precision": "day",
+     "label": "FR 刊载的可用性通知",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "commercialization"
+   ],
+   "channels": [
+    "Retail / OTC"
+   ],
+   "benefit": [
+    "other"
+   ],
+   "stakeholders": [
+    "OTC manufacturer",
+    "Regulatory"
+   ],
+   "evidence_level": "A",
+   "impact": 1,
+   "urgency": 1,
+   "summary": "终版指南说明 OMOR 申请应提供的信息格式与内容，并列出相关指南。",
+   "prior_state": "（草案阶段的内容本次未核对）",
+   "delta": "终版发布。",
+   "mechanism": "减少 OTC 专论变更申请的不确定性。",
+   "implication": "Rx-to-OTC 和 OTC 产品团队可参考。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "发布事实已确认。",
+    "missing": "与草案的差异。",
+    "decisions": "—",
+    "next_check": "FDA guidance 页面。"
+   },
+   "claims": [
+    {
+     "claim_id": "CLM-E23-01",
+     "claim_type": "fact",
+     "text": "FDA 宣布终版指南“Over-the-Counter Monograph Order Requests: Format and Content”可供使用。",
+     "source_ids": [
+      "SRC-FR-2026-24015"
+     ],
+     "locator": "SUMMARY"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-24015"
+   ],
+   "_hash": "88d35e806656e0fa",
+   "_first_seen_run": "RUN-20261201T175416-267edf",
+   "_first_seen_at": "2026-12-01T17:54:16.266Z"
+  },
+  "UPD-20261125-CMS-CY2028-MAPD-P2-FR": {
+   "event_id": "UPD-20261125-CMS-CY2028-MAPD-P2-FR",
+   "record_kind": "update",
+   "master_event_id": "EVT-20261120-CMS-CY2028-MAPD-P2",
+   "title": "CY2028 MA/Part D 拟议规则在 Federal Register 正式刊载：评论截止日确定为 2027-01-19 5 p.m. ET（91 FR 76314，共 274 页）",
+   "title_en": "FR publication of CMS-4214-P2",
+   "agency": "Federal Register / CMS",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "fr_publication",
+   "event_date": "2026-11-20",
+   "event_date_precision": "day",
+   "change_date": "2026-11-25",
+   "change_type": "procedural_deadline_fixed",
+   "dates": [
+    {
+     "kind": "fr_publication",
+     "date": "2026-11-25",
+     "precision": "day",
+     "label": "FR 刊载",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-01-19",
+     "precision": "day",
+     "label": "评论截止 5 p.m. ET",
+     "tentative": false,
+     "time": "17:00 ET"
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "market_access"
+   ],
+   "channels": [
+    "Medicare Part D",
+    "Medicare Advantage"
+   ],
+   "benefit": [
+    "pharmacy",
+    "medical"
+   ],
+   "stakeholders": [
+    "Part D sponsor / PBM",
+    "Manufacturer",
+    "Market access / Contracting"
+   ],
+   "evidence_level": "A",
+   "impact": 4,
+   "urgency": 4,
+   "summary": "正式文本与页码（91 FR 76314 起）确定，评论期从 FR 刊载日起算，截止 2027-01-19 5 p.m. ET；内容与 11/20 CMS 发布的拟议规则一致。",
+   "prior_state": "11/20 CMS 已通过 fact sheet/新闻稿发布拟议内容；本次没有核对 fact sheet 是否已写明截止日。",
+   "delta": "程序性的实质更新：法定评论期起算、截止日和引用页码确定下来。商业判断不变。",
+   "change_affects_judgment": false,
+   "mechanism": "评论期确定 → 行业协会和企业据此安排评论提交。",
+   "implication": "评论提交排期以 2027-01-19 为准。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "FR 页码与截止日已确认。",
+    "missing": "11/20 公众查阅版本中对截止日的表述（未打开）。",
+    "decisions": "评论提交排期。",
+    "next_check": "regulations.gov docket CMS-2026-3533。"
+   },
+   "misread_risk": "这不是新的政策内容，主事件仍是 11/20 的拟议规则。",
+   "claims": [
+    {
+     "claim_id": "CLM-U1-01",
+     "claim_type": "fact",
+     "text": "FR 刊载日为 2026-11-25；引用 91 FR 76314；文件共 274 页；评论截止 2027-01-19 5 p.m. ET。",
+     "source_ids": [
+      "SRC-FR-2026-23960"
+     ],
+     "locator": "FR 文件元数据与 DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-FR-2026-23960"
+   ],
+   "_hash": "17cc7d7bf285b4cc",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "DUP-20261120-APPLIEDPOLICY-CY2028": {
+   "event_id": "DUP-20261120-APPLIEDPOLICY-CY2028",
+   "record_kind": "duplicate",
+   "master_event_id": "EVT-20261120-CMS-CY2028-MAPD-P2",
+   "title": "Applied Policy 摘要：CMS Proposes CY 2028 Changes to Medicare Advantage and Part D",
+   "report_date": "2026-11-20",
+   "report_date_precision": "day",
+   "source_ids": [
+    "SRC-APPLIEDPOLICY-CY2028"
+   ],
+   "evidence_level": "C",
+   "note": "二手摘要，内容与 CMS 原文一致，不另计为事件",
+   "_hash": "dcfa5b57563c0f2d",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "DUP-20261123-REUTERS-IPAY2028": {
+   "event_id": "DUP-20261123-REUTERS-IPAY2028",
+   "record_kind": "duplicate",
+   "master_event_id": "EVT-20261123-CMS-IPAY2028-MFP",
+   "title": "Reuters：US Medicare says price cuts on 13 more drugs will reduce spending by 45%",
+   "report_date": "2026-11-23",
+   "report_date_precision": "day",
+   "source_ids": [
+    "SRC-REUTERS-IPAY2028"
+   ],
+   "evidence_level": "C",
+   "note": "HTTP 403 无法打开，仅作线索",
+   "_hash": "a1fdb68858bb6383",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "DUP-20261130-CHN-UTAH-340B": {
+   "event_id": "DUP-20261130-CHN-UTAH-340B",
+   "record_kind": "duplicate",
+   "master_event_id": "EVT-20261130-DUTAH-340B-CONTRACT-PHARMACY",
+   "title": "Courthouse News：Pharmaceutical companies lose bid to overturn Utah drug pricing law",
+   "report_date": "2026-11-30",
+   "report_date_precision": "day",
+   "source_ids": [
+    "SRC-CHN-UTAH"
+   ],
+   "evidence_level": "C",
+   "note": "媒体报道；判决书副本由该网站托管",
+   "_hash": "936bb6b94c5d0c83",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "DUP-20261130-HEALIO-WELGEMDA": {
+   "event_id": "DUP-20261130-HEALIO-WELGEMDA",
+   "record_kind": "duplicate",
+   "master_event_id": "EVT-20261123-FDA-WELGEMDA-LGMD",
+   "title": "Healio：FDA approves Welgemda, first therapy for people with rare type of muscular dystrophy",
+   "report_date": "2026-11-30",
+   "report_date_precision": "day",
+   "source_ids": [
+    "SRC-HEALIO-WELGEMDA"
+   ],
+   "evidence_level": "C",
+   "note": "落在 7 天窗口内的重复报道，对应 11/23 的批准",
+   "_hash": "cf12075cde3007c0",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "DUP-20261130-HEALIO-IGALMI": {
+   "event_id": "DUP-20261130-HEALIO-IGALMI",
+   "record_kind": "duplicate",
+   "master_event_id": "EVT-20261116-TEVA-IGALMI-AT-HOME",
+   "title": "Healio：FDA approves Igalmi, first at-home treatment for agitation in schizophrenia, bipolar",
+   "report_date": "2026-11-30",
+   "report_date_precision": "day",
+   "source_ids": [
+    "SRC-HEALIO-IGALMI"
+   ],
+   "evidence_level": "C",
+   "note": "落在 7 天窗口内的重复报道，对应 11/16 的批准",
+   "_hash": "0a06a2063ae4225c",
+   "_first_seen_run": "RUN-20261201T175416-3b1014",
+   "_first_seen_at": "2026-12-01T17:54:16.272Z"
+  },
+  "EVT-20261130-DEA-TELEMED-SPECIAL-REG": {
+   "event_id": "EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+   "title": "DEA 公布远程医疗 Special Registration 终版规则：2027-01-01 生效；现有临时开方权限延续至 2027-08-15",
+   "title_en": "DEA Final Rule on Special Registrations for Telemedicine (DEA-407)",
+   "agency": "DEA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "final_rule_public_inspection",
+   "event_date": "2026-11-30",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-11-30",
+     "precision": "day",
+     "label": "FR Public Inspection 备案 16:15 ET",
+     "tentative": false,
+     "time": "16:15 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-12-02",
+     "precision": "day",
+     "label": "预定 FR 刊载日（文本尚未以正式 FR 页码出现）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-01-01",
+     "precision": "day",
+     "label": "终版规则生效日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2027-08-15",
+     "precision": "day",
+     "label": "21 CFR 1307.42 临时视听远程开方权限截止日（当日结束）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-08-15",
+     "precision": "day",
+     "label": "要获得申请后、批准前的临时开方权限，须在此日或之前提交 Special Registration 申请",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2028-01-01",
+     "precision": "day",
+     "label": "药房报告特殊登记处方数据、处方额外要素、部分记录保存的合规日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2032-01-01",
+     "precision": "day",
+     "label": "特殊登记持有人汇总报告的合规日（21 CFR 1304.61）",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "announcement",
+     "date": "2025-01-17",
+     "precision": "day",
+     "label": "NPRM 刊载（90 FR 6541）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "market_access",
+    "commercialization",
+    "patient_affordability"
+   ],
+   "channels": [
+    "Commercial",
+    "Medicare Part D",
+    "Medicaid",
+    "Exchange"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Prescriber",
+    "Specialty pharmacy",
+    "Trade / GTN",
+    "Payer（ADHD 类别）",
+    "Manufacturer（CII）",
+    "Behavioral health payer",
+    "Patient services"
+   ],
+   "companies": [],
+   "products": [
+    "schedule III–V controlled substances",
+    "schedule II（仅 Advanced 登记，如精神科/安宁疗护等）"
+   ],
+   "evidence_level": "A",
+   "impact": 5,
+   "urgency": 5,
+   "summary": "DEA 在 2026-11-30 16:15 ET 将终版规则提交公众查阅（201 页，Docket DEA-407）。规则设立两类 Special Registration：普通登记允许合格执业者通过远程医疗开具 schedule III–V；Advanced 登记允许符合条件的专科执业者（如精神科、安宁疗护）开具 schedule II–V。规则 2027-01-01 生效，但 21 CFR 1307.42 的临时视听远程开方权限延续到 2027-08-15 当日结束。全国 PDMP 联查的提案未被采纳。",
+   "prior_state": "NPRM 于 2025-01-17 刊载（90 FR 6541）。疫情后的临时远程开方安排仍在运行。NPRM 曾提议全国范围 PDMP 核查，以及 Advanced 登记对 mid-level practitioner 的委员会认证要求。",
+   "delta": "① 终版规则落地，2027-01-01 生效；② 临时权限明文延续至 2027-08-15；③ 未采纳全国 PDMP 联查，改为查患者所在州、执业者所在州、有互惠协议的州，以及有理由认为患者可能配药的州；④ 取消对 MLP 的委员会认证硬性要求，改设其他合格路径；⑤ 药房报告和处方额外要素的合规日为 2028-01-01。",
+   "mechanism": "未先做面对面评估就通过远程医疗开具管控药，必须持有相应 Special Registration（已面对面评估过的患者不需要）。药店将在 2028 年起报告特殊登记处方数据。schedule II 的远程开方仅限 Advanced 登记持有人。",
+   "implication": "精神科、疼痛、安宁疗护和 ADHD 等依赖远程开方的渠道：需在 2027-08-15 前完成申请，以免临时权限结束后出现断档。药厂和药房：2028 年报告与处方格式变更会影响 specialty 配药流程。不能把 2027-01-01 理解成“远程开管控药当天全部停止”。",
+   "uncertainty": {
+    "priority": 4,
+    "known": "备案时间、生效日、过渡截止日、两类登记的管制品种范围、全国 PDMP 未被采纳，均已在 PI 文本中核对。",
+    "missing": "正式刊载后的 FR 页码；Special Registration 与各州登记的最终收费表在文本中因“成本未知”仍有保留；系统上线细节（申请门户、药房报告接口）未附实施时间表。",
+    "decisions": "远程精神/ADHD 渠道的 2027 年准入准备；药房 2028 年报告与处方要素改造。",
+    "next_check": "2026-12-02 正式 FR 文本与页码；DEA Diversion Control 的申请说明或登记门户公告。"
+   },
+   "misread_risk": "规则 2027-01-01 生效，并不等于 1 月 1 日远程开管控药立即停止：1307.42 临时权限延续到 2027-08-15。另外，已做过面对面评估的处方不需要 Special Registration。全国 PDMP 联查是被否决的提案，不是终版要求。",
+   "claims": [
+    {
+     "claim_id": "C-DEA-TM-01",
+     "claim_type": "fact",
+     "text": "ACTION 为 Final Rule；Docket DEA-407，RIN 1117-AB40；修订 21 CFR Parts 1300、1301、1304、1306。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "标题与 AGENCY/ACTION 段；文首"
+    },
+    {
+     "claim_id": "C-DEA-TM-02",
+     "claim_type": "fact",
+     "text": "备案时间：Filed 11/30/2026，公众查阅 API 的 filed_at 为 2026-11-30T16:15:00-05:00；预定刊载日 2026-12-02。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "Public Inspection API filed_at；PDF 文末 Publication Date: 12/2/2026"
+    },
+    {
+     "claim_id": "C-DEA-TM-03",
+     "claim_type": "fact",
+     "text": "设立 Telemedicine Prescribing Registration（合格执业者经远程医疗开具 schedule III–V）和 Advanced Telemedicine Prescribing Registration（合格专科执业者，例如精神科、安宁疗护医师，可开具 schedule II–V）。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "SUMMARY 第 1 段"
+    },
+    {
+     "claim_id": "C-DEA-TM-04",
+     "claim_type": "fact",
+     "text": "规则生效日为 2027-01-01。21 CFR 1307.42 临时视听远程开方权限保持有效，直至 2027-08-15 当日结束。要获得“已申请但尚未获批”的临时权限，须在 2027-08-15 或之前提交申请（§1307.43）。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "DATES：Effective dates 与 Temporary Authority 段；合规日期表之后的申请截止说明"
+    },
+    {
+     "claim_id": "C-DEA-TM-05",
+     "claim_type": "fact",
+     "text": "部分条款合规日晚于生效日：21 CFR 1304.04(i)(2) 记录保存、1304.60 药房报告特殊登记处方数据、1306.47 特殊登记处方的额外要素，均为 2028-01-01；1304.61 特殊登记持有人报告为 2032-01-01。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "DATES 中 Compliance Dates 表"
+    },
+    {
+     "claim_id": "C-DEA-TM-06",
+     "claim_type": "fact",
+     "text": "DEA 未将 NPRM 中的全国 PDMP 联查写入终版，理由是“当前不可行”；终版要求核查患者所在州、执业者所在州、与上述任一州有互惠协议的州，以及有理由认为患者可能配药的州。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "V. Summary of Changes from the NPRM；PDMP 段"
+    },
+    {
+     "claim_id": "C-DEA-TM-07",
+     "claim_type": "fact",
+     "text": "仅向已经做过面对面医学评估的患者开方，不需要申请本 Special Registration。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "I. Executive Summary 第 2 段"
+    },
+    {
+     "claim_id": "C-DEA-TM-08",
+     "claim_type": "inference",
+     "text": "在 2027-08-15 前未完成申请的纯远程管控药渠道，临时权限结束后可能无法继续向未见过面的患者开 schedule II–V。",
+     "source_ids": [
+      "SRC-PI-2026-24421"
+     ],
+     "locator": "由 DATES 与 1307.42/1307.43 推出，非原文原句"
+    }
+   ],
+   "source_ids": [
+    "SRC-PI-2026-24421",
+    "SRC-PI-2026-24421-TXT"
+   ],
+   "record_kind": "master",
+   "master_event_id": "EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+   "related_event_ids": [],
+   "payers": [],
+   "states": [],
+   "_hash": "407afad60c0e5bd8",
+   "_first_seen_run": "RUN-20261201T175416-0900bb",
+   "_first_seen_at": "2026-12-01T17:54:16.316Z"
+  },
+  "EVT-20261201-FDA-HTLV-DRAFT-GUIDANCE": {
+   "event_id": "EVT-20261201-FDA-HTLV-DRAFT-GUIDANCE",
+   "title": "FDA 发布血液捐献 HTLV-I/II 检测草案指南：一次检测加白细胞去除/病原体降低可作为每次捐献检测的替代（尚未定稿）",
+   "title_en": "FDA draft guidance: one-time HTLV testing of blood donors",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "guidance_draft",
+   "development_type": "fr_public_inspection",
+   "event_date": "2026-12-01",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-12-01",
+     "precision": "day",
+     "label": "FR Public Inspection 备案 08:45 ET",
+     "tentative": false,
+     "time": "08:45 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-12-02",
+     "precision": "day",
+     "label": "预定刊载日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-02-01",
+     "precision": "day",
+     "label": "刊载日后 60 天的评论截止（由 12/2 刊载日起算，日期为推算）",
+     "tentative": true,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "supply"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Supplier",
+    "Regulatory",
+    "Manufacturer"
+   ],
+   "products": [
+    "血液及血液成分（HTLV-I/II 检测）"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 2,
+   "summary": "FDA 在 2026-12-01 08:45 ET 将草案指南提交公众查阅：若后续捐献采用上市前白细胞去除或经 FDA 批准的病原体降低技术，对献血者进行一次 HTLV-I/II 检测即可作为每次捐献都检测的替代方案。定稿后拟取代 2020 年 2 月的相关建议。评论期为正式刊载日后 60 天。",
+   "prior_state": "现行建议见 2020 年 2 月文件 “Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted HTLV-I/II”。",
+   "delta": "草案提出“一次检测 + 后续白细胞去除或病原体降低”可作为替代路径；目前仍是草案，不是终版要求。",
+   "mechanism": "血站可在定稿后选择替代检测方案，从而减少每次捐献的 HTLV 检测。",
+   "implication": "血液中心和检测试剂供应商：关注评论期和定稿后的操作转换。对普通处方药支付政策没有直接作用。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "这是草案指南通知，备案时间为 08:45 ET。",
+    "missing": "正式刊载后的精确评论截止日；定稿时间表。",
+    "decisions": "血站检测流程是否按草案准备评论或试点。",
+    "next_check": "2026-12-02 FR 正文的 DATES；FDA 指南页的 PDF。"
+   },
+   "misread_risk": "这是草案（Draft Guidance），不是已经强制实施的终版指南。替代方案是“可以”，不是“必须”。评论截止要等 12/2 正式刊载后起算 60 天。",
+   "claims": [
+    {
+     "claim_id": "C-HTLV-01",
+     "claim_type": "fact",
+     "text": "这是草案指南的availability通知（Draft Guidance for Industry；Docket FDA-2018-D-3324）。FDA 认为：在后续捐献进行预储存白细胞去除或按说明书使用 FDA 许可的病原体降低技术时，对献血者进行一次 HTLV 检测是可接受的替代方案。",
+     "source_ids": [
+      "SRC-PI-2026-24392"
+     ],
+     "locator": "SUMMARY"
+    },
+    {
+     "claim_id": "C-HTLV-02",
+     "claim_type": "fact",
+     "text": "定稿后拟取代 2020 年 2 月“Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted HTLV-I/II”中的部分建议。评论须在刊载日后 60 天内提交。备案时间为 2026-12-01 08:45 ET，刊载日 2026-12-02。",
+     "source_ids": [
+      "SRC-PI-2026-24392"
+     ],
+     "locator": "SUMMARY 末句；DATES；文末 Filed 行"
+    }
+   ],
+   "source_ids": [
+    "SRC-PI-2026-24392"
+   ],
+   "record_kind": "master",
+   "master_event_id": "EVT-20261201-FDA-HTLV-DRAFT-GUIDANCE",
+   "related_event_ids": [],
+   "companies": [],
+   "payers": [],
+   "states": [],
+   "_hash": "cc8da2b0d6900b12",
+   "_first_seen_run": "RUN-20261201T175416-0900bb",
+   "_first_seen_at": "2026-12-01T17:54:16.316Z"
+  },
+  "EVT-20261201-DEA-MYLAN-IMPORT-APP": {
+   "event_id": "EVT-20261201-DEA-MYLAN-IMPORT-APP",
+   "title": "DEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CII）成品，仅用于分析检测与临床试验，不得商业销售",
+   "title_en": "DEA importer application: Mylan Technologies Inc. (methylphenidate, fentanyl FDF)",
+   "agency": "DEA",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "notice_of_application",
+   "event_date": "2026-12-01",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-12-01",
+     "precision": "day",
+     "label": "备案 08:45 ET",
+     "tentative": false,
+     "time": "08:45 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-12-02",
+     "precision": "day",
+     "label": "预定刊载日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-01-04",
+     "precision": "day",
+     "label": "刊载日后 30 天（由 12/2 起算，日期为推算）",
+     "tentative": true,
+     "time": null
+    },
+    {
+     "kind": "announcement",
+     "date": "2026-10-06",
+     "precision": "day",
+     "label": "公司提交申请日（通知正文）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "supply",
+    "regulatory",
+    "competition"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "pharmacy"
+   ],
+   "stakeholders": [
+    "Manufacturer（CII）",
+    "Regulatory",
+    "Wholesaler / Pharmacy"
+   ],
+   "companies": [
+    "Mylan Technologies Inc.（Viatris 体系）"
+   ],
+   "products": [
+    "Methylphenidate（CII，code 1724）",
+    "Fentanyl（CII，成品剂型）"
+   ],
+   "evidence_level": "A",
+   "impact": 2,
+   "urgency": 2,
+   "summary": "Mylan Technologies Inc.（佛蒙特州 Saint Albans）于 2026-10-06 申请登记为进口商，拟进口甲基苯酯和芬太尼的国外成品剂型，用于与本公司在美国生产的成品做分析检测和临床试验比较。通知明确：批准范围不包括把 FDA 已批准或未批准的成品进口后用于商业销售。评论期为正式刊载日后 30 天。",
+   "prior_state": "这是一项申请通知，不是已经批准的进口登记。",
+   "delta": "申请已进入公众评论；物质仅限上述两个 CII 成品代码；用途限定为分析检测和临床试验。",
+   "mechanism": "21 CFR 1301.34；21 U.S.C. 952(a)(2)。已登记的批量生产商可在评论期内提出异议或要求听证。",
+   "implication": "对零售或批发供应没有直接变化。关注 CII 成品进口的竞品只需跟踪评论和最终登记决定。",
+   "uncertainty": {
+    "priority": 2,
+    "known": "申请日、物质代码和“不得商业销售”的限制已在原文核对。",
+    "missing": "是否批准、批准时间；评论截止的正式日期（待 12/2 刊载）。",
+    "decisions": "无需立即调整供应计划。",
+    "next_check": "12/2 FR 刊载后的评论截止日；随后的登记决定通知。"
+   },
+   "misread_risk": "不得读成 Mylan 已获准进口这些 CII 成品用于商业销售。通知写明用途仅限分析检测和临床试验，且“Authorization will not extend to the import of FDA-approved or non-approved finished dosage forms for commercial sale.”",
+   "claims": [
+    {
+     "claim_id": "C-MYL-01",
+     "claim_type": "fact",
+     "text": "申请日期 2026-10-06；申请人为 Mylan Technologies Inc., 110 Lake Street, Saint Albans, Vermont 05478-2266；物质为 Methylphenidate（drug code 1724，CII）和 Fentanyl（CII，正文物质表未在同一行给出独立数字代码，故不编造代码）。",
+     "source_ids": [
+      "SRC-PI-2026-24425"
+     ],
+     "locator": "SUPPLEMENTARY INFORMATION 物质表"
+    },
+    {
+     "claim_id": "C-MYL-02",
+     "claim_type": "fact",
+     "text": "公司计划进口国外成品剂型（FDF），用于分析检测和临床试验，以便与本公司在国内生产的 FDF 比较。本登记不授权其他活动。批准不会延伸到为商业销售而进口 FDA 已批准或未批准的成品剂型。",
+     "source_ids": [
+      "SRC-PI-2026-24425"
+     ],
+     "locator": "物质表之后两段"
+    },
+    {
+     "claim_id": "C-MYL-03",
+     "claim_type": "fact",
+     "text": "备案时间为 2026-12-01 08:45 ET，刊载日 2026-12-02；已登记批量生产商可在刊载日后 30 天内提交评论或听证请求。",
+     "source_ids": [
+      "SRC-PI-2026-24425"
+     ],
+     "locator": "DATES；文末 Filed 行"
+    }
+   ],
+   "source_ids": [
+    "SRC-PI-2026-24425"
+   ],
+   "record_kind": "master",
+   "master_event_id": "EVT-20261201-DEA-MYLAN-IMPORT-APP",
+   "related_event_ids": [],
+   "payers": [],
+   "states": [],
+   "_hash": "2b471a632d49f1e1",
+   "_first_seen_run": "RUN-20261201T175416-0900bb",
+   "_first_seen_at": "2026-12-01T17:54:16.316Z"
+  },
+  "EVT-20261201-DEA-GROFF-BULK-APP": {
+   "event_id": "EVT-20261201-DEA-GROFF-BULK-APP",
+   "title": "DEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 CI）的批量生产商，仅供内部使用和注册研究者",
+   "title_en": "DEA bulk manufacturer application: Groff NA Hemplex LLC",
+   "agency": "DEA",
+   "jurisdiction": "Federal",
+   "policy_status": "proposed",
+   "development_type": "notice_of_application",
+   "event_date": "2026-12-01",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-12-01",
+     "precision": "day",
+     "label": "备案 08:45 ET",
+     "tentative": false,
+     "time": "08:45 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-12-02",
+     "precision": "day",
+     "label": "预定刊载日",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "comment_close",
+     "date": "2027-02-01",
+     "precision": "day",
+     "label": "刊载日后 60 天（由 12/2 起算，日期为推算）",
+     "tentative": true,
+     "time": null
+    },
+    {
+     "kind": "announcement",
+     "date": "2026-09-23",
+     "precision": "day",
+     "label": "公司提交申请日",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "supply",
+    "regulatory"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Regulatory"
+   ],
+   "companies": [
+    "Groff NA Hemplex LLC"
+   ],
+   "products": [
+    "Marihuana Extract（7350）",
+    "Marihuana（7360）",
+    "Tetrahydrocannabinols（CI）"
+   ],
+   "evidence_level": "A",
+   "impact": 1,
+   "urgency": 1,
+   "summary": "宾夕法尼亚州约克的 Groff NA Hemplex LLC 于 2026-09-23 申请登记为 CI 大麻类物质的批量生产商，用于内部使用和向联邦注册研究者销售。评论期为刊载日后 60 天。",
+   "prior_state": "申请尚未批准。",
+   "delta": "进入公众评论，范围限于所列 CI 物质和已声明的用途。",
+   "mechanism": "21 CFR 1301.33(a)。",
+   "implication": "对处方药支付和药房渠道没有直接作用；只与联邦注册的大麻研究供应有关。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "物质代码和用途限制已核对。",
+    "missing": "批准结果。",
+    "decisions": "一般商业准入决策不受影响。",
+    "next_check": "12/2 刊载后的评论截止日。"
+   },
+   "misread_risk": "这不是批准娱乐或医用大麻商业化销售的决定，也不是州药房法规的变化。",
+   "claims": [
+    {
+     "claim_id": "C-GRF-01",
+     "claim_type": "fact",
+     "text": "申请日 2026-09-23；地址 2218 South Queen Street, York, Pennsylvania 17402；物质为 Marihuana Extract 7350、Marihuana 7360、Tetrahydrocannabinols（CI；正文与前两项并列，7350/7360 已写明，THC 的数字代码在纯文本表中未单独对齐，故不编造）。公司获授权开展种植以批量生产，供内部使用和向联邦注册研究者销售；不授权其他活动。备案 2026-12-01 08:45 ET。",
+     "source_ids": [
+      "SRC-PI-2026-24424"
+     ],
+     "locator": "SUPPLEMENTARY INFORMATION；文末 Filed 行"
+    }
+   ],
+   "source_ids": [
+    "SRC-PI-2026-24424"
+   ],
+   "record_kind": "master",
+   "master_event_id": "EVT-20261201-DEA-GROFF-BULK-APP",
+   "related_event_ids": [],
+   "payers": [],
+   "states": [],
+   "_hash": "5ebad911e379608c",
+   "_first_seen_run": "RUN-20261201T175416-0900bb",
+   "_first_seen_at": "2026-12-01T17:54:16.316Z"
+  },
+  "EVT-20261201-FDA-DEVICE-BMD-CLASS": {
+   "event_id": "EVT-20261201-FDA-DEVICE-BMD-CLASS",
+   "title": "FDA 将“用于伺机性评估低骨密度的放射软件”分类为 II 类（特殊控制）；分类自 2024-04-09 起已适用，本次是正式写入法规",
+   "title_en": "FDA classifies radiology software for opportunistic low BMD evaluation as class II",
+   "agency": "FDA",
+   "jurisdiction": "Federal",
+   "policy_status": "final",
+   "development_type": "device_classification_order",
+   "event_date": "2026-12-01",
+   "event_date_precision": "day",
+   "dates": [
+    {
+     "kind": "public_inspection",
+     "date": "2026-12-01",
+     "precision": "day",
+     "label": "备案 08:45 ET",
+     "tentative": false,
+     "time": "08:45 ET"
+    },
+    {
+     "kind": "fr_publication",
+     "date": "2026-12-02",
+     "precision": "day",
+     "label": "预定刊载日；命令在刊载日生效",
+     "tentative": false,
+     "time": null
+    },
+    {
+     "kind": "effective",
+     "date": "2024-04-09",
+     "precision": "day",
+     "label": "分类实际适用日（正文：classification was applicable on April 9, 2024）",
+     "tentative": false,
+     "time": null
+    }
+   ],
+   "topics": [
+    "regulatory",
+    "commercialization"
+   ],
+   "channels": [
+    "All"
+   ],
+   "benefit": [
+    "medical"
+   ],
+   "stakeholders": [
+    "Manufacturer",
+    "Regulatory",
+    "Provider"
+   ],
+   "products": [
+    "radiology software for opportunistic evaluation of low bone mineral density"
+   ],
+   "evidence_level": "A",
+   "impact": 1,
+   "urgency": 1,
+   "summary": "FDA 在 08:45 ET 提交的最终命令，将该软件分入 II 类（特殊控制）。命令在 FR 刊载日生效，但正文写明分类自 2024-04-09 起已适用。这是器械分类，不是药品支付政策。",
+   "prior_state": "分类自 2024-04-09 已适用；本次是写入 21 CFR Part 892 的正式命令。",
+   "delta": "法规文本将载明 II 类和特殊控制。",
+   "mechanism": "器械分类命令；特殊控制成为成文要求。",
+   "implication": "相关软件厂商关注成文特殊控制。对药品 formulary 或 MFP 没有作用。",
+   "uncertainty": {
+    "priority": 1,
+    "known": "适用日和 II 类决定已写明。",
+    "missing": "成文特殊控制的完整条款以刊载文本为准。",
+    "decisions": "器械法规事务，而非药品准入。",
+    "next_check": "12/2 刊载文本中的成文条款。"
+   },
+   "misread_risk": "不要把它当成 2026-12-01 才首次批准该软件。分类自 2024-04-09 已适用；本次主要是正式写入法规。",
+   "claims": [
+    {
+     "claim_id": "C-BMD-01",
+     "claim_type": "fact",
+     "text": "FDA 将该器械分入 class II（special controls）。命令在联邦公报刊载日生效；“The classification was applicable on April 9, 2024.” 备案时间 2026-12-01 08:45 ET。",
+     "source_ids": [
+      "SRC-PI-2026-24391"
+     ],
+     "locator": "SUMMARY；DATES"
+    }
+   ],
+   "source_ids": [
+    "SRC-PI-2026-24391"
+   ],
+   "record_kind": "master",
+   "master_event_id": "EVT-20261201-FDA-DEVICE-BMD-CLASS",
+   "related_event_ids": [],
+   "companies": [],
+   "payers": [],
+   "states": [],
+   "_hash": "c8b39b1668fc4074",
+   "_first_seen_run": "RUN-20261201T175416-0900bb",
+   "_first_seen_at": "2026-12-01T17:54:16.316Z"
+  }
+ },
+ "sources": {
+  "SRC-FR-2026-23960": {
+   "source_id": "SRC-FR-2026-23960",
+   "publisher": "Federal Register / CMS",
+   "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and PACE (CMS-4214-P2; 91 FR 76314)",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program",
+   "doc_type": "proposed_rule",
+   "tier": "official",
+   "published_date": "2026-11-25",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "91 FR 76314; FR Doc 2026-23960; docket CMS-2026-3533",
+   "note": "",
+   "_hash": "658b3090f9d48d0c",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-FS-CY2028": {
+   "source_id": "SRC-CMS-FS-CY2028",
+   "publisher": "CMS Newsroom",
+   "title": "Fact sheet: Contract Year 2028 Policy and Technical Changes to the MA, Part D and Cost Plan Program (CMS-4214-P2)",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug",
+   "doc_type": "fact_sheet",
+   "tier": "official",
+   "published_date": "2026-11-20",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "cms_contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug.html",
+   "sha256": "2728d65fdfd82bfbaa44f96368b6dbdc434171fcb860a9efbad3e7bcd3c56488",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "5d22903301fc0007",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-PR-CY2028": {
+   "source_id": "SRC-CMS-PR-CY2028",
+   "publisher": "CMS Newsroom",
+   "title": "CMS Proposes Reforms to Strengthen Competition, Elevate Care Quality, and Expand Beneficiary Choice in Medicare Advantage",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-proposes-reforms-strengthen-competition-elevate-care-quality-expand-beneficiary-choice-medicare",
+   "doc_type": "press_release",
+   "tier": "official",
+   "published_date": "2026-11-20",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "cms_cms-proposes-reforms-strengthen-competition-elevate-care-quality-expand-beneficiary-choice-medicare.html",
+   "sha256": "b89d71350d3a5a7f64b8fbbc7d180d0c47b5e3e6ee3ebc844397790f4a88b4f4",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "57e2cceeecc8d4b3",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-APPLIEDPOLICY-CY2028": {
+   "source_id": "SRC-APPLIEDPOLICY-CY2028",
+   "publisher": "Applied Policy（咨询机构摘要，媒体级线索）",
+   "title": "CMS Proposes CY 2028 Changes to Medicare Advantage and Part D",
+   "url": "https://www.appliedpolicy.com/wp-content/uploads/CY-2028-MA-PD-Proposed-Rule-11.20.26.pdf",
+   "doc_type": "secondary_summary",
+   "tier": "media",
+   "published_date": "2026-11-20",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "appliedpolicy.pdf",
+   "sha256": "367107c123c2adb43328bac9398b1294d4ead39f2696f5570e98f031a8e4f4af",
+   "locator_hint": "",
+   "note": "文件名与正文均标 2026-11-20；二手摘要",
+   "_hash": "6e9d069db477ee28",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-PR-IPAY2028": {
+   "source_id": "SRC-CMS-PR-IPAY2028",
+   "publisher": "CMS Newsroom",
+   "title": "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+   "doc_type": "press_release",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "cms_mfp_pr.html",
+   "sha256": "18d4cc0f8258da0cdf3059077e45e9baaa8b63d47449e3602458254e30dba7e1",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "46dd60d793091c45",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-FS-IPAY2028": {
+   "source_id": "SRC-CMS-FS-IPAY2028",
+   "publisher": "CMS",
+   "title": "Fact Sheet: Negotiated Prices for Initial Price Applicability Year 2028 (PDF)",
+   "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+   "doc_type": "fact_sheet",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "mfp_fs.pdf",
+   "sha256": "3ed479b3ad0cd7907e783067ab061c3a28f00c6a2ff0e96c782fdb02f54a53d4",
+   "locator_hint": "价格表",
+   "note": "",
+   "_hash": "0cec471eaaa57df0",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-MFP-PAGE": {
+   "source_id": "SRC-CMS-MFP-PAGE",
+   "publisher": "CMS",
+   "title": "Selected Drugs and Negotiated Prices（页面；ZIP 标注 November 25, 2026）",
+   "url": "https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices",
+   "doc_type": "web_page",
+   "tier": "official",
+   "published_date": "2026-11-25",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "mfp_page.html",
+   "sha256": "880f1b4bdbc4bd98e5c5ea7aa3be0ca40bd580af811b1e2deb359853370de3e9",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "1fbded8ed5717a84",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CMS-MFP-DATAFILE": {
+   "source_id": "SRC-CMS-MFP-DATAFILE",
+   "publisher": "CMS",
+   "title": "CMS_Negotiation_Program_Selected_Drug_List_and_Maximum_Fair_Price_Data_File_20261125.csv（ZIP 内）",
+   "url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip",
+   "doc_type": "data_file",
+   "tier": "official",
+   "published_date": "2026-11-25",
+   "published_precision": "day",
+   "published_time": "2026-11-25T14:38:00",
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "mfp_data.zip",
+   "sha256": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+   "locator_hint": "列：IPAY / Selected Drug Name / MFP Effective Date / MFP End Date / Single MFP per 30 DES / As of Date / Type of Update / Remarks",
+   "note": "ZIP 内时间戳 2026-11-25 14:38（未注明时区）",
+   "_hash": "fe3b0db86e17d27b",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-REUTERS-IPAY2028": {
+   "source_id": "SRC-REUTERS-IPAY2028",
+   "publisher": "Reuters（Investing.com 转载）",
+   "title": "US Medicare says price cuts on 13 more drugs will reduce spending by 45%",
+   "url": "https://www.investing.com/news/stock-market-news/us-medicare-says-price-cuts-on-13-more-drugs-will-reduce-spending-by-45-5046673",
+   "doc_type": "news",
+   "tier": "media",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": false,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "",
+   "note": "抓取返回 HTTP 403；仅作线索，不支撑任何主张",
+   "_hash": "c72cdffb43ee84a2",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-24166": {
+   "source_id": "SRC-FR-2026-24166",
+   "publisher": "Federal Register / FDA",
+   "title": "Global Blood Therapeutics; Withdrawal of Approval of NDA for OXBRYTA (Voxelotor) (91 FR 77164–77165)",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "oxbryta.txt",
+   "sha256": "37b38b0f2599625db0f570014e743b855d67d0b0b483646a961c0a8a90f9bdb8",
+   "locator_hint": "DATES；SUPPLEMENTARY INFORMATION；文末备案行",
+   "note": "",
+   "_hash": "df0d2a10f0aed0e5",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-PFIZER-OXBRYTA-2024": {
+   "source_id": "SRC-PFIZER-OXBRYTA-2024",
+   "publisher": "Pfizer（公司公告）",
+   "title": "Pfizer Voluntarily Withdraws All Lots of Sickle Cell Disease Treatment OXBRYTA (voxelotor) From Worldwide Markets",
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-voluntarily-withdraws-all-lots-sickle-cell-disease",
+   "doc_type": "press_release",
+   "tier": "company",
+   "published_date": "2024-09-25",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "pfizer_oxbryta_2024.html",
+   "sha256": "f2098ab2699616abc9bfe591c992d3305bc61909768cf59ea006b3095c6b7f1b",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "8fb419da890da543",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-DUTAH-ORDER": {
+   "source_id": "SRC-DUTAH-ORDER",
+   "publisher": "U.S. District Court, D. Utah（Courthouse News 托管的法院文书副本）",
+   "title": "Memorandum Decision and Order, AbbVie v. Brown, No. 2:25-cv-00271-RJS-DAO（合并 2:25-cv-00284 / -00308 / -00411）",
+   "url": "https://www.courthousenews.com/wp-content/uploads/2026/11/astrazeneca-v-brown-decision-113026.pdf",
+   "doc_type": "court_order",
+   "tier": "official",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "utah_order.pdf",
+   "sha256": "c27bff9bb998608d6e58f4a24495f768f2289d9894a8cf5cc73da47dcb3bada3",
+   "locator_hint": "p.1 页眉 Filed 11/30/26；p.3 引言；p.40 结论；p.41 DATED",
+   "note": "非 PACER 下载",
+   "_hash": "431619d635059cd9",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CHN-UTAH": {
+   "source_id": "SRC-CHN-UTAH",
+   "publisher": "Courthouse News Service",
+   "title": "Pharmaceutical companies lose bid to overturn Utah drug pricing law",
+   "url": "https://www.courthousenews.com/pharmaceutical-companies-lose-bid-to-overturn-utah-drug-pricing-law/",
+   "doc_type": "news",
+   "tier": "media",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "utah.html",
+   "sha256": "15867d5c27004df6d5c31b6fd254143cbdf9cd1e082426a470b0ca4eedf746b2",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "4366f692ffbee516",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-IN-340B": {
+   "source_id": "SRC-IN-340B",
+   "publisher": "Indiana FSSA / OMPP",
+   "title": "Notice of Update to the 340B Drug Pricing Program",
+   "url": "https://www.in.gov/fssa/ompp/files/340B-PublicNotice.pdf",
+   "doc_type": "state_public_notice",
+   "tier": "official",
+   "published_date": "2026-11-18",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "in_340b.pdf",
+   "sha256": "e7bd39721a1edcf1f9bc3c3c315b13c6c7501ad6bb1a50ac15fc824dbad1f40d",
+   "locator_hint": "第 1–2 段；Total Fiscal Impact 表；文末生效句",
+   "note": "以公告期起始日作为公开日",
+   "_hash": "7e234f145b3407a5",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-NY-PAD": {
+   "source_id": "SRC-NY-PAD",
+   "publisher": "NYS DOH – NYRx",
+   "title": "Practitioner Administered Drugs: Reimbursement and Clinical Criteria for NYS Medicaid FFS (November 2026)",
+   "url": "https://www.health.ny.gov/health_care/medicaid/program/practitioner_administered/docs/pad_nov2026.pdf",
+   "doc_type": "state_policy_deck",
+   "tier": "official",
+   "published_date": "2026-11",
+   "published_precision": "month",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "ny_pad.pdf",
+   "sha256": "f45894e94fe4be559bb68a1432e2b3a82472f4c164b9f7228f51c1f691d51f2f",
+   "locator_hint": "Updates Beginning on November 19, 2026 页；MRA 表",
+   "note": "页脚 11/6/2026；公开日未核实",
+   "_hash": "5e65c64ad9f1c3fa",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-VA-PDL": {
+   "source_id": "SRC-VA-PDL",
+   "publisher": "Virginia DMAS",
+   "title": "Virginia Medicaid Preferred Drug List Effective January 1, 2027（Bulletin）",
+   "url": "https://vamedicaid.dmas.virginia.gov/bulletin/virginia-medicaid-preferred-drug-list-effective-january-1-2027",
+   "doc_type": "medicaid_bulletin",
+   "tier": "official",
+   "published_date": "2026-11-04",
+   "published_precision": "day",
+   "published_time": "2026-11-04T08:25:00-05:00",
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "va_pdl.html",
+   "sha256": "a942651fbdeca035f4f8400171acbbce97c99b8ca8e4edf8a93466094c8289c9",
+   "locator_hint": "变更表",
+   "note": "",
+   "_hash": "827f02dd83588754",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-KY-PDL": {
+   "source_id": "SRC-KY-PDL",
+   "publisher": "Kentucky DMS（MedImpact 门户）",
+   "title": "Pharmacy Provider Notice – October 2026 P&T PDL Changes",
+   "url": "https://kyportal.medimpact.com/sites/default/files/2026-11/pt_pdl_change_notice_october_2026_final.pdf",
+   "doc_type": "medicaid_bulletin",
+   "tier": "official",
+   "published_date": "2026-11-10",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "ky_pdl.pdf",
+   "sha256": "8f4a494584757669cab3f8a7b2334114bbce5d8a57757c95734d148f5c2700d1",
+   "locator_hint": "第 1–2 页",
+   "note": "",
+   "_hash": "ba25799bc2aa9406",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-CO-PDL": {
+   "source_id": "SRC-CO-PDL",
+   "publisher": "Colorado HCPF",
+   "title": "Colorado Medicaid PDL Announcement of Preferred Products Effective January 1, 2027",
+   "url": "https://hcpf.colorado.gov/sites/g/files/lrnvjt4251/files/CO_PDL_Announcement_of_Preferred_Products-January_2027.pdf",
+   "doc_type": "medicaid_bulletin",
+   "tier": "official",
+   "published_date": "2026-11",
+   "published_precision": "month",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "co_pdl.pdf",
+   "sha256": "c4d8f3567dc548832206327d512777babc0c36e20520640de61cc5997b42c921",
+   "locator_hint": "第 1–2 页类别 1–5",
+   "note": "文件未标日期；PDF ModDate 2026-11-03",
+   "_hash": "3b60d8e133246483",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-MS-PDL": {
+   "source_id": "SRC-MS-PDL",
+   "publisher": "Mississippi Division of Medicaid",
+   "title": "Universal Preferred Drug List, Effective 01/01/2027, Version 2027_1, Updated 11/23/2026",
+   "url": "https://www.medicaid.ms.gov/sites/dom/files/Pharmacy/MS%20Medicaid%20PDL_FUTURE%20January%202027_FINAL.pdf",
+   "doc_type": "medicaid_pdl",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "ms_pdl.pdf",
+   "sha256": "7c9ce20584cbf0718738bab4938a2b3db6aad43ccd6d6424a6a0381a12c3a6ac",
+   "locator_hint": "首页页眉",
+   "note": "",
+   "_hash": "659f70ee1e0793a0",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FDA-AA-LABEL": {
+   "source_id": "SRC-FDA-AA-LABEL",
+   "publisher": "FDA – Drug Alerts and Statements",
+   "title": "FDA to Start Including Accelerated Approval Program Information in Patient Labeling [11/23/2026]",
+   "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-start-including-accelerated-approval-program-information-patient-labeling",
+   "doc_type": "agency_statement",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "fda_aa.html",
+   "sha256": "067102a3b875697415eb654f6a68d87332967421d989e2f4d76b1ff1649486bd",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "0f7948b9b779d79c",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FDA-WILSERDLY": {
+   "source_id": "SRC-FDA-WILSERDLY",
+   "publisher": "FDA Press Announcement",
+   "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+   "doc_type": "press_release",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "fda_wilserdly.html",
+   "sha256": "4c49754fb77e4102f83588b3af09fd69c1b68c66d0f9dd0996664033b923c569",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "4ac793ed656a94cd",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FDA-EKITNA": {
+   "source_id": "SRC-FDA-EKITNA",
+   "publisher": "FDA – Oncology approvals",
+   "title": "FDA approves bezuclastinib in combination with sunitinib for advanced GIST",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+   "doc_type": "approval_notice",
+   "tier": "official",
+   "published_date": "2026-11-24",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "fda_ekitna.html",
+   "sha256": "dafb9b863aed6fbad3b44a70ebd063177767a4ef65992fd9889ece10f085b126",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "d4ad033190dccf33",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FDA-NOVEL-2026": {
+   "source_id": "SRC-FDA-NOVEL-2026",
+   "publisher": "FDA",
+   "title": "Novel Drug Approvals for 2026（表第 48–57 行）",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "doc_type": "web_page",
+   "tier": "official",
+   "published_date": "2026-11-24",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "novel2026.html",
+   "sha256": "64dca5fc793f1c8e2f0f7888553e131e26ed17e4815b430767c1743e83d3196f",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "668c84a2a3bfc1f3",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FDA-WELGEMDA": {
+   "source_id": "SRC-FDA-WELGEMDA",
+   "publisher": "FDA Press Announcement",
+   "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+   "doc_type": "press_release",
+   "tier": "official",
+   "published_date": "2026-11-23",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "fda_welgemda.html",
+   "sha256": "ef84ecc6c9ffbdedcb903bc22b4bc72e35ac2bb162fa25ef6d04c0b1d69cf753",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "b025e210d7b3a91c",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-HEALIO-WELGEMDA": {
+   "source_id": "SRC-HEALIO-WELGEMDA",
+   "publisher": "Healio",
+   "title": "FDA approves Welgemda, first therapy for people with rare type of muscular dystrophy",
+   "url": "https://www.healio.com/news/neurology/20261130/fda-approves-welgemda-first-therapy-for-people-with-rare-type-of-muscular-dystrophy",
+   "doc_type": "news",
+   "tier": "media",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "healio_welgemda.html",
+   "sha256": "416800c9acad65e8a81413d06bd7e986698518799b46b2bb4e25de0fe90b7301",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "d77960a2db838910",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-TEVA-IGALMI": {
+   "source_id": "SRC-TEVA-IGALMI",
+   "publisher": "Teva（公司公告，GLOBE NEWSWIRE）",
+   "title": "U.S. FDA Approves IGALMI as First At-Home Acute Treatment for Agitation…",
+   "url": "https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2026/U-S--FDA-Approves-IGALMI-as-First-At-Home-Acute-Treatment-for-Agitation-Associated-with-Schizophrenia-Schizoaffective-Disorder-or-Bipolar-I-or-II-Disorder-in-Adults/default.aspx",
+   "doc_type": "press_release",
+   "tier": "company",
+   "published_date": "2026-11-16",
+   "published_precision": "day",
+   "published_time": "2026-11-16T08:00:00-05:00",
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "teva.html",
+   "sha256": "e6d1b9657cb77bffca2f08cdda729f3955e0a972a853c99aabed9da3aaeacdf9",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "53e3cb5aa7567e7e",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-HEALIO-IGALMI": {
+   "source_id": "SRC-HEALIO-IGALMI",
+   "publisher": "Healio",
+   "title": "FDA approves Igalmi, first at-home treatment for agitation in schizophrenia, bipolar",
+   "url": "https://www.healio.com/news/psychiatry/20261130/fda-approves-igalmi-first-athome-treatment-for-agitation-in-schizophrenia-bipolar",
+   "doc_type": "news",
+   "tier": "media",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "healio_igalmi.html",
+   "sha256": "d96a076f51b118684805363b0df827b94dba41b9921f792243d997e51ba6a2d1",
+   "locator_hint": "",
+   "note": "",
+   "_hash": "95aea19e22ecb43e",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-24021": {
+   "source_id": "SRC-FR-2026-24021",
+   "publisher": "Federal Register / FDA",
+   "title": "Individualized Human Genome Editing Products… Draft Guidance; Extension of Comment Period (91 FR 76778)",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24021/individualized-human-genome-editing-products-considerations-for-bla-submission-and-postapproval",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-27",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "DATES",
+   "note": "",
+   "_hash": "1e28953b7ee6d8d7",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-23959": {
+   "source_id": "SRC-FR-2026-23959",
+   "publisher": "Federal Register / DEA",
+   "title": "Proposed Adjustments to the Aggregate Production Quotas for 2026 (91 FR 76268)",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23959/proposed-adjustments-to-the-aggregate-production-quotas-for-schedule-i-and-ii-controlled-substances",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-25",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "dea_apq.txt",
+   "sha256": "a84e6e67c8fbe4ac0b8da5d6409514887cb6c7ab846c36925474506f3ea34dbc",
+   "locator_hint": "DATES；91 FR 76270",
+   "note": "",
+   "_hash": "aacaba04f9449006",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-23601": {
+   "source_id": "SRC-FR-2026-23601",
+   "publisher": "Federal Register / CMS",
+   "title": "Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027 (91 FR 74570)",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-19",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "partb2027.txt",
+   "sha256": "0075db843f23711fbbe7256add6aaffb6f79442ee12913dfa3f041bf2954a2f8",
+   "locator_hint": "SUMMARY",
+   "note": "",
+   "_hash": "6b6065dd0c66cbe0",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-24195": {
+   "source_id": "SRC-FR-2026-24195",
+   "publisher": "Federal Register / USPTO",
+   "title": "Grant of Interim Extension of the Term of U.S. Patent No. 7,319,099; Bitopertin (91 FR 77139)",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24195/grant-of-interim-extension-of-the-term-of-us-patent-no-7319099-bitopertin-glyt1-inhibitor-oral",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": "bitopertin_fr.txt",
+   "sha256": "936aa3ab45f2a93587d583151a1b960dd7d4cf1d1140b220564854c817b3d42b",
+   "locator_hint": "SUPPLEMENTARY INFORMATION",
+   "note": "",
+   "_hash": "224e98b23627a07e",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-23429": {
+   "source_id": "SRC-FR-2026-23429",
+   "publisher": "Federal Register / HHS OCR",
+   "title": "HIPAA Privacy Rule: Changes To Support Coordinated Care… (91 FR 74848)",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce",
+   "doc_type": "final_rule",
+   "tier": "official",
+   "published_date": "2026-11-19",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "DATES",
+   "note": "",
+   "_hash": "c69203c07206275d",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-24015": {
+   "source_id": "SRC-FR-2026-24015",
+   "publisher": "Federal Register / FDA",
+   "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
+   "doc_type": "notice",
+   "tier": "official",
+   "published_date": "2026-11-25",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "SUMMARY",
+   "note": "",
+   "_hash": "8cde7d9b06c1649d",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-FR-2026-23461": {
+   "source_id": "SRC-FR-2026-23461",
+   "publisher": "Federal Register / CMS",
+   "title": "Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH) (91 FR 74680)",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious",
+   "doc_type": "proposed_rule",
+   "tier": "official",
+   "published_date": "2026-11-19",
+   "published_precision": "day",
+   "published_time": null,
+   "accessed_at": "2026-12-01T11:53:00-05:00",
+   "verified_opened": true,
+   "local_copy": null,
+   "sha256": null,
+   "locator_hint": "DATES；SUMMARY",
+   "note": "",
+   "_hash": "5c544650b643462e",
+   "_first_run": "RUN-20261201T175416-267edf"
+  },
+  "SRC-PI-2026-24421": {
+   "source_id": "SRC-PI-2026-24421",
+   "publisher": "Federal Register / DEA（Public Inspection）",
+   "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations（Final Rule；Docket DEA-407；RIN 1117-AB40；201 页）",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+   "doc_type": "final_rule_public_inspection",
+   "tier": "official",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": "2026-11-30T16:15:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "备案行 Filed 11/30/2026 4:15 pm ET；DATES（生效 2027-01-01，过渡权限至 2027-08-15）；SUMMARY；V. Summary of Changes from the NPRM；合规日期表",
+   "note": "刊载日 2026-12-02；官方公众查阅备案时间 2026-11-30 16:15 ET，早于 R01 07:00 截止，R01 未收入（当时只把 12/1 08:45 的 PI 当作“晚于截止”排除）。PDF/纯文本已保存。",
+   "sha256": "0dbe921f902f6ae14cf11e64691ff625df5b11f0bfa2cee673dc577445e6aa57",
+   "_hash": "7533d391df9da4c6",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  },
+  "SRC-PI-2026-24421-TXT": {
+   "source_id": "SRC-PI-2026-24421-TXT",
+   "publisher": "Federal Register / DEA（Public Inspection raw text）",
+   "title": "DEA-407 Final Rule raw text（public inspection）",
+   "url": "https://www.federalregister.gov/public-inspection/raw_text/202/624/421.txt",
+   "doc_type": "final_rule_text",
+   "tier": "official",
+   "published_date": "2026-11-30",
+   "published_precision": "day",
+   "published_time": "2026-11-30T16:15:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "与 PDF 同一文件的纯文本",
+   "note": "",
+   "sha256": "8b14e84f0bd20379c1802d763aa75ee3e3986a2168ccbf5947606cce3809ad9d",
+   "_hash": "98b2a808cc628014",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  },
+  "SRC-PI-2026-24392": {
+   "source_id": "SRC-PI-2026-24392",
+   "publisher": "Federal Register / FDA（Public Inspection）",
+   "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry; Availability（Docket FDA-2018-D-3324）",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24392/guidance-recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii",
+   "doc_type": "guidance_draft_notice",
+   "tier": "official",
+   "published_date": "2026-12-01",
+   "published_precision": "day",
+   "published_time": "2026-12-01T08:45:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "Filed 12/1/2026 8:45 am ET；SUMMARY；DATES（评论期为刊载日后 60 天）",
+   "note": "",
+   "sha256": "eeb5aee734d59d51da528cdbfbcefbf3d566f3c7b696f865bc8278f6cb1601ee",
+   "_hash": "268497f3f974b54d",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  },
+  "SRC-PI-2026-24425": {
+   "source_id": "SRC-PI-2026-24425",
+   "publisher": "Federal Register / DEA（Public Inspection）",
+   "title": "Importer of Controlled Substances Application: Mylan Technologies Inc.（Docket DEA-1798）",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24425/importer-manufacturer-or-bulk-manufacturer-of-controlled-substances-application-registration-etc",
+   "doc_type": "notice_of_application",
+   "tier": "official",
+   "published_date": "2026-12-01",
+   "published_precision": "day",
+   "published_time": "2026-12-01T08:45:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "Filed 12/1/2026 8:45 am ET；物质表 Methylphenidate 1724 / Fentanyl 9801 均为 CII；文末“Authorization will not extend to … commercial sale.”",
+   "note": "官网 HTML 标题被截断为同类通知的共用 URL 模式；以 document_number 2026-24425 和 PDF/纯文本为准。",
+   "sha256": "5bff6336f95062a4ad815206afcefa2077d43e46787f784cdb634077195ea0fa",
+   "_hash": "35047c35cf78fbf3",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  },
+  "SRC-PI-2026-24424": {
+   "source_id": "SRC-PI-2026-24424",
+   "publisher": "Federal Register / DEA（Public Inspection）",
+   "title": "Bulk Manufacturer of Controlled Substances Application: Groff NA Hemplex LLC（Docket DEA-1799）",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24424/importer-manufacturer-or-bulk-manufacturer-of-controlled-substances-application-registration-etc",
+   "doc_type": "notice_of_application",
+   "tier": "official",
+   "published_date": "2026-12-01",
+   "published_precision": "day",
+   "published_time": "2026-12-01T08:45:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "Filed 12/1/2026 8:45 am ET；Marihuana Extract 7350 / Marihuana 7360 / Tetrahydrocannabinols 7370，均为 CI，仅供内部使用和注册研究者。",
+   "note": "",
+   "sha256": "e5f2223a49e9022fb25a7660e8232554a5f28ff794b5e3b033687984861be374",
+   "_hash": "1160bdc3301fafaf",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  },
+  "SRC-PI-2026-24391": {
+   "source_id": "SRC-PI-2026-24391",
+   "publisher": "Federal Register / FDA（Public Inspection）",
+   "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density（21 CFR 892；Docket FDA-2026-N-14391）",
+   "url": "https://www.federalregister.gov/public-inspection/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+   "doc_type": "final_order",
+   "tier": "official",
+   "published_date": "2026-12-01",
+   "published_precision": "day",
+   "published_time": "2026-12-01T08:45:00-05:00",
+   "accessed_at": "2026-12-01T12:48:30-05:00",
+   "verified_opened": true,
+   "locator_hint": "Filed 12/1/2026 8:45 am ET；DATES：刊载日生效，但 classification was applicable on April 9, 2024",
+   "note": "",
+   "sha256": "4b64ddcb734e3077a20ebfa07d9eaafbe2156fc3dfb2f6bbf8cdb7ad438f1666",
+   "_hash": "830375912a55c7ee",
+   "_first_run": "RUN-20261201T175416-0900bb"
+  }
+ },
+ "revisions": [
+  {
+   "event_id": "EVT-20261120-CMS-CY2028-MAPD-P2",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "b00f79e2bc95573e",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261123-CMS-IPAY2028-MFP",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "a50bedffdb5909c9",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261125-CMS-MFP-DATAFILE",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "8637196da036fb25",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-202511-CMS-IPAY2027-MFP-EFFECTIVE",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "6df61f5c4cabe8ec",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261119-CMS-PARTB-2027-PREMIUM",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "41508e6ad6c04da1",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261119-CMS-CRUSH-PROPOSED",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "93ffe0e08d8b7f1f",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261127-FDA-OXBRYTA-NDA-WITHDRAWN",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "aa7c36f471a877be",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261130-DUTAH-340B-CONTRACT-PHARMACY",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "b276de4ef0bcdf47",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261118-IN-MEDICAID-340B-PROPOSAL",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "5ebbe74989a5259e",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-202611-NY-MEDICAID-PAD-REIMB",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "0ea1ff2dd02aa6c2",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261104-VA-MEDICAID-PDL-2027",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "dbb3602f31e2c2ff",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261110-KY-MEDICAID-PDL-2027",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "43de511fe5b2afef",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-202611-CO-MEDICAID-PDL-2027",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "48282be9fadd482d",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261123-MS-MEDICAID-PDL-2027",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "b42af2161db0056f",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261123-FDA-AA-PATIENT-LABELING",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "7a40b56d5c26bd1f",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261123-FDA-WILSERDLY-EBC",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "5944465c3ca18d78",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261124-FDA-EKITNA-GIST",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "7f1f5b11f6225947",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261123-FDA-WELGEMDA-LGMD",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "b8000cdb5e7d3d3b",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261116-TEVA-IGALMI-AT-HOME",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "67b177d42cf3d829",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261127-FDA-GENOME-EDITING-COMMENT-EXT",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "3d20dd5b6b121dfe",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261125-DEA-APQ-2026-ADJ",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "b6d867bf53f2c5b2",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261130-USPTO-BITOPERTIN-PTE",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "e0766e57a4a1db03",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261119-HHS-HIPAA-PRIVACY-FINAL",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "d032ed5e62d46717",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261125-FDA-OMOR-GUIDANCE",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "at": "2026-12-01T17:54:16.266Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "88d35e806656e0fa",
+   "note": ""
+  },
+  {
+   "event_id": "UPD-20261125-CMS-CY2028-MAPD-P2-FR",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "17cc7d7bf285b4cc",
+   "note": ""
+  },
+  {
+   "event_id": "DUP-20261120-APPLIEDPOLICY-CY2028",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "dcfa5b57563c0f2d",
+   "note": ""
+  },
+  {
+   "event_id": "DUP-20261123-REUTERS-IPAY2028",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "a1fdb68858bb6383",
+   "note": ""
+  },
+  {
+   "event_id": "DUP-20261130-CHN-UTAH-340B",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "936bb6b94c5d0c83",
+   "note": ""
+  },
+  {
+   "event_id": "DUP-20261130-HEALIO-WELGEMDA",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "cf12075cde3007c0",
+   "note": ""
+  },
+  {
+   "event_id": "DUP-20261130-HEALIO-IGALMI",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "at": "2026-12-01T17:54:16.272Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "0a06a2063ae4225c",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "at": "2026-12-01T17:54:16.316Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "407afad60c0e5bd8",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261201-FDA-HTLV-DRAFT-GUIDANCE",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "at": "2026-12-01T17:54:16.316Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "cc8da2b0d6900b12",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261201-DEA-MYLAN-IMPORT-APP",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "at": "2026-12-01T17:54:16.316Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "2b471a632d49f1e1",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261201-DEA-GROFF-BULK-APP",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "at": "2026-12-01T17:54:16.316Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "5ebad911e379608c",
+   "note": ""
+  },
+  {
+   "event_id": "EVT-20261201-FDA-DEVICE-BMD-CLASS",
+   "rev": 1,
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "at": "2026-12-01T17:54:16.316Z",
+   "change": "created",
+   "fields_changed": [],
+   "content_hash": "c8b39b1668fc4074",
+   "note": ""
+  }
+ ],
+ "runs": [
+  {
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "run_label": "R01 初始研究导入",
+   "collected_at": "2026-12-01T12:20:00-05:00",
+   "started_at": "2026-12-01T17:54:16.266Z",
+   "counts": {
+    "items": 58,
+    "created": 24,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 34,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.266Z",
+   "coverage": {
+    "cutoff": "2026-12-01T07:00:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "checked": [
+     {
+      "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+      "range": "刊载日 2026-11-18 至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "Federal Register Public Inspection（current）",
+      "range": "2026-12-01 备案",
+      "status": "完成（均晚于截止时点，已排除）"
+     },
+     {
+      "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+      "range": "截至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+      "range": "2026 年 11 月全月",
+      "status": "完成"
+     },
+     {
+      "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+      "range": "2026 年 11 月",
+      "status": "部分（只检查了检索线索中出现的州）"
+     },
+     {
+      "source": "法院：D. Utah 340B 判决",
+      "range": "2026-11-30",
+      "status": "完成（媒体托管的判决书副本）"
+     },
+     {
+      "source": "公司公告：Teva；Pfizer（2024 年背景）",
+      "range": "—",
+      "status": "部分"
+     },
+     {
+      "source": "Commercial payer / PBM policy bulletins",
+      "range": "—",
+      "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+     },
+     {
+      "source": "Exchange / Marketplace 药品覆盖",
+      "range": "—",
+      "status": "未覆盖"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "run_label": "R01 追加证据（FR 刊载与重复报道归并）",
+   "collected_at": "2026-12-01T12:25:00-05:00",
+   "started_at": "2026-12-01T17:54:16.272Z",
+   "counts": {
+    "items": 6,
+    "created": 6,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 5,
+    "sources_added": 0,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.272Z",
+   "coverage": {
+    "cutoff": "2026-12-01T07:00:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "checked": [
+     {
+      "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+      "range": "刊载日 2026-11-18 至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "Federal Register Public Inspection（current）",
+      "range": "2026-12-01 备案",
+      "status": "完成（均晚于截止时点，已排除）"
+     },
+     {
+      "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+      "range": "截至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+      "range": "2026 年 11 月全月",
+      "status": "完成"
+     },
+     {
+      "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+      "range": "2026 年 11 月",
+      "status": "部分（只检查了检索线索中出现的州）"
+     },
+     {
+      "source": "法院：D. Utah 340B 判决",
+      "range": "2026-11-30",
+      "status": "完成（媒体托管的判决书副本）"
+     },
+     {
+      "source": "公司公告：Teva；Pfizer（2024 年背景）",
+      "range": "—",
+      "status": "部分"
+     },
+     {
+      "source": "Commercial payer / PBM policy bulletins",
+      "range": "—",
+      "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+     },
+     {
+      "source": "Exchange / Marketplace 药品覆盖",
+      "range": "—",
+      "status": "未覆盖"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "run_label": "R02 验收窗口（07:00–11:30 ET）增量核验",
+   "collected_at": "2026-12-01T12:48:30-05:00",
+   "started_at": "2026-12-01T17:54:16.316Z",
+   "counts": {
+    "items": 11,
+    "created": 5,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 6,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.316Z",
+   "coverage": {
+    "cutoff": "2026-12-01T11:30:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "window_end_partial_until": "2026-12-01T11:30:00-05:00",
+    "prior_cutoff": "2026-12-01T07:00:00-05:00",
+    "checked": [
+     {
+      "source": "Federal Register Public Inspection current / available_on=2026-12-01",
+      "range": "备案时刻对照 07:00–11:30 ET",
+      "status": "完成。12/1 08:45 的药品/器械/DEA 相关文件已纳入或在缺口中说明；11/30 16:15 的 DEA 终版规则（早于 R01 截止但 R01 未收入）作为补录纳入，事件日保留 11/30。"
+     },
+     {
+      "source": "Federal Register 12/1 正式刊载文本",
+      "range": "publication_date=2026-12-01",
+      "status": "完成（45 条）。无 CMS/FDA/DEA 药品支付类终版或拟议规则；其余为会议通知等，因上线时刻不确定且商业意义有限未建事件。"
+     },
+     {
+      "source": "CMS MFP 数据文件 ZIP 与谈判价格页面",
+      "range": "与 R01 快照哈希比对",
+      "status": "完成，文件未变化（跳过模型）。"
+     },
+     {
+      "source": "CMS Newsroom 首页",
+      "range": "与 R01 抓取比对",
+      "status": "完成，未见新稿。press-releases 子页 404。"
+     },
+     {
+      "source": "FDA Press Announcements",
+      "range": "2026 年 11–12 月列表",
+      "status": "完成，最新仍为 11/23，与 R01 一致。"
+     },
+     {
+      "source": "FDA Drug Alerts and Statements",
+      "range": "2026-12-01 抓取",
+      "status": "完成，未见窗口内新的药品警报。"
+     }
+    ],
+    "complete": true
+   }
+  }
+ ],
+ "gaps": {
+  "GAP-01": {
+   "gap_id": "GAP-01",
+   "kind": "excluded_unprovable_cutoff",
+   "item": "UnitedHealthcare Commercial Medical Policy Update Bulletin: December 2026",
+   "url": "https://uhg1-prod.adobecqms.net/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf",
+   "reason": "文件标注 12/01/2026，无法证明在 12/1 07:00 ET 之前已公开（PDF CreationDate 2026-11-30 13:14 EST 只说明文件何时生成，不代表已公开），按规则排除；下一轮可纳入。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-02": {
+   "gap_id": "GAP-02",
+   "kind": "excluded_after_cutoff",
+   "item": "Federal Register 公众查阅文件（2026-12-01 08:45 ET 备案，12/2 刊载；包括 FDA 器械分类、HTLV 检测指南、debarment 等）",
+   "url": "https://www.federalregister.gov/public-inspection/current",
+   "reason": "备案时间 08:45 ET 晚于截止时点 07:00 ET。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-03": {
+   "gap_id": "GAP-03",
+   "kind": "excluded_unprovable_cutoff",
+   "item": "Wisevoter 等网站 2026-12-01 对 Utah 340B 判决的转载",
+   "url": "https://wisevoter.com/world/us/ut/2026/12/01/judge-dismisses-drugmaker-suits-utah-340b-law",
+   "reason": "12/01 的具体发布时间未知，无法证明在截止前；而且属于重复报道。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-04": {
+   "gap_id": "GAP-04",
+   "kind": "source_not_found",
+   "item": "CMS Final Guidance: Manufacturer Effectuation of the MFP in 2028",
+   "url": "https://www.cms.gov/files/document/ipay-2028-effectuation-draft-guidance.pdf",
+   "reason": "FR 2026-23960 脚注 59 称预计 2026 年秋发布；本次没有找到终稿（检索并不穷尽）。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-05": {
+   "gap_id": "GAP-05",
+   "kind": "baseline_unavailable",
+   "item": "MFP 数据文件 11/25 之前的版本",
+   "url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip",
+   "reason": "同一 URL 已被新文件覆盖，无法逐行对比旧基线；改用 As of Date 列判断变更时间。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-06": {
+   "gap_id": "GAP-06",
+   "kind": "format_loss",
+   "item": "Colorado / Kentucky / Mississippi PDL 中用颜色或粗斜体标示的变更",
+   "url": "",
+   "reason": "pdftotext 提取后颜色和字体信息丢失，无法确认哪些行属于本次变更。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-07": {
+   "gap_id": "GAP-07",
+   "kind": "access_blocked",
+   "item": "Reuters 原文（Investing.com 转载）",
+   "url": "https://www.investing.com/news/stock-market-news/us-medicare-says-price-cuts-on-13-more-drugs-will-reduce-spending-by-45-5046673",
+   "reason": "HTTP 403；只记作线索，不作为任何主张的依据。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-08": {
+   "gap_id": "GAP-08",
+   "kind": "coverage_gap",
+   "item": "Commercial/PBM 2027 年处方集排除清单（CVS Caremark、Express Scripts、Optum Rx）以及 Exchange 计划的药品覆盖",
+   "url": "",
+   "reason": "本轮没有系统检索；首页的覆盖范围中已明确标为“未覆盖”。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-09": {
+   "gap_id": "GAP-09",
+   "kind": "coverage_gap",
+   "item": "其余 44 个州的 Medicaid 公告",
+   "url": "",
+   "reason": "只检查了检索线索中出现的 IN、NY、VA、KY、CO、MS 六个州，没有做全州扫描。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-10": {
+   "gap_id": "GAP-10",
+   "kind": "verification_limit",
+   "item": "Utah 判决书的来源",
+   "url": "https://www.courthousenews.com/wp-content/uploads/2026/11/astrazeneca-v-brown-decision-113026.pdf",
+   "reason": "使用的是媒体托管的法院文书副本（带 CM/ECF 页眉），没有从 PACER 下载。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-11": {
+   "gap_id": "GAP-11",
+   "kind": "verified_zero",
+   "item": "CMS Newsroom 11/24–12/01",
+   "url": "https://www.cms.gov/about-cms/contact/newsroom",
+   "reason": "页面上最新的条目是 2026-11-23（13 个药的谈判价格）；窗口内没有新的新闻稿（12/01 11:53 ET 查看）。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-12": {
+   "gap_id": "GAP-12",
+   "kind": "verified_zero",
+   "item": "FDA Press Announcements 11/25–12/01",
+   "url": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
+   "reason": "页面上 2026 年 11 月最新的条目是 11/23；FDA Weekly Update（11/30 08:17 EST）列到 11/24。",
+   "batch_id": "R01-A-research-2026-12-01"
+  },
+  "GAP-R02-01": {
+   "gap_id": "GAP-R02-01",
+   "kind": "time_uncertainty",
+   "item": "UnitedHealthcare Commercial Medical Policy Update Bulletin: December 2026",
+   "url": "https://uhg1-prod.adobecqms.net/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf",
+   "reason": "文件标注 12/01/2026，PDF CreationDate 为 2026-11-30 13:14 EST，只能证明文件生成时间。R01 抓取发生在 12/1 11:51 ET 之后，无法证明在 11:30 截止前已经公开，本快照仍排除。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-02": {
+   "gap_id": "GAP-R02-02",
+   "kind": "time_uncertainty",
+   "item": "12/1 正式刊载的 FR 文件（NIH 会议通知、SAMHSA 实验室名单、ACF 信息征集等）",
+   "reason": "publication_date 为 2026-12-01，但 API 没有给出当天上线的具体时刻。这些条目商业意义有限（会议通知、实验室名单、信息征集），未作为 CI 事件收入。存在“是否在 07:00 前已出现在 API 中”的时间不确定性。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-03": {
+   "gap_id": "GAP-R02-03",
+   "kind": "time_uncertainty",
+   "item": "Wisevoter 等 12/1 对 Utah 340B 判决的转载",
+   "reason": "只有日期、没有可验证的发布时间，不能证明在 11:30 前已公开；即使公开也只是对 11/30 判决的重复报道。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-04": {
+   "gap_id": "GAP-R02-04",
+   "kind": "excluded_low_relevance",
+   "item": "同日 08:45 PI：FDA 日光灯 LED 豁免、个人禁令（Grummel）、临时线圈栓塞器械分类；DEA 对个别执业者的 Decision and Order（Blackstone PA、Kantwill DDS）",
+   "reason": "已打开原文并确认不属于药品准入/定价/报销的商业情报范围（个人执法或非药品器械），故不建主事件。备案时间均在窗口内。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-05": {
+   "gap_id": "GAP-R02-05",
+   "kind": "unchanged_verified",
+   "item": "CMS MFP 数据文件 ZIP",
+   "url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip",
+   "reason": "2026-12-01 12:48 ET 再次下载，SHA-256 与 R01 快照完全相同（70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced），按规则跳过模型复读。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-06": {
+   "gap_id": "GAP-R02-06",
+   "kind": "unchanged_verified",
+   "item": "FDA Press Announcements 列表",
+   "url": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
+   "reason": "页面外壳 HTML 哈希因动态片段变化，但 2026 年 11 月新闻稿标题列表与 R01 完全一致，最新仍为 11/23（Welgemda、Wilserdly）。窗口内没有新的 FDA 新闻稿。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-07": {
+   "gap_id": "GAP-R02-07",
+   "kind": "unchanged_verified",
+   "item": "CMS Newsroom 首页",
+   "url": "https://www.cms.gov/newsroom",
+   "reason": "页面大小与 R01 抓取同为 47,865 字节，抽出的新闻链接集合相同。CMS press-releases 栏目本次返回 404，故无法用该子页做独立核对。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-08": {
+   "gap_id": "GAP-R02-08",
+   "kind": "still_open",
+   "item": "CMS Final Guidance: Manufacturer Effectuation of the MFP in 2028（R01 GAP-04）",
+   "reason": "本窗口仍未检索到终稿。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-09": {
+   "gap_id": "GAP-R02-09",
+   "kind": "coverage",
+   "item": "Commercial/PBM 处方集与 Exchange 药品覆盖；其余 44 个州 Medicaid",
+   "reason": "本窗口没有扩大覆盖。UHC 公告因时间不确定继续排除。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  },
+  "GAP-R02-10": {
+   "gap_id": "GAP-R02-10",
+   "kind": "source_unavailable",
+   "item": "CMS Newsroom press-releases 与 media-release-database 子页、CMS RSS、部分 FDA weekly URL",
+   "reason": "HTTP 404。已用 Newsroom 首页和 FDA Press Announcements 主列表替代核对。",
+   "batch_id": "R02-A-window-2026-12-01-1130"
+  }
+ },
+ "coverage_by_batch": {
+  "R01-A-research-2026-12-01": {
+   "cutoff": "2026-12-01T07:00:00-05:00",
+   "window_start": "2026-11-25",
+   "window_end": "2026-12-01",
+   "window_end_partial": true,
+   "checked": [
+    {
+     "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+     "range": "刊载日 2026-11-18 至 2026-12-01",
+     "status": "完成"
+    },
+    {
+     "source": "Federal Register Public Inspection（current）",
+     "range": "2026-12-01 备案",
+     "status": "完成（均晚于截止时点，已排除）"
+    },
+    {
+     "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+     "range": "截至 2026-12-01",
+     "status": "完成"
+    },
+    {
+     "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+     "range": "2026 年 11 月全月",
+     "status": "完成"
+    },
+    {
+     "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+     "range": "2026 年 11 月",
+     "status": "部分（只检查了检索线索中出现的州）"
+    },
+    {
+     "source": "法院：D. Utah 340B 判决",
+     "range": "2026-11-30",
+     "status": "完成（媒体托管的判决书副本）"
+    },
+    {
+     "source": "公司公告：Teva；Pfizer（2024 年背景）",
+     "range": "—",
+     "status": "部分"
+    },
+    {
+     "source": "Commercial payer / PBM policy bulletins",
+     "range": "—",
+     "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+    },
+    {
+     "source": "Exchange / Marketplace 药品覆盖",
+     "range": "—",
+     "status": "未覆盖"
+    }
+   ],
+   "complete": true
+  },
+  "R01-B-evidence-2026-12-01": {
+   "cutoff": "2026-12-01T07:00:00-05:00",
+   "window_start": "2026-11-25",
+   "window_end": "2026-12-01",
+   "window_end_partial": true,
+   "checked": [
+    {
+     "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+     "range": "刊载日 2026-11-18 至 2026-12-01",
+     "status": "完成"
+    },
+    {
+     "source": "Federal Register Public Inspection（current）",
+     "range": "2026-12-01 备案",
+     "status": "完成（均晚于截止时点，已排除）"
+    },
+    {
+     "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+     "range": "截至 2026-12-01",
+     "status": "完成"
+    },
+    {
+     "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+     "range": "2026 年 11 月全月",
+     "status": "完成"
+    },
+    {
+     "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+     "range": "2026 年 11 月",
+     "status": "部分（只检查了检索线索中出现的州）"
+    },
+    {
+     "source": "法院：D. Utah 340B 判决",
+     "range": "2026-11-30",
+     "status": "完成（媒体托管的判决书副本）"
+    },
+    {
+     "source": "公司公告：Teva；Pfizer（2024 年背景）",
+     "range": "—",
+     "status": "部分"
+    },
+    {
+     "source": "Commercial payer / PBM policy bulletins",
+     "range": "—",
+     "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+    },
+    {
+     "source": "Exchange / Marketplace 药品覆盖",
+     "range": "—",
+     "status": "未覆盖"
+    }
+   ],
+   "complete": true
+  },
+  "R02-A-window-2026-12-01-1130": {
+   "cutoff": "2026-12-01T11:30:00-05:00",
+   "window_start": "2026-11-25",
+   "window_end": "2026-12-01",
+   "window_end_partial": true,
+   "window_end_partial_until": "2026-12-01T11:30:00-05:00",
+   "prior_cutoff": "2026-12-01T07:00:00-05:00",
+   "checked": [
+    {
+     "source": "Federal Register Public Inspection current / available_on=2026-12-01",
+     "range": "备案时刻对照 07:00–11:30 ET",
+     "status": "完成。12/1 08:45 的药品/器械/DEA 相关文件已纳入或在缺口中说明；11/30 16:15 的 DEA 终版规则（早于 R01 截止但 R01 未收入）作为补录纳入，事件日保留 11/30。"
+    },
+    {
+     "source": "Federal Register 12/1 正式刊载文本",
+     "range": "publication_date=2026-12-01",
+     "status": "完成（45 条）。无 CMS/FDA/DEA 药品支付类终版或拟议规则；其余为会议通知等，因上线时刻不确定且商业意义有限未建事件。"
+    },
+    {
+     "source": "CMS MFP 数据文件 ZIP 与谈判价格页面",
+     "range": "与 R01 快照哈希比对",
+     "status": "完成，文件未变化（跳过模型）。"
+    },
+    {
+     "source": "CMS Newsroom 首页",
+     "range": "与 R01 抓取比对",
+     "status": "完成，未见新稿。press-releases 子页 404。"
+    },
+    {
+     "source": "FDA Press Announcements",
+     "range": "2026 年 11–12 月列表",
+     "status": "完成，最新仍为 11/23，与 R01 一致。"
+    },
+    {
+     "source": "FDA Drug Alerts and Statements",
+     "range": "2026-12-01 抓取",
+     "status": "完成，未见窗口内新的药品警报。"
+    }
+   ],
+   "complete": true
+  }
+ }
+}

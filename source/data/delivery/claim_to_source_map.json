@@ -1,0 +1,61 @@
+{
+  "cutoff": "2026-12-01T14:45:00-05:00",
+  "claims": [
+    {
+      "claim": "UHC December 2026 Medical Benefit Specialty Medication Update Bulletin：自 2027-01-01 起，Commercial 与 IFP 中 Filkri (Q5172) 为非首选（须先用 Nivestym 或 Zarxio）；Opdualag (J9298) 对皮肤黑色素瘤为非首选（须先用 Keytruda / Keytruda Qlex / Opdivo / Opdivo Qvantig / Opdivo+Yervoy）；Vegzelma (Q5129) 对全部肿瘤适应证为首选。IFP Site of Care 扩展生效 2027-03-01。",
+      "event_id": "EVT-20261201-UHC-SDUB-DEC2026",
+      "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2",
+      "locator": "PDF 第 2 页（Filkri/Opdualag/Vegzelma）；第 3–4 页（IFP Site of Care，2027-03-01）",
+      "old_version": "未找到 2026 年 11 月同系列公告 PDF，无法做页级旧版对照；以本公告自身的 Status/Effective 列为准。",
+      "verification": "打开 PDF 正文，非仅 HTTP 200",
+      "dates": {
+        "announcement": "2026-12-01（新闻页 December 01, 2026）",
+        "earliest_provable_public": "2026-11-20 10:57:17 ET（HTTP Last-Modified 15:57:17 GMT）",
+        "event": "2026-12-01（按公告标注，不按入库时间）",
+        "effective": "2027-01-01（上述首选/步进）；2027-03-01（IFP Site of Care）",
+        "first_ingest": "2026-12-01 约 14:45 ET（R03）"
+      }
+    },
+    {
+      "claim": "UHC Commercial December 2026 Medical Policy Update Bulletin Quick View 将 Leqvio 标为 Revised，生效 2027-01-01；Quick View 未给出临床标准全文，不能从本页推出具体准入条件。",
+      "event_id": "EVT-20261201-UHC-COMM-MPUB-DEC2026",
+      "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf#page=2",
+      "locator": "Quick View 第 2 页 Leqvio 行：Status=Revised，Effective Date=Jan. 1, 2027",
+      "old_version": "本公告为月度快报，未附上期全文；不以聊天转述为来源。",
+      "verification": "打开 PDF 正文",
+      "dates": {
+        "announcement": "2026-12-01",
+        "earliest_provable_public": "2026-11-30 14:16:45 ET（Last-Modified 19:16:45 GMT）",
+        "event": "2026-12-01",
+        "effective": "2027-01-01（Leqvio Revised）；部分医疗政策 2026-12-01（如 MRI/CT Site of Service Retired）",
+        "first_ingest": "2026-12-01 约 14:45 ET（R03，旧事补录）"
+      }
+    },
+    {
+      "claim": "DEA Special Registration 终规：2027-01-01 生效；21 CFR 1307.42 临时权限至 2027-08-15 当日结束；未采用 NPRM 的 nationwide PDMP。",
+      "event_id": "EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+      "source_url": "https://public-inspection.federalregister.gov/2026-24421.pdf#page=1",
+      "locator": "PDF 第 1 页 DATES；第 2 页合规表与 1307.43；第 3 页 PDMP",
+      "old_version": "https://www.federalregister.gov/documents/2025/01/17/2025-01099/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations#p-197",
+      "verification": "打开 PDF 与 NPRM HTML 锚点正文；R03 维持 R02 判断",
+      "dates": {
+        "announcement": "公众查阅稿可见于 2026-11-30",
+        "earliest_provable_public": "PDF Last-Modified 2026-11-30 21:15:08 GMT",
+        "event": "2026-11-30",
+        "effective": "2027-01-01；临时权限至 2027-08-15",
+        "first_ingest": "R02（11:30 ET 批次）"
+      }
+    },
+    {
+      "claim": "CMS MFP 数据文件（20261125）Eliquis 30 DES：2026 $231.00、2027 $237.25、2028 $245.23；Farxiga/Januvia/Janumet/Ofev/Pomalyst 标注 deselected，MFP End Date 2027-12-31。",
+      "event_id": "existing MFP events from R01/R02",
+      "source_url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip",
+      "locator": "CSV CMS_Negotiation_Program_Selected_Drug_List_and_Maximum_Fair_Price_Data_File_20261125.csv 对应行",
+      "verification": "SHA-256 未变 70b90c5d…aa62fced，跳过模型复读；仍打开 CSV 行复核。判断维持。",
+      "dates": {
+        "file_date": "20261125",
+        "hash_check_at": "2026-12-01 14:38 ET"
+      }
+    }
+  ]
+}

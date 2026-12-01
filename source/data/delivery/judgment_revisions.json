@@ -1,0 +1,23 @@
+[
+  {
+    "item": "UnitedHealthcare Commercial Medical Policy Update Bulletin: December 2026",
+    "r02_judgment": "排除在正式事件之外（GAP-R02-01 / GAP-01）。理由：文件标注 12/01/2026，PDF CreationDate 为 2026-11-30 13:14 EST，只能证明生成时间；R01 下载发生在 12/1 11:51 ET 之后，无法证明在 11:30 截止前已经公开。",
+    "reason_for_change": "R03 从 UHCprovider.com 官方路径重新取得同一 PDF，并读取 HTTP Last-Modified。该时间戳为 2026-11-30 19:16:45 GMT（14:16:45 ET），早于 R02 11:30 截止。CreationDate 仍只作辅助，不单独当作公开时间。",
+    "new_evidence": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf 的响应头 Last-Modified: Mon, 30 Nov 2026 19:16:45 GMT；新闻页 https://www.uhcprovider.com/en/resource-library/news/2026/mpub-updates-dec-2026.html 标注 December 01, 2026。",
+    "new_judgment": "纳入正式事件，记为旧事补录。公告日=2026-12-01；最早可证明公开时间=2026-11-30 14:16:45 ET；首次收录=R03 约 14:45 ET。"
+  },
+  {
+    "item": "DEA Special Registration 终规的生效日、临时权限截止日与 PDMP 范围",
+    "r02_judgment": "2027-01-01 生效；21 CFR 1307.42 临时权限至 2027-08-15；未采用 NPRM 的 nationwide PDMP，改为患者所在州、开方人所在州、互惠州及可能配方面。",
+    "reason_for_change": "无实质改动。R03 重新打开 PDF 正文复核。",
+    "new_evidence": "https://public-inspection.federalregister.gov/2026-24421.pdf#page=1（DATES）；#page=2（合规表与 1307.43）；#page=3（PDMP）。旧版对照 NPRM #p-197。",
+    "new_judgment": "维持 R02 判断。"
+  },
+  {
+    "item": "MFP 数据文件中 Eliquis 30 天价格与 Farxiga 等 deselect 仍适用至 2027-12-31",
+    "r02_judgment": "Eliquis 30 DES：2026 年 $231.00、2027 年 $237.25、2028 年 $245.23；Farxiga、Januvia、Janumet、Ofev、Pomalyst 虽标注 deselected，MFP End Date 为 2027-12-31。",
+    "reason_for_change": "无实质改动。文件哈希未变，但仍打开 CSV 行复核，不只依赖哈希。",
+    "new_evidence": "CMS_Negotiation_Program_Selected_Drug_List_and_Maximum_Fair_Price_Data_File_20261125.csv 中 IPAY=2026、ELIQUIS 行的 Single MFP per 30 DES / MFP Effective Date；FARXIGA 等行 Remarks=“NDC deselected … end date of 12/31/2027”。",
+    "new_judgment": "维持 R02 判断。文件未变化，模型复读已跳过。"
+  }
+]

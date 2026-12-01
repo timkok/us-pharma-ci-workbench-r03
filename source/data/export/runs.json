@@ -1,0 +1,384 @@
+{
+ "status": {
+  "last_run": {
+   "run_id": "RUN-20261201T194524-b3caa5",
+   "batch_id": "R03-A-update-2026-12-01-1445",
+   "at": "2026-12-01T19:45:24.463Z",
+   "status": "success",
+   "counts": {
+    "items": 12,
+    "created": 0,
+    "updated": 0,
+    "unchanged": 5,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 0,
+    "failed": 0
+   }
+  },
+  "last_full_success": {
+   "run_id": "RUN-20261201T194524-b3caa5",
+   "batch_id": "R03-A-update-2026-12-01-1445",
+   "at": "2026-12-01T19:45:24.463Z"
+  },
+  "last_full_coverage": {
+   "cutoff": "2026-12-01T14:45:00-05:00",
+   "window_start": "2026-11-25",
+   "window_end": "2026-12-01",
+   "window_end_partial": true
+  },
+  "outstanding_failures": [],
+  "record_counts": {
+   "masters": 33,
+   "updates": 1,
+   "duplicates": 5,
+   "sources": 47,
+   "revisions": 40,
+   "runs": 5,
+   "gaps": 29
+  }
+ },
+ "runs": [
+  {
+   "run_id": "RUN-20261201T175416-267edf",
+   "batch_id": "R01-A-research-2026-12-01",
+   "run_label": "R01 初始研究导入",
+   "collected_at": "2026-12-01T12:20:00-05:00",
+   "started_at": "2026-12-01T17:54:16.266Z",
+   "counts": {
+    "items": 58,
+    "created": 24,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 34,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.266Z",
+   "coverage": {
+    "cutoff": "2026-12-01T07:00:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "checked": [
+     {
+      "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+      "range": "刊载日 2026-11-18 至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "Federal Register Public Inspection（current）",
+      "range": "2026-12-01 备案",
+      "status": "完成（均晚于截止时点，已排除）"
+     },
+     {
+      "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+      "range": "截至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+      "range": "2026 年 11 月全月",
+      "status": "完成"
+     },
+     {
+      "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+      "range": "2026 年 11 月",
+      "status": "部分（只检查了检索线索中出现的州）"
+     },
+     {
+      "source": "法院：D. Utah 340B 判决",
+      "range": "2026-11-30",
+      "status": "完成（媒体托管的判决书副本）"
+     },
+     {
+      "source": "公司公告：Teva；Pfizer（2024 年背景）",
+      "range": "—",
+      "status": "部分"
+     },
+     {
+      "source": "Commercial payer / PBM policy bulletins",
+      "range": "—",
+      "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+     },
+     {
+      "source": "Exchange / Marketplace 药品覆盖",
+      "range": "—",
+      "status": "未覆盖"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T175416-3b1014",
+   "batch_id": "R01-B-evidence-2026-12-01",
+   "run_label": "R01 追加证据（FR 刊载与重复报道归并）",
+   "collected_at": "2026-12-01T12:25:00-05:00",
+   "started_at": "2026-12-01T17:54:16.272Z",
+   "counts": {
+    "items": 6,
+    "created": 6,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 5,
+    "sources_added": 0,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.272Z",
+   "coverage": {
+    "cutoff": "2026-12-01T07:00:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "checked": [
+     {
+      "source": "Federal Register API（按 CMS / FDA / HHS 机构筛选，并用 drug / pharmaceutical / 340B / Medicaid 关键词检索）",
+      "range": "刊载日 2026-11-18 至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "Federal Register Public Inspection（current）",
+      "range": "2026-12-01 备案",
+      "status": "完成（均晚于截止时点，已排除）"
+     },
+     {
+      "source": "CMS Newsroom、Negotiation Program 页面与数据文件",
+      "range": "截至 2026-12-01",
+      "status": "完成"
+     },
+     {
+      "source": "FDA Press Announcements、Novel Drug Approvals 2026、Oncology approvals、Drug Alerts、Weekly Update",
+      "range": "2026 年 11 月全月",
+      "status": "完成"
+     },
+     {
+      "source": "州 Medicaid：IN、NY、VA、KY、CO、MS",
+      "range": "2026 年 11 月",
+      "status": "部分（只检查了检索线索中出现的州）"
+     },
+     {
+      "source": "法院：D. Utah 340B 判决",
+      "range": "2026-11-30",
+      "status": "完成（媒体托管的判决书副本）"
+     },
+     {
+      "source": "公司公告：Teva；Pfizer（2024 年背景）",
+      "range": "—",
+      "status": "部分"
+     },
+     {
+      "source": "Commercial payer / PBM policy bulletins",
+      "range": "—",
+      "status": "未覆盖（UHC 12 月公告因无法证明公开时间而排除）"
+     },
+     {
+      "source": "Exchange / Marketplace 药品覆盖",
+      "range": "—",
+      "status": "未覆盖"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T175416-0900bb",
+   "batch_id": "R02-A-window-2026-12-01-1130",
+   "run_label": "R02 验收窗口（07:00–11:30 ET）增量核验",
+   "collected_at": "2026-12-01T12:48:30-05:00",
+   "started_at": "2026-12-01T17:54:16.316Z",
+   "counts": {
+    "items": 11,
+    "created": 5,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 6,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T17:54:16.316Z",
+   "coverage": {
+    "cutoff": "2026-12-01T11:30:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "window_end_partial_until": "2026-12-01T11:30:00-05:00",
+    "prior_cutoff": "2026-12-01T07:00:00-05:00",
+    "checked": [
+     {
+      "source": "Federal Register Public Inspection current / available_on=2026-12-01",
+      "range": "备案时刻对照 07:00–11:30 ET",
+      "status": "完成。12/1 08:45 的药品/器械/DEA 相关文件已纳入或在缺口中说明；11/30 16:15 的 DEA 终版规则（早于 R01 截止但 R01 未收入）作为补录纳入，事件日保留 11/30。"
+     },
+     {
+      "source": "Federal Register 12/1 正式刊载文本",
+      "range": "publication_date=2026-12-01",
+      "status": "完成（45 条）。无 CMS/FDA/DEA 药品支付类终版或拟议规则；其余为会议通知等，因上线时刻不确定且商业意义有限未建事件。"
+     },
+     {
+      "source": "CMS MFP 数据文件 ZIP 与谈判价格页面",
+      "range": "与 R01 快照哈希比对",
+      "status": "完成，文件未变化（跳过模型）。"
+     },
+     {
+      "source": "CMS Newsroom 首页",
+      "range": "与 R01 抓取比对",
+      "status": "完成，未见新稿。press-releases 子页 404。"
+     },
+     {
+      "source": "FDA Press Announcements",
+      "range": "2026 年 11–12 月列表",
+      "status": "完成，最新仍为 11/23，与 R01 一致。"
+     },
+     {
+      "source": "FDA Drug Alerts and Statements",
+      "range": "2026-12-01 抓取",
+      "status": "完成，未见窗口内新的药品警报。"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T194359-0ffe53",
+   "batch_id": "R03-A-update-2026-12-01-1445",
+   "run_label": "R03 incremental from R02 11:30 ET cutoff to actual 14:45 ET cutoff",
+   "collected_at": "2026-12-01T14:40:00-05:00",
+   "started_at": "2026-12-01T19:43:59.143Z",
+   "counts": {
+    "items": 12,
+    "created": 4,
+    "updated": 0,
+    "unchanged": 0,
+    "evidence_appended": 1,
+    "duplicates_linked": 0,
+    "sources_added": 7,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T19:43:59.143Z",
+   "coverage": {
+    "cutoff": "2026-12-01T14:45:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "window_end_partial_until": "2026-12-01T14:45:00-05:00",
+    "prior_cutoff": "2026-12-01T11:30:00-05:00",
+    "checked": [
+     {
+      "source": "CMS MFP 数据文件 ZIP",
+      "range": "对照 R01/R02 哈希 70b90c5d…aa62fced",
+      "status": "完成。2026-12-01 14:38 ET 再下载，哈希完全相同，跳过模型复读；同时确认索引/URL 仍为同一文件，无新公告替代。"
+     },
+     {
+      "source": "CMS Newsroom 首页与 MFP 谈判价格页",
+      "range": "与 R02 对照",
+      "status": "完成。Newsroom 大小仍为 47,865 字节。未见新稿。"
+     },
+     {
+      "source": "FDA Press Announcements",
+      "range": "标题列表",
+      "status": "完成。最新仍为 2026-11-23。"
+     },
+     {
+      "source": "Federal Register Public Inspection current",
+      "range": "filed_at 对照 11:30 之后",
+      "status": "完成。药品/器械相关仍为 R02 已处理的 11/30 16:15 与 12/1 08:45 文件；11:15 新备案为总统文件与会议通知，未建事件。"
+     },
+     {
+      "source": "FR CMS/FDA/DEA 近 7 日 documents API",
+      "range": "publication_date>=2026-11-25",
+      "status": "完成。无新的药品支付规则。DEA 终规仍未正式刊载（publication_date 2026-12-02）。"
+     },
+     {
+      "source": "UHCprovider.com 官方 12 月公告（从 policies-protocols 公共页自行发现，不用聊天中的转述）",
+      "range": "新闻页 + Commercial/Exchange/MA/SDUB PDF 正文",
+      "status": "完成并打开 PDF 正文。按 HTTP Last-Modified 记录最早可证明公开时间；作为旧事补录纳入。"
+     },
+     {
+      "source": "DEA 终规公众查阅 PDF 与 2025-01-17 NPRM 正文",
+      "range": "复核 R02 两条高影响判断之一",
+      "status": "完成。打开 PDF 第 1–3、19–20 页与 NPRM #p-197，判断不变。"
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "run_id": "RUN-20261201T194524-b3caa5",
+   "batch_id": "R03-A-update-2026-12-01-1445",
+   "run_label": "R03 incremental from R02 11:30 ET cutoff to actual 14:45 ET cutoff",
+   "collected_at": "2026-12-01T14:40:00-05:00",
+   "started_at": "2026-12-01T19:45:24.463Z",
+   "counts": {
+    "items": 12,
+    "created": 0,
+    "updated": 0,
+    "unchanged": 5,
+    "evidence_appended": 0,
+    "duplicates_linked": 0,
+    "sources_added": 0,
+    "failed": 0
+   },
+   "errors": [],
+   "status": "success",
+   "finished_at": "2026-12-01T19:45:24.463Z",
+   "coverage": {
+    "cutoff": "2026-12-01T14:45:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true,
+    "window_end_partial_until": "2026-12-01T14:45:00-05:00",
+    "prior_cutoff": "2026-12-01T11:30:00-05:00",
+    "checked": [
+     {
+      "source": "CMS MFP 数据文件 ZIP",
+      "range": "对照 R01/R02 哈希 70b90c5d…aa62fced",
+      "status": "完成。2026-12-01 14:38 ET 再下载，哈希完全相同，跳过模型复读；同时确认索引/URL 仍为同一文件，无新公告替代。"
+     },
+     {
+      "source": "CMS Newsroom 首页与 MFP 谈判价格页",
+      "range": "与 R02 对照",
+      "status": "完成。Newsroom 大小仍为 47,865 字节。未见新稿。"
+     },
+     {
+      "source": "FDA Press Announcements",
+      "range": "标题列表",
+      "status": "完成。最新仍为 2026-11-23。"
+     },
+     {
+      "source": "Federal Register Public Inspection current",
+      "range": "filed_at 对照 11:30 之后",
+      "status": "完成。药品/器械相关仍为 R02 已处理的 11/30 16:15 与 12/1 08:45 文件；11:15 新备案为总统文件与会议通知，未建事件。"
+     },
+     {
+      "source": "FR CMS/FDA/DEA 近 7 日 documents API",
+      "range": "publication_date>=2026-11-25",
+      "status": "完成。无新的药品支付规则。DEA 终规仍未正式刊载（publication_date 2026-12-02）。"
+     },
+     {
+      "source": "UHCprovider.com 官方 12 月公告（从 policies-protocols 公共页自行发现，不用聊天中的转述）",
+      "range": "新闻页 + Commercial/Exchange/MA/SDUB PDF 正文",
+      "status": "完成并打开 PDF 正文。按 HTTP Last-Modified 记录最早可证明公开时间；作为旧事补录纳入。"
+     },
+     {
+      "source": "DEA 终规公众查阅 PDF 与 2025-01-17 NPRM 正文",
+      "range": "复核 R02 两条高影响判断之一",
+      "status": "完成。打开 PDF 第 1–3、19–20 页与 NPRM #p-197，判断不变。"
+     }
+    ],
+    "complete": true
+   }
+  }
+ ]
+}

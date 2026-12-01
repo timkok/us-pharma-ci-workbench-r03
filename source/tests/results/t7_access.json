@@ -1,0 +1,7 @@
+[
+ {"test":"⑦a 部署成功","input":"WriteCanvas 写入私密 Page（单文件 .canvas.tsx，数据内嵌）","expected":"类型检查通过并返回 URL","actual":"已保存；URL https://cursor.com/canvas/store-69aa3252-62cf-477b-9b4e-cf6a22003e44/9df96543-e822-41d1-96c9-6599c8820724（2026-12-01 12:25 ET）","status":"PASS"},
+ {"test":"⑦b 访问范围","input":"ListCanvases 读取该 Page 的 sharing 字段","expected":"private（只有所有者可打开）","actual":"sharing: private (only its owner can open it)","status":"PASS"},
+ {"test":"⑦c 未授权访问被拦截","input":"无登录态 curl -L 访问 Page URL","expected":"不返回页面内容，跳转登录","actual":"5 次跳转后到 authenticator.cursor.sh 登录页，HTTP 403（Just a moment… 质询页）；响应中 0 处页面内容（标题/Eliquis/事件 ID 均未出现）","status":"PASS"},
+ {"test":"⑦d 所有者在浏览器中打开","input":"所有者账号在 Grok Bot 应用中打开 Page","expected":"可以打开并交互","actual":"未测：执行环境没有所有者的浏览器登录态。旁证：所有者的 Library（ListCanvases）中能列出该 Page，WriteCanvas 编译通过。需所有者点开链接确认一次。","status":"NOT RUN（环境限制）"},
+ {"test":"⑦e 另一个已登录但未获授权的账号","input":"其他 Cursor 账号打开 URL","expected":"被拒绝","actual":"未测：没有第二个账号可用。平台规则：private Page 只有所有者能打开；本次没有修改任何共享设置。","status":"NOT RUN（环境限制）"}
+]

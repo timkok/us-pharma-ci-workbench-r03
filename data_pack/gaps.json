@@ -1,0 +1,30 @@
+{
+  "cutoff": "2026-12-01T14:45:00-05:00",
+  "last_full_check": "2026-12-01 14:45 ET（本轮监视与收录通道均成功时）",
+  "items": [
+    {
+      "id": "GAP-R03-01",
+      "gap": "UHC Commercial/Exchange 等 Quick View 将 Leqvio 等药品政策标为 Revised，但未给出临床标准全文。",
+      "affects": "无法判断具体 prior auth / 临床路径是否变化，不能据此调整准入或销售假设。",
+      "next": "查找对应完整医疗政策 PDF 或政策库条目，核对适用计划与生效页。"
+    },
+    {
+      "id": "GAP-R03-02",
+      "gap": "UHC MA December bulletin 将 Medications/Drugs (Outpatient/Part B) 标为 Revised，生效 2026-12-01，Quick View 无药品清单。",
+      "affects": "无法判断哪只 Part B 药物当日条件变化。",
+      "next": "打开该条完整 MA 政策，而不仅是月度快报。"
+    },
+    {
+      "id": "GAP-R03-03",
+      "gap": "未找到 2026 年 11 月同系列 SDUB PDF，无法做页级旧版对照。",
+      "affects": "只能依据本月公告的 Status/Effective 列描述变化，不能展示上期原文删改。",
+      "next": "UHC 往期 sdub 档案页。"
+    },
+    {
+      "id": "GAP-R02-carry",
+      "gap": "MFP 2028 effectuation 终稿仍未找到；其他 PBM（CVS/ESI/Cigna 等）本轮仍未系统覆盖。",
+      "affects": "竞品计划对照与 2028 执行细节不确定。",
+      "next": "CMS 指导页与各 PBM 公开公报。"
+    }
+  ]
+}

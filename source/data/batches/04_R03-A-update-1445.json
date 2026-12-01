@@ -1,0 +1,850 @@
+{
+ "batch_id": "R03-A-update-2026-12-01-1445",
+ "run_label": "R03 incremental from R02 11:30 ET cutoff to actual 14:45 ET cutoff",
+ "collected_at": "2026-12-01T14:40:00-05:00",
+ "coverage": {
+  "cutoff": "2026-12-01T14:45:00-05:00",
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-01",
+  "window_end_partial": true,
+  "window_end_partial_until": "2026-12-01T14:45:00-05:00",
+  "prior_cutoff": "2026-12-01T11:30:00-05:00",
+  "checked": [
+   {
+    "source": "CMS MFP 数据文件 ZIP",
+    "range": "对照 R01/R02 哈希 70b90c5d…aa62fced",
+    "status": "完成。2026-12-01 14:38 ET 再下载，哈希完全相同，跳过模型复读；同时确认索引/URL 仍为同一文件，无新公告替代。"
+   },
+   {
+    "source": "CMS Newsroom 首页与 MFP 谈判价格页",
+    "range": "与 R02 对照",
+    "status": "完成。Newsroom 大小仍为 47,865 字节。未见新稿。"
+   },
+   {
+    "source": "FDA Press Announcements",
+    "range": "标题列表",
+    "status": "完成。最新仍为 2026-11-23。"
+   },
+   {
+    "source": "Federal Register Public Inspection current",
+    "range": "filed_at 对照 11:30 之后",
+    "status": "完成。药品/器械相关仍为 R02 已处理的 11/30 16:15 与 12/1 08:45 文件；11:15 新备案为总统文件与会议通知，未建事件。"
+   },
+   {
+    "source": "FR CMS/FDA/DEA 近 7 日 documents API",
+    "range": "publication_date>=2026-11-25",
+    "status": "完成。无新的药品支付规则。DEA 终规仍未正式刊载（publication_date 2026-12-02）。"
+   },
+   {
+    "source": "UHCprovider.com 官方 12 月公告（从 policies-protocols 公共页自行发现，不用聊天中的转述）",
+    "range": "新闻页 + Commercial/Exchange/MA/SDUB PDF 正文",
+    "status": "完成并打开 PDF 正文。按 HTTP Last-Modified 记录最早可证明公开时间；作为旧事补录纳入。"
+   },
+   {
+    "source": "DEA 终规公众查阅 PDF 与 2025-01-17 NPRM 正文",
+    "range": "复核 R02 两条高影响判断之一",
+    "status": "完成。打开 PDF 第 1–3、19–20 页与 NPRM #p-197，判断不变。"
+   }
+  ]
+ },
+ "items": [
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-UHC-MPUB-LANDING-2026-12",
+    "publisher": "UnitedHealthcare（官方 UHCprovider.com）",
+    "title": "Medical Policy Updates: December 2026（新闻页，标注 December 01, 2026）",
+    "url": "https://www.uhcprovider.com/en/resource-library/news/2026/mpub-updates-dec-2026.html",
+    "doc_type": "payer_news",
+    "tier": "official",
+    "published_date": "2026-12-01",
+    "published_precision": "day",
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "页标题 “Medical Policy Updates: December 2026”；正文日期 “December 01, 2026”；下列各业务线公告 PDF 链接。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-UHC-COMM-MPUB-2026-12",
+    "publisher": "UnitedHealthcare（官方 UHCprovider.com）",
+    "title": "UnitedHealthcare Commercial Medical Policy Update Bulletin: December 2026（Quick View，3 页）",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf",
+    "doc_type": "payer_bulletin",
+    "tier": "official",
+    "published_date": "2026-12-01",
+    "published_precision": "day",
+    "published_time": null,
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "封面标题标注 12/01/2026；第 1 页 Take Note 与 Medical Policy Updates 表；第 2 页 Medical Benefit Drug Policy Updates 表（含 Revised/New 及生效日）；第 3 页分类定义（Revised=已改临床标准，Updated=未改临床标准）。HTTP Last-Modified: 2026-11-30 19:16:45 GMT（14:16:45 ET）。",
+    "note": "最早可证明公开时间取该 PDF 的 HTTP Last-Modified（2026-11-30 14:16:45 ET），早于 R02 11:30 截止。公告日按官网新闻页 “December 01, 2026”。PDF CreationDate 为 2026-11-30 13:14 EST，只说明文件生成，不单独作为公开时间。此为 Quick View，不含各政策临床标准全文。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-UHC-SDUB-2026-12",
+    "publisher": "UnitedHealthcare（官方 UHCprovider.com）",
+    "title": "Medical Benefit Specialty Medication Update Bulletin: December 2026（4 页）",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf",
+    "doc_type": "payer_bulletin",
+    "tier": "official",
+    "published_date": "2026-12-01",
+    "published_precision": "day",
+    "published_time": null,
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "第 2–3 页 “Updates to medication program requirements and drug policies” 表：Filkri、Opdualag、Vegzelma 等行（计划勾选、生效日、Summary of Changes）；第 3 页 Medication Sourcing；第 3–4 页 IFP Site of Care 扩展。HTTP Last-Modified: 2026-11-20 15:57:17 GMT。官网新闻页标注 December 01, 2026。",
+    "note": "PDF 在服务器上的 Last-Modified 早于新闻页公告日；公告日与最早可证明公开时间分开记录。已打开 PDF 正文，不只核 HTTP 200。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-UHC-EXCH-MPUB-2026-12",
+    "publisher": "UnitedHealthcare（官方 UHCprovider.com）",
+    "title": "UnitedHealthcare Individual Exchange Medical Policy Update Bulletin: December 2026",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/exchange/exchange-medical-policy-update-bulletin-december-2026.pdf",
+    "doc_type": "payer_bulletin",
+    "tier": "official",
+    "published_date": "2026-12-01",
+    "published_precision": "day",
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "Medical Benefit Drug Policy Updates 表与 Commercial 类似（含 Leqvio Revised 2027-01-01 等）。HTTP Last-Modified: 2026-12-01 01:00:28 GMT（2026-11-30 20:00:28 ET）。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-UHC-MA-MPUB-2026-12",
+    "publisher": "UnitedHealthcare（官方 UHCprovider.com）",
+    "title": "UnitedHealthcare Medicare Advantage Medical Policy Update Bulletin: December 2026",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/mamp/medicare-advantage-medical-policy-update-bulletin-december-2026.pdf",
+    "doc_type": "payer_bulletin",
+    "tier": "official",
+    "published_date": "2026-12-01",
+    "published_precision": "day",
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "第 1 页表：Medications/Drugs (Outpatient/Part B) 状态 Revised、生效日 Dec. 1, 2026。Quick View 未附具体药品或条款修订内容。HTTP Last-Modified: 2026-11-30 16:40:51 GMT（11:40:51 ET）。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-PI-2026-24421-PDF",
+    "publisher": "Federal Register / DEA（Public Inspection PDF）",
+    "title": "Special Registrations for Telemedicine… Final Rule 公众查阅 PDF（201 页，2026-24421）",
+    "url": "https://public-inspection.federalregister.gov/2026-24421.pdf",
+    "doc_type": "final_rule_public_inspection",
+    "tier": "official",
+    "published_date": "2026-11-30",
+    "published_precision": "day",
+    "published_time": "2026-11-30T16:15:00-05:00",
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "p.1 DATES（生效 2027-01-01；21 CFR 1307.42 至 2027-08-15 日终）；p.2 合规日期表与 1307.43 申请截止 2027-08-15；p.3 未采用 nationwide PDMP。HTTP Last-Modified: 2026-11-30 21:15:08 GMT。",
+    "verified": true
+   }
+  },
+  {
+   "op": "add_source",
+   "source": {
+    "source_id": "SRC-FR-2025-01099-NPRM",
+    "publisher": "Federal Register / DEA",
+    "title": "Special Registrations for Telemedicine…（Proposed Rule，90 FR 6541，2025-01-17）",
+    "url": "https://www.federalregister.gov/documents/2025/01/17/2025-01099/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations#p-197",
+    "doc_type": "proposed_rule",
+    "tier": "official",
+    "published_date": "2025-01-17",
+    "published_precision": "day",
+    "accessed_at": "2026-12-01T14:40:00-05:00",
+    "verified_opened": true,
+    "locator_hint": "§ 段 #p-197 Nationwide PDMP Check；#p-734 拟议在生效满三年后做 50 州全面查核。",
+    "verified": true
+   }
+  },
+  {
+   "op": "upsert_event",
+   "event": {
+    "event_id": "EVT-20261201-UHC-SDUB-DEC2026",
+    "title": "UHC 12 月医疗福利专科药公告：Filkri/Opdualag 将列为非首选并设步进，Vegzelma 列为首选；IFP 将扩 Site of Care",
+    "title_en": "UHC December 2026 Specialty Medical Injectable Bulletin: step therapy and preferred-product changes; IFP site-of-care expansion",
+    "agency": "UnitedHealthcare",
+    "jurisdiction": "commercial_exchange_medicaid_ma",
+    "policy_status": "final",
+    "development_type": "payer_policy",
+    "event_date": "2026-12-01",
+    "event_date_precision": "day",
+    "dates": [
+     {
+      "kind": "announcement",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "公告日（官网新闻页标注 December 01, 2026）"
+     },
+     {
+      "kind": "earliest_public",
+      "date": "2026-11-20",
+      "precision": "day",
+      "time": "10:57:17",
+      "label": "最早可证明的公开时间（该 PDF HTTP Last-Modified 2026-11-20 15:57:17 GMT = 10:57:17 ET）"
+     },
+     {
+      "kind": "event",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "事件日按公告标注的 12/01，不按入库时间"
+     },
+     {
+      "kind": "effective",
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Filkri、Opdualag、Vegzelma 及部分 Commercial/IFP 变更的生效日"
+     },
+     {
+      "kind": "effective",
+      "date": "2027-03-01",
+      "precision": "day",
+      "label": "部分 Community Plan（MD only）事先授权新增，以及 IFP Site of Care 扩展"
+     },
+     {
+      "kind": "first_ingest",
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "14:45:00",
+      "label": "本工作台首次收录（R03，约 14:45 ET），晚于公告日与最早可证明公开时间"
+     }
+    ],
+    "topics": [
+     "formulary",
+     "prior_authorization",
+     "site_of_care",
+     "biosimilar",
+     "pricing_reimbursement"
+    ],
+    "channels": [
+     "Commercial",
+     "Exchange",
+     "Medicaid",
+     "Medicare"
+    ],
+    "benefit": [
+     "medical"
+    ],
+    "stakeholders": [
+     "制造商（生物类似药与肿瘤/免疫注射剂）",
+     "专科药房",
+     "医院门诊输液",
+     "开方医师",
+     "UHC 计划成员"
+    ],
+    "companies": [
+     "UnitedHealthcare",
+     "Novartis/Sandoz (Zarxio)",
+     "Pfizer (Nivestym)",
+     "Amgen (Neupogen)",
+     "Bristol Myers Squibb / Ono (Opdualag)",
+     "Merck (Keytruda)",
+     "BMS (Opdivo)",
+     "Celltrion (Vegzelma)",
+     "Genentech (Avastin)"
+    ],
+    "products": [
+     "Filkri (filgrastim-laha)",
+     "Nivestym",
+     "Zarxio",
+     "Neupogen",
+     "Opdualag",
+     "Keytruda",
+     "Opdivo",
+     "Vegzelma",
+     "Avastin"
+    ],
+    "evidence_level": "A",
+    "impact": 4,
+    "urgency": 4,
+    "summary": "联合健康官方《Medical Benefit Specialty Medication Update Bulletin: December 2026》写明：自 2027-01-01 起，在 Commercial 与 Individual & Family Plans（IFP）中，Filkri（filgrastim-laha，Neupogen 生物类似药，HCPCS Q5172）被加为非首选，成员须先使用 Nivestym 或 Zarxio 才能获保；Opdualag（J9298）在皮肤黑色素瘤适应症被加为非首选，须先使用 Keytruda、Keytruda Qlex、Opdivo、Opdivo Qvantig 或 Opdivo+Yervoy；Vegzelma（bevacizumab-adcd，Q5129）被加为所有肿瘤适应症的首选。自 2027-03-01 起，Provider-Administered Drugs Site of Care 政策扩展到 IFP；若不符合医院门诊输液医学必要性，可在替代场所获保。若干 Community Plan（仅马里兰）药品自 2027-03-01 起新增事先授权。",
+    "prior_state": "公告文本以 “Add as a non-preferred product / Add as a preferred product / Add prior authorization / expand to include IFP” 描述本次新增要求；本工作台未检索到 2026 年 11 月同名公告原文，故不把“此前完全无限制”写成已核实事实。",
+    "delta": "2027-01-01 起 Commercial 与 IFP：Filkri、Opdualag 新增非首选+步进；Vegzelma 新增首选。2027-03-01 起：IFP 纳入 Site of Care 审查；部分 Community Plan（MD only）新增事先授权。已获批的授权有效至原截止或成员资格变动之较早者，续期时适用新政策。",
+    "mechanism": "通过医疗福利专科注射剂计划的事先授权/通知，以及首选与非首选产品分级和 Site of Care 医学必要性审查，引导使用首选生物类似药或替代输液场所。门诊医院须按 Medication Sourcing 协议从指定专科药房取得部分药品（Genglycos、Pasatru，2027-01-01，Commercial）。",
+    "implication": "filgrastim、皮肤黑色素瘤免疫组合、bevacizumab 及其生物类似药的医疗福利通路和市场份额可能在 2027-01-01 后因步进和首选地位而重新分配。IFP 输液从 2027-03-01 起可能从医院门诊转向诊所、输液中心或家庭输液。这不能直接证明实际支付、销量或患者可及性变化。",
+    "uncertainty": {
+     "priority": 2,
+     "known": "计划线（Commercial、IFP、部分 Community Plan MD only、Medicare Advantage 未在 Filkri/Opdualag/Vegzelma 行勾选）、HCPCS、生效日和“Summary of Changes”原文。",
+     "missing": "11 月或更早一期 SDUB 原文，无法做逐期对照；未打开各药品完整 Medical Benefit Drug Policy 正文；未核验州保险强制法对个别 Commercial 成员的豁免范围。",
+     "decisions": "制造商投标与账户策略、医院门诊准备 Site of Care、专科药房 sourcing。",
+     "next_check": "打开 Filkri/WBC CSF、Opdualag、VEGF/bevacizumab 完整政策及 IFP Site of Care 政策中的药品清单。"
+    },
+    "misread_risk": "不要把新闻页的 12/01 当作这些步进要求的生效日——表中 Filkri/Opdualag/Vegzelma 生效日是 2027-01-01。不要把 Community Plan 的事先授权扩展写成适用于全部州（表中多行仅为 MD only）。不要把 “Add as preferred” 写成已证明销量或净价变化。",
+    "claims": [
+     {
+      "claim_id": "C-UHC-SDUB-FILKRI",
+      "claim_type": "fact",
+      "text": "自 2027-01-01 起，UHC Commercial 与 Individual & Family Plans 将 Filkri（filgrastim-laha，Q5172，Neupogen 生物类似药）加为非首选，成员须先使用 Nivestym 或 Zarxio 才能获保。",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "PDF 第 2 页表格行 Filkri™ (filgrastim-laha) Q5172 1/1/27，UHC Commercial 与 Individual & Family 列勾选；Summary: “Add as a non-preferred product; members must step through Nivestym® or Zarxio® prior to coverage for Filkri”。深链：https://www.uhcprovider.com/content/dam/provider/docs/public/resources/news/2026/sdub/med-benefit-specialty-drug-update-bulletin-december-2026.pdf#page=2"
+     },
+     {
+      "claim_id": "C-UHC-SDUB-OPDUALAG",
+      "claim_type": "fact",
+      "text": "自 2027-01-01 起，同一计划将 Opdualag（nivolumab and relatlimab-rmbw，J9298）加为皮肤黑色素瘤的非首选，须先使用 Keytruda、Keytruda Qlex、Opdivo、Opdivo Qvantig 或 Opdivo 与 Yervoy。",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "同一表第 2 页 Opdualag™ 行，生效日 1/1/27，Commercial 与 IFP 勾选。"
+     },
+     {
+      "claim_id": "C-UHC-SDUB-VEGZELMA",
+      "claim_type": "fact",
+      "text": "自 2027-01-01 起，Vegzelma（bevacizumab-adcd，Q5129，Avastin 生物类似药）被加为所有肿瘤适应症的首选产品（Commercial 与 IFP）。",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "同一表第 2 页 Vegzelma® 行，1/1/27，“Add as a preferred product for all oncology indications”。"
+     },
+     {
+      "claim_id": "C-UHC-SDUB-SOC",
+      "claim_type": "fact",
+      "text": "自 2027-03-01 起，Provider-Administered Drugs Site of Care 政策扩展到 Individual & Family Plans；若不符合医院门诊输液的医学必要性标准，可在合格替代场所获保。Site of Care 审查将并入现有事先授权。",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "PDF 第 3–4 页标题 “Provider-Administered Drugs Site of Care Policy Expansion for Individual & Family Plans”，起句 “Effective March 1, 2027”。深链：…pdf#page=3"
+     },
+     {
+      "claim_id": "C-UHC-SDUB-INFER",
+      "claim_type": "inference",
+      "text": "2027 年起，filgrastim、皮肤黑色素瘤免疫治疗和 bevacizumab 类产品在 UHC 医疗福利中的份额可能随首选/步进规则重新分配；IFP 医院门诊输液量可能下降。此为推断，公告未给出支付或销量数据。",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "由第 2–4 页规则推出，非原文数字。"
+     },
+     {
+      "claim_id": "C-UHC-SDUB-OPEN",
+      "claim_type": "open_question",
+      "text": "11 月或更早 SDUB 是否已包含部分相同产品？完整政策是否还有未在 4 页公告中出现的例外或州强制豁免？",
+      "source_ids": [
+       "SRC-UHC-SDUB-2026-12"
+      ],
+      "locator": "公告未附旧期对照；第 4 页脚注称部分 Commercial 可能因州保险强制法不实施。"
+     }
+    ],
+    "source_ids": [
+     "SRC-UHC-SDUB-2026-12",
+     "SRC-UHC-MPUB-LANDING-2026-12"
+    ],
+    "record_kind": "master",
+    "master_event_id": "EVT-20261201-UHC-SDUB-DEC2026",
+    "related_event_ids": [
+     "EVT-20261201-UHC-COMM-MPUB-DEC2026",
+     "EVT-20261201-UHC-EXCH-MPUB-DEC2026"
+    ],
+    "payers": [
+     "UnitedHealthcare Commercial",
+     "UnitedHealthcare Individual & Family Plans",
+     "UnitedHealthcare Community Plan (Maryland only for some PA additions)"
+    ],
+    "states": []
+   }
+  },
+  {
+   "op": "upsert_event",
+   "event": {
+    "event_id": "EVT-20261201-UHC-COMM-MPUB-DEC2026",
+    "title": "UHC Commercial 12 月医疗与药品政策公告：多份药品政策标为 Revised（含 Leqvio），但 Quick View 未给出临床标准全文",
+    "title_en": "UHC Commercial Medical Policy Update Bulletin December 2026: drug policies marked Revised (including Leqvio) effective Jan. 1, 2027; clinical criteria not in the Quick View",
+    "agency": "UnitedHealthcare",
+    "jurisdiction": "commercial",
+    "policy_status": "final",
+    "development_type": "payer_policy",
+    "event_date": "2026-12-01",
+    "event_date_precision": "day",
+    "dates": [
+     {
+      "kind": "announcement",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "公告日（新闻页与 PDF 标题均标注 12/01/2026）"
+     },
+     {
+      "kind": "earliest_public",
+      "date": "2026-11-30",
+      "precision": "day",
+      "time": "14:16:45",
+      "label": "最早可证明的公开时间（商业公告 PDF HTTP Last-Modified 2026-11-30 19:16:45 GMT = 14:16:45 ET），早于 R02 11:30 截止"
+     },
+     {
+      "kind": "event",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "事件日按公告标注"
+     },
+     {
+      "kind": "effective",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "部分医疗政策当日生效：例如 MRI/CT Scan – Site of Service 为 Retired；若干 Updated 项同日生效（Updated=未改临床标准）"
+     },
+     {
+      "kind": "effective",
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "多数 Revised/New 药品政策及标准化病历文件要求的生效日"
+     },
+     {
+      "kind": "first_ingest",
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "14:45:00",
+      "label": "本工作台首次收录（R03）"
+     }
+    ],
+    "topics": [
+     "prior_authorization",
+     "medical_policy",
+     "formulary",
+     "pricing_reimbursement"
+    ],
+    "channels": [
+     "Commercial"
+    ],
+    "benefit": [
+     "medical"
+    ],
+    "stakeholders": [
+     "商业计划开方医生",
+     "制造商（公告列出的 Revised/New 药品）",
+     "事先授权团队"
+    ],
+    "companies": [
+     "UnitedHealthcare"
+    ],
+    "products": [
+     "Leqvio (inclisiran)",
+     "Benlysta (belimumab)",
+     "Gazyva (obinutuzumab)",
+     "Fayuvi",
+     "Isembyld",
+     "Zanvastro"
+    ],
+    "evidence_level": "A",
+    "impact": 3,
+    "urgency": 3,
+    "summary": "UHC 官方 Commercial Medical Policy Update Bulletin: December 2026（Quick View，3 页）把多份 Medical Benefit Drug Policy 标为 Revised 或 New，生效日多为 2027-01-01，其中包括 Leqvio（inclisiran）、Benlysta、Gazyva，以及 Fayuvi、Isembyld、Zanvastro 三份 New 政策。第 3 页定义：Revised 表示临床覆盖标准已修订；Updated 表示未改临床标准。本公告没有写出各政策新旧标准的具体条文。同日（2026-12-01）MRI/CT Scan – Site of Service 政策状态为 Retired；并预告自 2027-01-01 起对 66 项医疗服务采用标准化病历文件指南。",
+    "prior_state": "R02 将此公告排除在正式事件之外（GAP-R02-01），理由是无法证明在 2026-12-01 11:30 ET 前已经公开（当时仅有 PDF CreationDate 2026-11-30 13:14 EST 和 R01 于 11:51 ET 之后的下载记录）。",
+    "delta": "R03 从官方站点重新取得同一 PDF，HTTP Last-Modified 为 2026-11-30 14:16:45 ET，早于 R02 截止，故作为旧事补录纳入。对 Leqvio 等 “Revised” 项，目前只能核实“状态=Revised、生效日=2027-01-01”，不能核实具体标准改了哪一条。",
+    "mechanism": "通过定期 Medical/Drug Policy 更新和事先授权文件标准变更，调整商业计划的覆盖管理。Retired 表示该政策管理的服务不再按原政策作为 unproven 排除（除非其他政策另有规定）。",
+    "implication": "2027-01-01 前，相关药品账户需要阅读完整政策而不是只看 Quick View。把 Leqvio “Revised” 直接写成具体步进或 LDL 阈值变化，超出本公告证据。",
+    "uncertainty": {
+     "priority": 1,
+     "known": "政策标题、状态分类、生效日、分类定义、公报日期与 HTTP Last-Modified。",
+     "missing": "各 Revised 政策的新旧临床标准全文（尤其是 Leqvio）；“comprehensive summary” 若另有长版公告，本次未找到独立于这 3 页 Quick View 的文件。",
+     "decisions": "是否调整 Leqvio 及其他 Revised 药品的事先授权与账户策略。",
+     "next_check": "在 UHCprovider.com 商业计划 Medical & Drug Policies 库打开 2027-01-01 生效的 Leqvio 等完整政策，并对照上一版本。"
+    },
+    "misread_risk": "不要把 Quick View 里的 “Leqvio® (Inclisiran) Revised Jan. 1, 2027” 扩写成具体临床标准（本公告没有写）。不要把 12/01 公告日当成这些药品政策的生效日。不要把 Updated 项当成临床标准已改。Retired 的 MRI/CT site of service 并不自动等于“全部影像均不再审查”。",
+    "claims": [
+     {
+      "claim_id": "C-UHC-COMM-LEQVIO-STATUS",
+      "claim_type": "fact",
+      "text": "该 Quick View 第 2 页 Medical Benefit Drug Policy Updates 表将 Leqvio® (Inclisiran) 列为 Status=Revised、Effective Date=Jan. 1, 2027。公告未描述修订了哪一项临床标准。",
+      "source_ids": [
+       "SRC-UHC-COMM-MPUB-2026-12"
+      ],
+      "locator": "PDF 第 2 页表格行 Leqvio® (Inclisiran)。深链：https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf#page=2"
+     },
+     {
+      "claim_id": "C-UHC-COMM-CLASS",
+      "claim_type": "fact",
+      "text": "第 3 页定义：Revised=已对临床覆盖标准作出修订；Updated=未改临床覆盖标准，但可能更新证据、FDA 信息或代码表。",
+      "source_ids": [
+       "SRC-UHC-COMM-MPUB-2026-12"
+      ],
+      "locator": "PDF 第 3 页 Policy Update Classifications。"
+     },
+     {
+      "claim_id": "C-UHC-COMM-RETIRE",
+      "claim_type": "fact",
+      "text": "Magnetic Resonance Imaging (MRI) and Computed Tomography (CT) Scan – Site of Service 在表中为 Retired，生效日 Dec. 1, 2026。",
+      "source_ids": [
+       "SRC-UHC-COMM-MPUB-2026-12"
+      ],
+      "locator": "PDF 第 1 页 Medical Policy Updates 表。"
+     },
+     {
+      "claim_id": "C-UHC-COMM-OPEN",
+      "claim_type": "open_question",
+      "text": "Leqvio 及其他 Revised 药品政策的具体新旧标准是什么？完整政策是否已在公开库发布？",
+      "source_ids": [
+       "SRC-UHC-COMM-MPUB-2026-12"
+      ],
+      "locator": "Quick View 本身没有标准条文。"
+     }
+    ],
+    "source_ids": [
+     "SRC-UHC-COMM-MPUB-2026-12",
+     "SRC-UHC-MPUB-LANDING-2026-12"
+    ],
+    "record_kind": "master",
+    "master_event_id": "EVT-20261201-UHC-COMM-MPUB-DEC2026",
+    "related_event_ids": [
+     "EVT-20261201-UHC-SDUB-DEC2026",
+     "EVT-20261201-UHC-EXCH-MPUB-DEC2026"
+    ],
+    "payers": [
+     "UnitedHealthcare Commercial"
+    ],
+    "states": []
+   }
+  },
+  {
+   "op": "upsert_event",
+   "event": {
+    "event_id": "EVT-20261201-UHC-EXCH-MPUB-DEC2026",
+    "title": "UHC Individual Exchange 12 月医疗政策公告：药品政策修订清单与 Commercial 类似，同样没有标准全文",
+    "title_en": "UHC Individual Exchange Medical Policy Update Bulletin December 2026",
+    "agency": "UnitedHealthcare",
+    "jurisdiction": "exchange",
+    "policy_status": "final",
+    "development_type": "payer_policy",
+    "event_date": "2026-12-01",
+    "event_date_precision": "day",
+    "dates": [
+     {
+      "kind": "announcement",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "公告日（PDF 标题 12/01/2026）"
+     },
+     {
+      "kind": "earliest_public",
+      "date": "2026-11-30",
+      "precision": "day",
+      "time": "20:00:28",
+      "label": "最早可证明的公开时间（HTTP Last-Modified 2026-12-01 01:00:28 GMT = 2026-11-30 20:00:28 ET）"
+     },
+     {
+      "kind": "event",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "事件日按公告标注"
+     },
+     {
+      "kind": "effective",
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "药品政策 Revised/New 多数字段的生效日"
+     },
+     {
+      "kind": "first_ingest",
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "14:45:00",
+      "label": "本工作台首次收录（R03）"
+     }
+    ],
+    "topics": [
+     "prior_authorization",
+     "medical_policy"
+    ],
+    "channels": [
+     "Exchange"
+    ],
+    "benefit": [
+     "medical"
+    ],
+    "stakeholders": [
+     "Exchange 计划开方医生",
+     "相关药品制造商"
+    ],
+    "companies": [
+     "UnitedHealthcare"
+    ],
+    "products": [
+     "Leqvio (inclisiran)",
+     "Benlysta",
+     "Gazyva"
+    ],
+    "evidence_level": "A",
+    "impact": 2,
+    "urgency": 2,
+    "summary": "UHC Individual Exchange 12 月公告的 Medical Benefit Drug Policy Updates 表与 Commercial Quick View 类似，包括 Leqvio Revised（2027-01-01）等，同样没有写出临床标准正文。",
+    "prior_state": "Exchange 药品政策此前未在本工作台覆盖（R02 GAP-R02-09）。",
+    "delta": "现已有官方 12 月清单；具体标准仍待完整政策。",
+    "mechanism": "Individual Exchange Medical & Drug Policies 更新。",
+    "implication": "Exchange 计划上的相关药品事先授权可能在 2027-01-01 调整，但幅度未知。",
+    "uncertainty": {
+     "priority": 2,
+     "known": "清单状态与生效日。",
+     "missing": "完整政策条文。",
+     "decisions": "Exchange 账户是否需与 Commercial 同步准备。",
+     "next_check": "打开 Exchange 完整药品政策。"
+    },
+    "misread_risk": "不要把 Exchange 与 Commercial 的临床标准视为已被本公告证明完全相同。",
+    "claims": [
+     {
+      "claim_id": "C-UHC-EXCH-TABLE",
+      "claim_type": "fact",
+      "text": "Exchange 12 月公告的药品政策表将 Leqvio® (Inclisiran) 等列为 Revised，生效日 Jan. 1, 2027；公告未附标准正文。",
+      "source_ids": [
+       "SRC-UHC-EXCH-MPUB-2026-12"
+      ],
+      "locator": "PDF Medical Benefit Drug Policy Updates 表。https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/exchange/exchange-medical-policy-update-bulletin-december-2026.pdf"
+     }
+    ],
+    "source_ids": [
+     "SRC-UHC-EXCH-MPUB-2026-12",
+     "SRC-UHC-MPUB-LANDING-2026-12"
+    ],
+    "record_kind": "master",
+    "master_event_id": "EVT-20261201-UHC-EXCH-MPUB-DEC2026",
+    "related_event_ids": [
+     "EVT-20261201-UHC-COMM-MPUB-DEC2026",
+     "EVT-20261201-UHC-SDUB-DEC2026"
+    ],
+    "payers": [
+     "UnitedHealthcare Individual Exchange"
+    ],
+    "states": []
+   }
+  },
+  {
+   "op": "upsert_event",
+   "event": {
+    "event_id": "EVT-20261201-UHC-MA-MPUB-DEC2026",
+    "title": "UHC Medicare Advantage 12 月公告：Outpatient/Part B 药品政策标为 Revised 且生效日为 2026-12-01，但 Quick View 没有药品清单",
+    "title_en": "UHC MA Medical Policy Update Bulletin December 2026: Part B Medications/Drugs policy Revised effective Dec. 1, 2026; no drug list in the Quick View",
+    "agency": "UnitedHealthcare",
+    "jurisdiction": "medicare_advantage",
+    "policy_status": "final",
+    "development_type": "payer_policy",
+    "event_date": "2026-12-01",
+    "event_date_precision": "day",
+    "dates": [
+     {
+      "kind": "announcement",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "公告日（PDF 标题 12/01/2026）"
+     },
+     {
+      "kind": "earliest_public",
+      "date": "2026-11-30",
+      "precision": "day",
+      "time": "11:40:51",
+      "label": "最早可证明的公开时间（HTTP Last-Modified 2026-11-30 16:40:51 GMT = 11:40:51 ET）"
+     },
+     {
+      "kind": "event",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "事件日按公告标注"
+     },
+     {
+      "kind": "effective",
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Medications/Drugs (Outpatient/Part B) Revised 的生效日即为当日"
+     },
+     {
+      "kind": "first_ingest",
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "14:45:00",
+      "label": "本工作台首次收录（R03）"
+     }
+    ],
+    "topics": [
+     "prior_authorization",
+     "medicare_part_b"
+    ],
+    "channels": [
+     "Medicare"
+    ],
+    "benefit": [
+     "medical"
+    ],
+    "stakeholders": [
+     "MA 计划、Part B 药品制造商、输液机构"
+    ],
+    "companies": [
+     "UnitedHealthcare"
+    ],
+    "products": [],
+    "evidence_level": "A",
+    "impact": 3,
+    "urgency": 5,
+    "summary": "UHC Medicare Advantage 12 月 Quick View 将 “Medications/Drugs (Outpatient/Part B)” 标为 Revised，生效日为 Dec. 1, 2026（即公告日当天）。该 2 页公告没有列出涉及的药品、也没有新旧标准。同日还有 Cosmetic and Reconstructive Procedures Revised。",
+    "prior_state": "MA Part B 药品政策的 12 月修订此前未收入本工作台。",
+    "delta": "政策状态变为 Revised 且已到生效日，但可见文本不足以判断哪只药、哪条标准变了。",
+    "mechanism": "Medicare Advantage Medical Policies 更新。",
+    "implication": "若完整政策确实改了覆盖标准，可能影响当日及以后的 Part B 给药；在打开完整政策前不能假设具体产品。",
+    "uncertainty": {
+     "priority": 1,
+     "known": "政策标题、Revised、生效日 Dec. 1, 2026。",
+     "missing": "完整 Medications/Drugs (Outpatient/Part B) 政策的修订条款与药品清单。",
+     "decisions": "当日 Part B 授权和申诉口径。",
+     "next_check": "打开 UHCprovider.com 上该 MA 政策的现行版并对照上一版。"
+    },
+    "misread_risk": "不要把 “Revised effective Dec. 1, 2026” 写成某只具体药品今天被新增事先授权或撤出覆盖——Quick View 没有点名药品。",
+    "claims": [
+     {
+      "claim_id": "C-UHC-MA-PARTB",
+      "claim_type": "fact",
+      "text": "表中 “Medications/Drugs (Outpatient/Part B)” 状态为 Revised，生效日 Dec. 1, 2026。公告未列出药品或修订条款。",
+      "source_ids": [
+       "SRC-UHC-MA-MPUB-2026-12"
+      ],
+      "locator": "PDF 第 1 页 Medical Policy Updates 表。https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/mamp/medicare-advantage-medical-policy-update-bulletin-december-2026.pdf#page=1"
+     },
+     {
+      "claim_id": "C-UHC-MA-OPEN",
+      "claim_type": "open_question",
+      "text": "修订涉及哪些 Part B 药品、哪些覆盖标准？",
+      "source_ids": [
+       "SRC-UHC-MA-MPUB-2026-12"
+      ],
+      "locator": "Quick View 无此信息。"
+     }
+    ],
+    "source_ids": [
+     "SRC-UHC-MA-MPUB-2026-12",
+     "SRC-UHC-MPUB-LANDING-2026-12"
+    ],
+    "record_kind": "master",
+    "master_event_id": "EVT-20261201-UHC-MA-MPUB-DEC2026",
+    "related_event_ids": [
+     "EVT-20261201-UHC-SDUB-DEC2026"
+    ],
+    "payers": [
+     "UnitedHealthcare Medicare Advantage"
+    ],
+    "states": []
+   }
+  },
+  {
+   "op": "append_evidence",
+   "event_id": "EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+   "source_ids": [
+    "SRC-PI-2026-24421-PDF",
+    "SRC-FR-2025-01099-NPRM"
+   ],
+   "note": "R03 重新打开公众查阅 PDF 正文（不只 HTTP 200）核验 R02 判断，结论不变；补上 PDF 页码深链与 NPRM #p-197 旧版对照。",
+   "claims": [
+    {
+     "claim_id": "C-DEA-DATES-P1",
+     "claim_type": "fact",
+     "text": "公众查阅 PDF 第 1 页 DATES：本终规自 2027 年 1 月 1 日生效；21 CFR 1307.42 的临时远程开方权限持续至 2027 年 8 月 15 日日终。",
+     "source_ids": [
+      "SRC-PI-2026-24421-PDF"
+     ],
+     "locator": "PDF p.1 DATES 段。https://public-inspection.federalregister.gov/2026-24421.pdf#page=1"
+    },
+    {
+     "claim_id": "C-DEA-PDMP-P3",
+     "claim_type": "fact",
+     "text": "第 3 页写明 DEA 未实施拟议的 nationwide PDMP 查核，因其不可行；现要求查核患者所在州、开方人所在州的 PDMP，以及互惠州。",
+     "source_ids": [
+      "SRC-PI-2026-24421-PDF",
+      "SRC-FR-2025-01099-NPRM"
+     ],
+     "locator": "终规 PDF p.3；旧版对照 NPRM #p-197 Nationwide PDMP Check。https://www.federalregister.gov/documents/2025/01/17/2025-01099/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations#p-197"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "gap_id": "GAP-R03-01",
+   "kind": "incomplete_text",
+   "item": "UHC Commercial/Exchange Quick View 中标为 Revised 的药品政策（含 Leqvio）完整新旧临床标准",
+   "url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies.html",
+   "reason": "已打开并阅读 3 页 Quick View 正文：只能核实状态与生效日，不能核实标准改了哪一条。未把任何第三方转述当作标准来源。"
+  },
+  {
+   "gap_id": "GAP-R03-02",
+   "kind": "incomplete_text",
+   "item": "UHC Medicare Advantage Medications/Drugs (Outpatient/Part B) 于 2026-12-01 生效的 Revised 条款与药品清单",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/mamp/medicare-advantage-medical-policy-update-bulletin-december-2026.pdf",
+   "reason": "2 页 Quick View 没有药品级信息。"
+  },
+  {
+   "gap_id": "GAP-R03-03",
+   "kind": "prior_version_missing",
+   "item": "UHC 2026 年 11 月（或更早）Specialty Medical Injectable / Medical Policy Update Bulletin 原文",
+   "url": null,
+   "reason": "无法做逐期旧版对照。SDUB 正文用 “Add …” 表示本次新增，但缺少旧刊不能排除此前已有类似管理。"
+  },
+  {
+   "gap_id": "GAP-R03-04",
+   "kind": "still_missing",
+   "item": "CMS Final Guidance: Manufacturer Effectuation of the MFP in 2028（承继 GAP-R02-08 / GAP-04）",
+   "url": null,
+   "reason": "本轮在 CMS 检索页仍未找到终稿。"
+  },
+  {
+   "gap_id": "GAP-R03-05",
+   "kind": "coverage",
+   "item": "其他 PBM（CVS Caremark、Express Scripts、Optum Rx 独立处方集）及除 UHC 外的 Commercial/Exchange 支付方 12 月公告",
+   "url": null,
+   "reason": "本轮补上了 UHC 官方 12 月公告，覆盖仍不完整。"
+  },
+  {
+   "gap_id": "GAP-R03-06",
+   "kind": "time_uncertainty",
+   "item": "12/1 正式刊载的 FR 文件上线时刻（承继 GAP-R02-02）",
+   "url": null,
+   "reason": "API 仍无日内时点；本轮仍无 CMS/FDA/DEA 药品支付类正式刊载新规。DEA 终规仍为 12/2 刊载、公众查阅状态。"
+  },
+  {
+   "gap_id": "GAP-R03-07",
+   "kind": "window_check",
+   "item": "11:30 ET 之后至本轮截止的 FR Public Inspection 新备案",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "reason": "14:38 ET 抓取：11:15 ET 备案为总统文件与 Sunshine Act 会议通知，无 CMS/FDA/DEA 药品支付类新文件。"
+  }
+ ],
+ "judgment_revisions": [
+  {
+   "item": "UnitedHealthcare Commercial Medical Policy Update Bulletin: December 2026",
+   "r02_judgment": "排除在正式事件之外（GAP-R02-01 / GAP-01）。理由：文件标注 12/01/2026，PDF CreationDate 为 2026-11-30 13:14 EST，只能证明生成时间；R01 下载发生在 12/1 11:51 ET 之后，无法证明在 11:30 截止前已经公开。",
+   "reason_for_change": "R03 从 UHCprovider.com 官方路径重新取得同一 PDF，并读取 HTTP Last-Modified。该时间戳为 2026-11-30 19:16:45 GMT（14:16:45 ET），早于 R02 11:30 截止。CreationDate 仍只作辅助，不单独当作公开时间。",
+   "new_evidence": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/mpub-archives/commercial/medical-policy-update-bulletin-december-2026.pdf 的响应头 Last-Modified: Mon, 30 Nov 2026 19:16:45 GMT；新闻页 https://www.uhcprovider.com/en/resource-library/news/2026/mpub-updates-dec-2026.html 标注 December 01, 2026。",
+   "new_judgment": "纳入正式事件，记为旧事补录。公告日=2026-12-01；最早可证明公开时间=2026-11-30 14:16:45 ET；首次收录=R03 约 14:45 ET。"
+  },
+  {
+   "item": "DEA Special Registration 终规的生效日、临时权限截止日与 PDMP 范围",
+   "r02_judgment": "2027-01-01 生效；21 CFR 1307.42 临时权限至 2027-08-15；未采用 NPRM 的 nationwide PDMP，改为患者所在州、开方人所在州、互惠州及可能配方面。",
+   "reason_for_change": "无实质改动。R03 重新打开 PDF 正文复核。",
+   "new_evidence": "https://public-inspection.federalregister.gov/2026-24421.pdf#page=1（DATES）；#page=2（合规表与 1307.43）；#page=3（PDMP）。旧版对照 NPRM #p-197。",
+   "new_judgment": "维持 R02 判断。"
+  },
+  {
+   "item": "MFP 数据文件中 Eliquis 30 天价格与 Farxiga 等 deselect 仍适用至 2027-12-31",
+   "r02_judgment": "Eliquis 30 DES：2026 年 $231.00、2027 年 $237.25、2028 年 $245.23；Farxiga、Januvia、Janumet、Ofev、Pomalyst 虽标注 deselected，MFP End Date 为 2027-12-31。",
+   "reason_for_change": "无实质改动。文件哈希未变，但仍打开 CSV 行复核，不只依赖哈希。",
+   "new_evidence": "CMS_Negotiation_Program_Selected_Drug_List_and_Maximum_Fair_Price_Data_File_20261125.csv 中 IPAY=2026、ELIQUIS 行的 Single MFP per 30 DES / MFP Effective Date；FARXIGA 等行 Remarks=“NDC deselected … end date of 12/31/2027”。",
+   "new_judgment": "维持 R02 判断。文件未变化，模型复读已跳过。"
+  }
+ ],
+ "token_usage": {
+  "model": "规则核验（平台无法确认轻量模型或低推理强度，未调用模型 API）",
+  "effort": "未提供 / 未调用",
+  "calls": 0,
+  "input_tokens": "未提供",
+  "output_tokens": "未提供",
+  "scope": "本批次的程序更新步骤（下载、哈希、打开原文、写入）。不等于整次 AI 任务的 token。"
+ }
+}

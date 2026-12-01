@@ -1,0 +1,37 @@
+[
+ {
+  "test": "r02-diff",
+  "input": "1130 vs 0700 snapshots",
+  "expected": "added masters 5, updated 0",
+  "actual": "added 5 updated 0",
+  "status": "PASS"
+ },
+ {
+  "test": "r02-counts",
+  "input": "frozen R02 11:30 store snapshot",
+  "expected": "masters 29, updates 1, dups 5, sources 40",
+  "actual": "{\"masters\":29,\"updates\":1,\"duplicates\":5,\"sources\":40}",
+  "status": "PASS"
+ },
+ {
+  "test": "r02-restore-file",
+  "input": "frozen R01 store snapshot",
+  "expected": "24 masters, no EVT-20261130-DEA-TELEMED-SPECIAL-REG",
+  "actual": "24 masters, hasDEA=false",
+  "status": "PASS"
+ },
+ {
+  "test": "r02-watch-skip",
+  "input": "real watch vs R01 baseline",
+  "expected": "unchanged 4 including CMS-MFP-ZIP, calls 0",
+  "actual": "unchanged 4 skip CMS-MFP-ZIP,CMS-MFP-PAGE,CMS-NEWSROOM,FDA-PRESS calls 0",
+  "status": "PASS"
+ },
+ {
+  "test": "r02-iso-watch",
+  "input": "isolated watch 1 good + 1 dead",
+  "expected": "failed 1, MFP unchanged skip_model, not full success",
+  "actual": "{\"sources\":2,\"unchanged\":1,\"changed_or_new\":0,\"failed\":1}",
+  "status": "PASS"
+ }
+]

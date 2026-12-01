@@ -1,0 +1,170 @@
+[
+ {
+  "test": "①a",
+  "input": "2025-06-10 事件在 2026-12-01 补录入库",
+  "expected": "今天 0 条",
+  "actual": "今天 0 条",
+  "status": "PASS"
+ },
+ {
+  "test": "①b",
+  "input": "同批次重抓/重部署",
+  "expected": "今天仍 0 条、0 新修订",
+  "actual": "今天 0，unchanged 1，created 0",
+  "status": "PASS"
+ },
+ {
+  "test": "①c",
+  "input": "11/20 主事件 + 12/01 经核实实质更新",
+  "expected": "今天 1 条，原事件日 2026-11-20，变化日 2026-12-01",
+  "actual": "今天 1 条，原事件日 2026-11-20，变化日 2026-12-01",
+  "status": "PASS"
+ },
+ {
+  "test": "①d",
+  "input": "12/01 仅媒体(C)线索",
+  "expected": "不进今天；7 天内归入待核实",
+  "actual": "今天 1；类别 unverified",
+  "status": "PASS"
+ },
+ {
+  "test": "①e",
+  "input": "真实数据集，入库时间 = 12/01",
+  "expected": "今天 0 条（入库时间不制造新闻）",
+  "actual": "今天 0 条",
+  "status": "PASS"
+ },
+ {
+  "test": "②a",
+  "input": "2026-12-01T04:59:59Z / 2026-12-01T05:00:00Z / 2026-11-01T03:59:00Z / 2026-11-01T05:30:00Z / 2026-11-25T00:30:00-05:00 / 2026-12-01T11:59:00+00:00",
+  "expected": "2026-11-30 / 2026-12-01 / 2026-10-31 / 2026-11-01 / 2026-11-25 / 2026-12-01",
+  "actual": "2026-11-30 / 2026-12-01 / 2026-10-31 / 2026-11-01 / 2026-11-25 / 2026-12-01",
+  "status": "PASS"
+ },
+ {
+  "test": "②b",
+  "input": "cutoff 2026-12-01T07:00-05:00",
+  "expected": "今天 2026-12-01；窗口 2026-11-25…2026-12-01",
+  "actual": "今天 2026-12-01；窗口 2026-11-25…2026-12-01",
+  "status": "PASS"
+ },
+ {
+  "test": "②c",
+  "input": "事件日 11-24 / 11-25 / 12-02(晚于截止，校验拒收)",
+  "expected": "仅 11-25 在窗口；12-02 被拒",
+  "actual": "窗口内 TEST-B-1125；拒收 TEST-B-1202",
+  "status": "PASS"
+ },
+ {
+  "test": "②d",
+  "input": "3 篇不同媒体报道同一 FR 文件（canonical_doc 相同）",
+  "expected": "自动并为 1 个主事件，重复报道计数 3，主事件数 2（1124、1125）",
+  "actual": "duplicates_linked 3，报道计数 3，主事件数 2，窗口条目 1",
+  "status": "PASS"
+ },
+ {
+  "test": "②e",
+  "input": "真实数据：D. Utah 340B 判决 + 1 篇媒体报道",
+  "expected": "窗口内只出现 1 次，报道计数 1",
+  "actual": "出现 1 次，报道计数 1；窗口主事件共 10",
+  "status": "PASS"
+ },
+ {
+  "test": "③a",
+  "input": "定案规则 effective=2026-12-01",
+  "expected": "单独列为“今日生效”",
+  "actual": "今日生效 TEST-FINAL-EFF-TODAY",
+  "status": "PASS"
+ },
+ {
+  "test": "③b",
+  "input": "提案：评论截止 2027-01-19；拟议生效 2027-03-01",
+  "expected": "两行，状态均标“提案”，生效行标“拟议/预计”",
+  "actual": "2027-01-19:提案 | 2027-03-01:提案·日期为拟议/预计",
+  "status": "PASS"
+ },
+ {
+  "test": "③c",
+  "input": "月份精度 2026-11",
+  "expected": "显示“2026-11（月份精度）”，不被当作 11/25–12/1 的某天",
+  "actual": "2026-11（月份精度）；进入 7 天窗口=false",
+  "status": "PASS"
+ },
+ {
+  "test": "③d",
+  "input": "月份精度却写成 2026-11-01",
+  "expected": "校验拒收（不得伪造日）",
+  "actual": "拒收：event_date: month 精度日期格式应为 YYYY-MM（实际 2026-11-01）",
+  "status": "PASS"
+ },
+ {
+  "test": "③e",
+  "input": "价格适用期 2027-01-01 与 2028-01-01 + 合同年度 2028（年度）+ 支付期 2027（年度）",
+  "expected": "90 天内只列 CY2027 价格（2028 不混入）；2027 年度精度单列、不按天排序；2028 合同年度在 90 天外",
+  "actual": "按天：CY2027 price；年度：2027（年度精度）",
+  "status": "PASS"
+ },
+ {
+  "test": "③f",
+  "input": "真实数据：MFP 数据文件；NY PAD 月份精度",
+  "expected": "两个价格年度 2027-01-01 / 2028-01-01 分开；NY 保留月份精度",
+  "actual": "价格年度 2027-01-01,2028-01-01；NY 2026-11（月份精度）",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥a",
+  "input": "首次导入真实批次 A+B",
+  "expected": "24 主事件 + 1 更新 + 5 重复，34 来源，修订 30，两次运行 success",
+  "actual": "{\"masters\":24,\"updates\":1,\"duplicates\":5,\"sources\":34,\"revisions\":30,\"runs\":2,\"gaps\":12}；success/success",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥b",
+  "input": "原样重导入 A+B",
+  "expected": "0 新建/0 更新，修订数不变，记录数不变",
+  "actual": "created 0，updated 0，修订 30",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥c",
+  "input": "增量批次：追加证据 + 修改 1 个事件 + 1 项抓取失败",
+  "expected": "status partial；最近完整成功仍为上次成功运行；待重试 1",
+  "actual": "partial；最近完整成功 未变；待重试 TEST-NEW-1130",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥d",
+  "input": "部分失败后的修订",
+  "expected": "MFP: created→evidence_appended；Utah: r2 updated（字段 uncertainty）；失败项无记录",
+  "actual": "MFP created→evidence_appended；Utah r2 updated(uncertainty)；TEST-NEW-1130 存在=false",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥e",
+  "input": "修复后重试同一批次",
+  "expected": "success；只新建失败项（1），追加证据/更新不重复；待重试 0；最近完整成功 = 本次；覆盖到 2026-12-01",
+  "actual": "success；created 1，appended 0，updated 0；待重试 0；最近完整成功 2026-12-01T19:30:05Z；覆盖 2026-11-25…2026-12-01",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥f",
+  "input": "最终记录数",
+  "expected": "25 主事件、35 来源、修订 33、运行 6（4 次全量 + 1 次部分失败 + 1 次重试）",
+  "actual": "{\"masters\":25,\"updates\":1,\"duplicates\":5,\"sources\":35,\"revisions\":33,\"runs\":6,\"gaps\":12}",
+  "status": "PASS"
+ },
+ {
+  "test": "⑥g",
+  "input": "导出数据含运行状态",
+  "expected": "status.last_full_success 与 runs 一致",
+  "actual": "RUN-20261201T193000-16deb5",
+  "status": "PASS"
+ },
+ {
+  "test": "完整性",
+  "input": "data/export/events.json + sources.json",
+  "expected": "0 个 TEST 记录；0 个无来源事实句",
+  "actual": "TEST 记录 0；无来源事实 0；事件 39",
+  "status": "PASS"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "test": "①UI 今日新发展",
+  "input": "首页（cutoff 12/1 11:30 ET）",
+  "expected": "今日新发展列表不含 11/30 DEA 终规；12/1 事件可出现",
+  "actual": "① 今天先看什么4 条今日新发展 新进展 DEA 公告 Groff NA Hemplex 申请作为大麻提取物、大麻和四氢大麻酚（均为 CI）的批量生产商，仅供内部使用和注册研究者 原事件日 2026-12-01 新进展 DEA 公告 Mylan Technologies 申请进口甲基苯酯（CII）和芬太尼（CII）成品；today_links=['#/event/EVT-20261201-DEA-GROFF-BULK-APP?back=%23%2F', '#/event/EVT-20261201-DEA-MYLAN-IMPORT-APP?back=%23%2F', '#/event/EVT-20261201-FDA-DEVICE-BMD-CLASS?back=%23%2F', '#/event/EVT-20261201-FDA-HTLV-DRAFT-GUIDANCE?back=%23%2F']",
+  "status": "PASS"
+ },
+ {
+  "test": "③UI 首页 90 天表",
+  "input": "首页 ③ 卡片",
+  "expected": "含“今日生效：0 项”“提案”“已定案”“年度精度”",
+  "actual": "③ 接下来哪些政策需要准备2026-12-01 至 2027-03-01（90 天） 今日生效：0 项。已检查的事件中没有在 2026-12-01 生效的。 未来 90 天关键日期 日期 类型 事件 状态 剩余 2026-12-18 评论截",
+  "status": "PASS"
+ },
+ {
+  "test": "④a 初始计数",
+  "input": "#/explore 无条件",
+  "expected": "匹配 29 / 29",
+  "actual": "匹配 29 / 29 个主事件",
+  "status": "PASS"
+ },
+ {
+  "test": "④b 组合筛选计数",
+  "input": "渠道=Medicaid + 证据=A",
+  "expected": "匹配 12（独立按 events.json 计算），结果卡片数一致，条件芯片 2 个，排序依据可见",
+  "actual": "匹配 12 / 29 个主事件；卡片 12；芯片 2；排序依据：综合优先级（影响×2 + 紧迫 + 证据权重）。重",
+  "status": "PASS"
+ },
+ {
+  "test": "④c 下拉选项计数",
+  "input": "在 Medicaid 条件下看“证据强度”选项",
+  "expected": "B 选项显示（1）",
+  "actual": "B 公司公告已核（1）",
+  "status": "PASS"
+ },
+ {
+  "test": "④d 零结果",
+  "input": "再加关键词 Eliquis（Eliquis 属 Medicare，不属 Medicaid）",
+  "expected": "匹配 0，显示零结果提示与清除按钮",
+  "actual": "匹配 0 / 29 个主事件；没有符合全部条件的事件。可以移除某个条件，或清除全部条件。注",
+  "status": "PASS"
+ },
+ {
+  "test": "④e 清除",
+  "input": "点击“清除全部条件”",
+  "expected": "恢复 29，关键词与下拉清空",
+  "actual": "匹配 29 / 29 个主事件；q=\"\"；channel=\"\"",
+  "status": "PASS"
+ },
+ {
+  "test": "④f 打开详情并返回",
+  "input": "主题=pricing_reimbursement + 状态=final → 打开第 1 条 → 返回",
+  "expected": "详情标题正确；返回后 URL、下拉值和计数保持",
+  "actual": "详情“第二轮（IPAY2027）15 个药的 …”；返回 匹配 5 / 29 个主事件；topic=pricing_reimbursement status=final",
+  "status": "PASS"
+ },
+ {
+  "test": "④g 浏览器后退",
+  "input": "详情页 → 浏览器后退键",
+  "expected": "回到筛选结果且条件保持",
+  "actual": "匹配 5 / 29 个主事件",
+  "status": "PASS"
+ },
+ {
+  "test": "④h 纯键盘关键路径",
+  "input": "Tab→导航“筛选全部事件”→Enter / Tab→关键词输入 340B→Enter / Tab→第 1 条结果→Enter / Shift+Tab→返回→Enter",
+  "expected": "每步可达；详情标题获焦；返回后关键词 340B 与计数保持",
+  "actual": "跳转链接“跳到主要内容”；输入后焦点 f-q；匹配 3 / 29 个主事件；打开“D. Utah 驳回 AbbVie、…”；详情焦点 detail-title；Shift+Tab 到 back-link；返回 匹配 3 / 29 个主事件 q=340B",
+  "status": "PASS"
+ },
+ {
+  "test": "④i 移动端 390px 关键路径",
+  "input": "390×844 触屏：首页→筛选 Medicaid→点开详情→返回",
+  "expected": "筛选面板默认折叠、可展开；无横向溢出；计数与条件保持",
+  "actual": "默认折叠=True；首页 scrollWidth 390；详情 scrollWidth 390；筛选 匹配 13 / 29 个主事件 → 返回 匹配 13 / 29 个主事件；channel=Medicaid",
+  "status": "PASS"
+ },
+ {
+  "test": "⑤a 发现变化",
+  "input": "首页 ② 过去 7 天 → 新进展",
+  "expected": "能看到 “CMS 更新 MFP 数据文件（2026-11-25）” 并点开",
+  "actual": "找到=True；新进展分组=True；打开 CMS 更新 MFP 数据文件（2026-11-25）：公布",
+  "status": "PASS"
+ },
+ {
+  "test": "⑤b 解释影响",
+  "input": "详情分析链 + 误读提示",
+  "expected": "六步齐全；误读点 = deselected 仍适用到 2027-12-31 / 2027 价格不是原 MFP",
+  "actual": "步骤数 6；误读：最容易误读：Remarks 虽写 “deselected”，但 MFP End Date 是 2027-12-31，即 2027 全年仍适用",
+  "status": "PASS"
+ },
+ {
+  "test": "⑤c 定位原文",
+  "input": "证据句表",
+  "expected": "事实句含 Eliquis $237.25 / $245.23，并有 CMS 原文链接和定位",
+  "actual": "含 237.25=True；245.23=True；CMS 链接 8 个；定位样例：定位：CSV 行：IPAY=2026，Selected Drug Name=ELIQUIS; ELI",
+  "status": "PASS"
+ },
+ {
+  "test": "⑤d 提取简报",
+  "input": "主管简报 → 复制；MBA 案例笔记 → 复制",
+  "expected": "两种文本都含截止时间、日期、来源 URL；剪贴板内容与文本框一致",
+  "actual": "简报 2886 字，剪贴板一致=True；MBA 3457 字，剪贴板一致=True；状态“已复制（MBA 案例笔记）”",
+  "status": "PASS"
+ },
+ {
+  "test": "③UI 月份精度详情",
+  "input": "NY Medicaid PAD 事件",
+  "expected": "徽章“月份/年度精度”，日期表精度=月份",
+  "actual": "含徽章=True；含“2026-11”=True",
+  "status": "PASS"
+ },
+ {
+  "test": "JS 错误",
+  "input": "全部页面",
+  "expected": "0 个 pageerror",
+  "actual": "[]",
+  "status": "PASS"
+ }
+]

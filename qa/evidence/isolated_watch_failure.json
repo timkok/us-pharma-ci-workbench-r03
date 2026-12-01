@@ -1,0 +1,52 @@
+{
+  "watch": {
+    "ran_at": "2026-12-01T19:45:47.005Z",
+    "ran_at_et": "2026/12/01 14:45 ET",
+    "cutoff_note": null,
+    "counts": {
+      "sources": 2,
+      "unchanged": 1,
+      "changed_or_new": 0,
+      "failed": 1
+    },
+    "token_usage": {
+      "model": "规则核验（平台无法确认轻量模型或低推理强度，未调用模型）",
+      "effort": "未提供 / 未调用",
+      "calls": 0,
+      "input_tokens": "未提供",
+      "output_tokens": "未提供"
+    },
+    "sources": {
+      "CMS-MFP-ZIP": {
+        "id": "CMS-MFP-ZIP",
+        "name": "CMS MFP ZIP",
+        "url": "https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip",
+        "kind": "binary",
+        "status": "ok",
+        "http": 200,
+        "bytes": 60269,
+        "file_hash": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+        "content_hash": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+        "preview": [
+          "binary 60269 bytes"
+        ],
+        "item_count": 1,
+        "change": "unchanged",
+        "skip_model": true,
+        "reason": "内容哈希与对照快照相同，跳过模型复读，同时记入“已检查、无变化”"
+      },
+      "ISO-DEAD-SOURCE": {
+        "id": "ISO-DEAD-SOURCE",
+        "name": "故意不可达",
+        "url": "https://example.invalid/pci-r03-iso",
+        "kind": "html",
+        "status": "failed",
+        "error": "Command failed: curl -sS -g -L --max-time 60 -o /tmp/pci-r03-iso/data/watch_cache/ISO-DEAD-SOURCE.raw -w %{http_code} https://example.invalid/pci-r03-iso\ncurl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n",
+        "change": "fetch_failed",
+        "skip_model": true
+      }
+    }
+  },
+  "rule": "watch.failed>0 => last_full_check 不前移，其他成功来源保留",
+  "last_full_check_used": "2026-12-01 11:30 ET（R02 验收快照）"
+}

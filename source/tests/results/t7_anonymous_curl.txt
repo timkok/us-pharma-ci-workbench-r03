@@ -1,0 +1,1 @@
+HTTP 403 | final_url https://authenticator.cursor.sh/?client_id=client_01GS6W3C96KW4WRS6Z93JCE2RJ&redirect_uri=https%3A%2F%2Fcursor.com%2Fapi%2Fauth%2Fcallback&state=%257B%2522nonce%2522%253A%25228bc4bd17-1110-4d05-8c30-2d0758df330e%2522%257D&authorization_session_id=01M8SA7DKA7XY8BYHQZXPBG6ED | redirects 5 | bytes 6574

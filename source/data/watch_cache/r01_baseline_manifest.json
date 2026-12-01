@@ -1,0 +1,56 @@
+{
+ "note": "R01 07:00 ET 对照哈希（由 R01 已保存的抓取计算）",
+ "sources": {
+  "CMS-MFP-ZIP": {
+   "file_hash": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+   "content_hash": "70b90c5daa3e733dc7a906f303dc2e6d7e1cd15ca2b58fafe22d494caa62fced",
+   "bytes": 60269,
+   "name": "CMS MFP 数据文件 ZIP"
+  },
+  "CMS-MFP-PAGE": {
+   "file_hash": "880f1b4bdbc4bd98e5c5ea7aa3be0ca40bd580af811b1e2deb359853370de3e9",
+   "content_hash": "d0292e1feb1f3b1acac0b57524c32acc96e008cf91d54c59321fe04a371b5f2d",
+   "bytes": 221614,
+   "preview": [
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/files/document/fact-sheet-medicare-drug-price-negotiation-third-cycle.pdf",
+    "/files/document/fact-sheet-medicare-selected-drug-negotiation-list-ipay-2026.pdf",
+    "/files/document/fact-sheet-negotiated-prices-initial-price-applicability-year-2026.pdf",
+    "/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf"
+   ]
+  },
+  "CMS-NEWSROOM": {
+   "file_hash": "2e18b30ebe01d2bf7e31bdd14b34948c62ce40f7e64982a21cb96758c410c1ff",
+   "content_hash": "ba8e16c0d0c080004d5afcdf42ab0b2d91806149333af0520822f7c02e319aa5",
+   "bytes": 47865,
+   "preview": [
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/about-cms/contact/newsroom",
+    "/newsroom/articles",
+    "/newsroom/data"
+   ]
+  },
+  "FDA-PRESS": {
+   "file_hash": "e3ddbd4625cd2e9e9539cd29a6eb509fe47c3a0891d547539721ca61ea0f61be",
+   "content_hash": "54d19e78730cb2192f419fd981bccdb587f7a6a6fbaf9efab0ee7ece3073b2dd",
+   "bytes": 38297,
+   "preview": [
+    "November 23, 2026 | - FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+    "November 23, 2026 | - FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+    "November 18, 2026 | - FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+    "November 17, 2026 | - FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+    "November 17, 2026 | - FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+    "November 9, 2026 | - FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+    "November 5, 2026 | - FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+    "November 2, 2026 | - FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality"
+   ]
+  }
+ }
+}
